@@ -19,7 +19,7 @@
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.svg">
 
-  <script>(()=>{const langs=new Set(['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr']),input=new URLSearchParams(location.search),lang=input.get('lang'),clean=new URLSearchParams();if(langs.has(lang))clean.set('lang',lang);const query=clean.toString(),next=location.pathname+(query?'?'+query:'');if(location.search!==(query?'?'+query:'')||location.hash)history.replaceState(null,'',next)})();</script>
+  <script>(()=>{const langs=new Set(['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr']),input=new URLSearchParams(location.search),lang=input.get('lang'),clean=new URLSearchParams();if(langs.has(lang))clean.set('lang',lang);const query=clean.toString(),next=location.pathname+(query?'?'+query:'')+(location.hash||'');if(location.search!==(query?'?'+query:''))history.replaceState(null,'',next)})();</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
 
@@ -223,5 +223,6 @@
       navigator.serviceWorker.register('sw.js?v=20260905-1').catch(() => {});
     }
   </script>
+    <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>
 </html>

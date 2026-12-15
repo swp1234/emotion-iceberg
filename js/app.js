@@ -218,7 +218,8 @@
     const lang = url.searchParams.get('lang');
     const clean = new URL(url.origin + url.pathname);
     if (lang && ['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'].includes(lang)) clean.searchParams.set('lang', lang);
-    if (clean.href !== url.href) history.replaceState(null, '', clean.pathname + clean.search);
+    clean.hash = url.hash;
+    if (clean.href !== url.href) history.replaceState(null, '', clean.pathname + clean.search + clean.hash);
   }
 
   function syncLocalizedActions() {
