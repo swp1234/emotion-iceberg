@@ -177,7 +177,7 @@
   }
 
   function placeResultTags(result) {
-    const surfacePositions = [{ x: 180, y: 80 }, { x: 155, y: 105 }, { x: 205, y: 105 }];
+    const surfacePositions = [{ x: 180, y: 80 }, { x: 180, y: 94 }, { x: 180, y: 107 }];
     const deepPositions = [{ x: 180, y: 210 }, { x: 130, y: 250 }, { x: 230, y: 250 }];
     const draw = (container, values, positions, className) => {
       container.innerHTML = '';
@@ -218,7 +218,7 @@
     const lang = url.searchParams.get('lang');
     const clean = new URL(url.origin + url.pathname);
     if (lang && ['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'].includes(lang)) clean.searchParams.set('lang', lang);
-    clean.hash = url.hash;
+    if (url.hash && document.getElementById(url.hash.slice(1))) clean.hash = url.hash;
     if (clean.href !== url.href) history.replaceState(null, '', clean.pathname + clean.search + clean.hash);
   }
 

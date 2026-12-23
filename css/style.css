@@ -472,8 +472,8 @@ body {
   font-weight: 600;
   fill: currentColor;
 }
-.emotion-tag.surface { fill: #7ED6F5; }
-.emotion-tag.deep { fill: #a8d8ea; }
+.emotion-tag.surface { fill: #12343B; }
+.emotion-tag.deep { fill: #FFFFFF; }
 
 /* Result Narrative */
 .result-narrative {
