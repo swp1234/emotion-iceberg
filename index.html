@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-dopabrain-theme="d" data-domain="love" data-tone="b">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
   <meta name="keywords" content="emotion iceberg reflection, feeling words, outward response, inner feeling">
 
   <link rel="canonical" href="https://dopabrain.com/emotion-iceberg/">
-  <meta name="theme-color" content="#2E86AB">
+  <meta name="theme-color" content="#DFEAF6">
   <link rel="manifest" href="manifest.json?v=20260905-1">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.svg">
@@ -61,32 +61,7 @@
   <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/emotion-iceberg/">
   <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Emotion Iceberg Reflection",
-      "url": "https://dopabrain.com/emotion-iceberg/",
-      "description": "A ten-scenario reflection that reports the outward and inner feeling words selected most often. Not a diagnostic assessment.",
-      "applicationCategory": "EntertainmentApplication",
-      "operatingSystem": "Any",
-      "offers": {
-        "@type": "Offer",
-        "price": "0"
-      },
-      "image": "https://dopabrain.com/emotion-iceberg/og-image.png",
-      "publisher": {
-        "@type": "Organization",
-        "name": "DopaBrain",
-        "url": "https://dopabrain.com/",
-        "sameAs": [
-          "https://github.com/swp1234",
-          "https://dev.to/woodori1234max",
-          "https://disquiet.io/products/dopabrain"
-        ]
-      }
-    }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Emotion Iceberg Reflection","url":"https://dopabrain.com/emotion-iceberg/","description":"A ten-scenario reflection that reports the outward and inner feeling words selected most often. Not a diagnostic assessment.","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","sameAs":["https://github.com/swp1234","https://dev.to/woodori1234max","https://disquiet.io/products/dopabrain"]}}</script>
 
   <script type="application/ld+json">
   {
@@ -101,6 +76,8 @@
   </script>
 
   <link rel="stylesheet" href="css/style.css?v=20260905-1">
+  <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
+  <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body data-emotion-trust-contract="2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
   <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to content</a>
@@ -117,14 +94,8 @@
 
       <!-- Start Screen -->
       <section id="start-screen" class="screen active">
-        <div class="hero">
-          <div class="iceberg-hero-icon">
-            <svg viewBox="0 0 120 120" class="hero-iceberg-svg" aria-hidden="true">
-              <rect x="10" y="52" width="100" height="1.5" rx="0.75" fill="#2E86AB" opacity="0.4"/>
-              <polygon points="60,15 78,48 42,48" fill="#7ED6F5" opacity="0.85"/>
-              <polygon points="30,56 90,56 100,78 85,105 35,105 20,78" fill="#2E86AB" opacity="0.6"/>
-            </svg>
-          </div>
+        <div class="hero dx-intro">
+          <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/love/emotion-iceberg.svg" alt="" width="240" height="180"></div>
           <h1 data-i18n="app.title">Emotion Iceberg Reflection</h1>
           <p class="subtitle" data-i18n="app.subtitle">Compare the outward and inner feeling words you choose in ten everyday scenarios.</p>
           <p class="time-estimate" data-i18n="meta.timeEstimate">~3 min · 10 scenarios · 20 choices</p>
@@ -189,8 +160,8 @@
             <rect x="0" y="145" width="360" height="2" rx="1" fill="#2E86AB" opacity="0.4"/>
             <polygon points="180,30 240,140 120,140" fill="#7ED6F5" opacity="0.8" class="result-ice-top"/>
             <polygon points="80,155 280,155 310,240 270,380 90,380 50,240" fill="#2E86AB" opacity="0.5" class="result-ice-bottom"/>
-            <text x="180" y="120" text-anchor="middle" fill="#7ED6F5" font-size="11" opacity="0.7" data-i18n="result.aboveLabel">Outward choices</text>
-            <text x="180" y="175" text-anchor="middle" fill="#2E86AB" font-size="11" opacity="0.7" data-i18n="result.belowLabel">Inner-word choices</text>
+            <text x="180" y="120" text-anchor="middle" fill="#12343B" font-size="12" font-weight="700" data-i18n="result.aboveLabel">Outward choices</text>
+            <text x="180" y="175" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700" data-i18n="result.belowLabel">Inner-word choices</text>
             <g id="result-surface-tags"></g>
             <g id="result-deep-tags"></g>
           </svg>
