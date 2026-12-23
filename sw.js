@@ -1,4 +1,4 @@
-const CACHE_NAME = 'emotion-iceberg-v3-love-theme';
+const CACHE_NAME = 'emotion-iceberg-v4-love-theme';
 const ASSETS = [
   '/emotion-iceberg/',
   '/emotion-iceberg/index.html',
