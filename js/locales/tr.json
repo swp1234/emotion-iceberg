@@ -40,7 +40,7 @@
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Umursamaz gorunursun",
+        "text": "Umursamaz görünürsün",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -116,7 +116,7 @@
     "q2": {
       "scenario": "Partnerin veya yakın birin son zamanlarda az iletişim kuruyor.",
       "surface0": {
-        "text": "Mesguldur diye beklersin",
+        "text": "Meşguldür diye beklersin",
         "emoji": "🙂",
         "emotion": "calm"
       },
@@ -164,12 +164,12 @@
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Tebrik yorumu birakrsin",
+        "text": "Tebrik yorumu bırakırsın",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Sadece kaydirrsin",
+        "text": "Sadece kaydırırsın",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -202,7 +202,7 @@
     "q4": {
       "scenario": "Önemli bir sunum veya mülakat yaklaşıyor.",
       "surface0": {
-        "text": "Sakin sakin hazirlanirsin",
+        "text": "Sakin sakin hazırlanırsın",
         "emoji": "🙂",
         "emotion": "calm"
       },
@@ -336,7 +336,7 @@
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Aktiviteler planlarsin",
+        "text": "Aktiviteler planlarsın",
         "emoji": "💪",
         "emotion": "confident"
       },
@@ -351,7 +351,7 @@
         "emotion": "calm"
       },
       "deep0": {
-        "text": "Kimse aramamasinin yalnizligi",
+        "text": "Kimse aramamasının yalnızlığı",
         "emoji": "🥺",
         "emotion": "lonely"
       },
@@ -394,7 +394,7 @@
         "emotion": "cheerful"
       },
       "deep0": {
-        "text": "Sucluuk uyutmuyor",
+        "text": "Suçluluk uyutmuyor",
         "emoji": "😢",
         "emotion": "sad"
       },
@@ -422,7 +422,7 @@
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Heyecanla herkese anlatirsin",
+        "text": "Heyecanla herkese anlatırsın",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
@@ -452,7 +452,7 @@
         "emotion": "fearful"
       },
       "deep3": {
-        "text": "Minnettarlik dolu",
+        "text": "Minnettarlık dolu",
         "emoji": "💗",
         "emotion": "tender"
       }
@@ -460,13 +460,13 @@
   },
   "emotions": {
     "calm": "Sakinlik",
-    "cheerful": "Neselilik",
-    "indifferent": "Kayitsizlik",
-    "confident": "Ozguven",
+    "cheerful": "Neşelilik",
+    "indifferent": "Kayıtsızlık",
+    "confident": "Özgüven",
     "angry": "Öfke",
     "anxious": "Kaygı",
     "lonely": "Yalnızlık",
-    "sad": "Huzun",
+    "sad": "Hüzün",
     "passionate": "Tutku",
     "tender": "Şefkat",
     "confused": "Kargaşa",
