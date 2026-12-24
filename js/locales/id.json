@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Refleksi Gunung Es Emosi",
+    "title": "Tes Gunung Es Emosi - Yang Terlihat dan yang Dirasakan | DopaBrain",
     "description": "Bandingkan respons luar dan kata emosi batin yang kamu pilih dalam sepuluh situasi sehari-hari.",
     "timeEstimate": "~3 menit • 10 situasi • 20 pilihan"
   },
@@ -11,7 +11,7 @@
     "loading": "Memuat..."
   },
   "app": {
-    "title": "Refleksi Gunung Es Emosi",
+    "title": "Tes Gunung Es Emosi",
     "subtitle": "Bandingkan respons yang terlihat dan kata emosi batin pilihanmu.",
     "startBtnEnhanced": "Mulai refleksi",
     "method": "Metode: di setiap situasi kamu memilih satu respons luar dan satu kata emosi batin. Hasilnya membaca seberapa jauh keduanya, memakai tabel yang sudah ditetapkan halaman ini.",

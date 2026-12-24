@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Réflexion de l’iceberg émotionnel",
+    "title": "Test de l’iceberg émotionnel - ce que vous montrez et ce que vous ressentez | DopaBrain",
     "description": "Comparez vos réactions extérieures et vos mots émotionnels intérieurs dans dix situations.",
     "timeEstimate": "~3 min • 10 situations • 20 choix"
   },
@@ -11,7 +11,7 @@
     "loading": "Chargement..."
   },
   "app": {
-    "title": "Réflexion de l’iceberg émotionnel",
+    "title": "Test de l’iceberg émotionnel",
     "subtitle": "Comparez les réactions visibles et les mots émotionnels intérieurs que vous choisissez.",
     "startBtnEnhanced": "Commencer la réflexion",
     "method": "Méthode : chaque situation demande une réaction extérieure et un mot émotionnel intérieur. Le résultat lit l’écart entre les deux, à l’aide d’un tableau fixé à l’avance par cette page.",

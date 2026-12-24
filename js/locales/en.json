@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Emotion Iceberg Reflection | DopaBrain",
+    "title": "Emotion Iceberg Test - What You Show and What You Feel | DopaBrain",
     "description": "Choose an outward response and an inner feeling word across ten scenarios. See the words you selected most often; this is not a diagnostic assessment.",
     "timeEstimate": "~3 min • 10 scenarios • 20 choices"
   },
@@ -11,7 +11,7 @@
     "loading": "Loading..."
   },
   "app": {
-    "title": "Emotion Iceberg Reflection",
+    "title": "Emotion Iceberg Test",
     "subtitle": "Compare the outward and inner feeling words you choose in ten everyday scenarios.",
     "startBtnEnhanced": "Start the reflection",
     "method": "Method: each scenario asks for one outward response and one inner feeling word. The result reads how far apart the two were, using a table this page set in advance.",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Duygu Buzdağı Yansıtması",
+    "title": "Duygu Buzdağı Testi - Gösterdiklerin ve hissettiklerin | DopaBrain",
     "description": "On günlük durumda seçtiğin dış tepki ve iç duygu sözcüklerini karşılaştır.",
     "timeEstimate": "~3 dk • 10 durum • 20 seçim"
   },
@@ -11,7 +11,7 @@
     "loading": "Yükleniyor..."
   },
   "app": {
-    "title": "Duygu Buzdağı Yansıtması",
+    "title": "Duygu Buzdağı Testi",
     "subtitle": "Görünür tepkilerinle seçtiğin iç duygu sözcüklerini karşılaştır.",
     "startBtnEnhanced": "Yansıtmayı başlat",
     "method": "Yöntem: her durumda bir dış tepki ve bir iç duygu sözcüğü seçersin. Sonuç, ikisinin ne kadar uzak olduğunu bu sayfanın önceden belirlediği bir tabloyla okur.",

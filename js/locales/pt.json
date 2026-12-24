@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Reflexão do iceberg emocional",
+    "title": "Teste do iceberg emocional - o que você mostra e o que sente | DopaBrain",
     "description": "Compare respostas externas e palavras emocionais internas em dez situações cotidianas.",
     "timeEstimate": "~3 min • 10 situações • 20 escolhas"
   },
@@ -11,7 +11,7 @@
     "loading": "Carregando..."
   },
   "app": {
-    "title": "Reflexão do iceberg emocional",
+    "title": "Teste do iceberg emocional",
     "subtitle": "Compare as respostas visíveis e as palavras emocionais internas que você escolhe.",
     "startBtnEnhanced": "Iniciar a reflexão",
     "method": "Método: em cada situação, você escolhe uma resposta externa e uma palavra emocional interna. O resultado lê a distância entre as duas com uma tabela que esta página definiu antes.",

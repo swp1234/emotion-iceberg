@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Emotions-Eisberg-Reflexion",
+    "title": "Emotions-Eisberg-Test - Was du zeigst und was du fühlst | DopaBrain",
     "description": "Vergleiche äußere Reaktionen und innere Gefühlswörter in zehn Alltagssituationen.",
     "timeEstimate": "~3 Min. • 10 Situationen • 20 Wahlen"
   },
@@ -11,7 +11,7 @@
     "loading": "Laden..."
   },
   "app": {
-    "title": "Emotions-Eisberg-Reflexion",
+    "title": "Emotions-Eisberg-Test",
     "subtitle": "Vergleiche deine sichtbaren Reaktionen mit den gewählten inneren Gefühlswörtern.",
     "startBtnEnhanced": "Reflexion starten",
     "method": "Methode: Pro Situation wählst du eine äußere Reaktion und ein inneres Gefühlswort. Das Ergebnis liest anhand einer vorab festgelegten Tabelle dieser Seite, wie weit beide auseinanderlagen.",
