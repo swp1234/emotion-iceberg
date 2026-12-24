@@ -17,7 +17,7 @@
     "method": "Metode: di setiap situasi kamu memilih satu respons luar dan satu kata emosi batin. Hasilnya membaca seberapa jauh keduanya, memakai tabel yang sudah ditetapkan halaman ini.",
     "rule": "Nama gunung es mengikuti kata batin yang paling sering kamu pilih: marah/semangat, kesepian/sedih, lembut/cemas, takut, bingung, atau tenang. Kalau seri, yang dipakai adalah yang lebih jauh dari sikap luarmu, lalu yang lebih dulu dipilih.",
     "boundary": "Refleksi buatan ini tidak mengungkap emosi tersembunyi dan bukan diagnosis atau penilaian psikologis tervalidasi.",
-    "source": "Latar: studi pelabelan afek; studi tersebut tidak memvalidasi refleksi ini"
+    "source": "Latar: studi tentang memberi nama pada perasaan (affect labeling); studi itu tidak memvalidasi refleksi ini"
   },
   "question": {
     "scenario": "Skenario",
@@ -30,12 +30,12 @@
     "q0": {
       "scenario": "Teman dekatmu pergi liburan dengan teman lain tanpa mengajakmu.",
       "surface0": {
-        "text": "\"Have fun!\" — santai saja",
+        "text": "Bilang “Selamat bersenang-senang!” dengan santai",
         "emoji": "😊",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"Enak banget! Kirim foto ya\" — ceria",
+        "text": "Bilang “Enak banget! Kirim foto ya” dengan ceria",
         "emoji": "😄",
         "emotion": "cheerful"
       },
@@ -45,17 +45,17 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Aku juga mau liburan segera\" — percaya diri",
+        "text": "Bilang “Aku juga sebentar lagi mau jalan-jalan” dengan percaya diri",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Sakit hati tidak diajak",
+        "text": "Sakit hati karena tidak diajak",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Merasa kesepian ditinggalkan",
+        "text": "Kesepian, seperti ditinggal sendirian",
         "emoji": "🥺",
         "emotion": "lonely"
       },
@@ -65,7 +65,7 @@
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Benar-benar tidak masalah",
+        "text": "Memang tidak kupikirkan",
         "emoji": "😌",
         "emotion": "calm"
       }
@@ -73,12 +73,12 @@
     "q1": {
       "scenario": "Idemu diabaikan di tempat kerja atau sekolah.",
       "surface0": {
-        "text": "\"Biasa aja\" — cuek",
+        "text": "Bilang “Ya, biasa” lalu melupakannya",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Tersenyum dan usulkan ide lain",
+        "text": "Tersenyum dan mengusulkan ide lain",
         "emoji": "😄",
         "emotion": "cheerful"
       },
@@ -88,27 +88,27 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Dengarkan lagi\" — tetap pada pendirianmu",
+        "text": "Bilang “Coba dengarkan sekali lagi” dengan yakin",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Cemas nilaimu tidak diakui",
+        "text": "Cemas karena nilaiku seperti tidak diakui",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Marah membara di dalam",
+        "text": "Marahku mendidih di dalam",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "Sedih dan kehilangan kepercayaan diri",
+        "text": "Sedih dan jadi kurang percaya diri",
         "emoji": "😞",
         "emotion": "sad"
       },
       "deep3": {
-        "text": "Semangat membara untuk membuktikan diri",
+        "text": "Bersemangat ingin membuktikan diri",
         "emoji": "⚡",
         "emotion": "passionate"
       }
@@ -116,108 +116,108 @@
     "q2": {
       "scenario": "Pasangan atau orang dekatmu akhir-akhir ini jarang menghubungi.",
       "surface0": {
-        "text": "Mungkin sibuk, sabar menunggu",
+        "text": "Berpikir dia mungkin sibuk, lalu menunggu",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Kirim pesan ringan",
+        "text": "Mengirim pesan ringan",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Berhenti menghubungi juga",
+        "text": "Ikut berhenti menghubungi",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Ambil inisiatif dan buat rencana",
+        "text": "Menghubungi duluan dan mengajak bertemu",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Cemas jangan-jangan sudah tidak suka",
+        "text": "Cemas, jangan-jangan dia sudah tidak suka padaku",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Merasa sendirian dan ditinggalkan",
+        "text": "Kesepian, seperti sendirian",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep2": {
-        "text": "Kesal diperlakukan begini",
+        "text": "Kesal karena diperlakukan begini",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Khawatir dan sangat kangen",
+        "text": "Khawatir dan kangen padanya",
         "emoji": "💗",
         "emotion": "tender"
       }
     },
     "q3": {
-      "scenario": "Di media sosial semua orang memposting momen bahagia.",
+      "scenario": "Di media sosial, semua orang terlihat bahagia.",
       "surface0": {
-        "text": "Like dan scroll terus",
+        "text": "Memberi like lalu lanjut",
         "emoji": "👍",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Tinggalkan komentar ucapan selamat",
+        "text": "Menulis komentar selamat",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Scroll lewat begitu saja",
+        "text": "Menggulir begitu saja",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Posting juga momenmu sendiri",
+        "text": "Ikut mengunggah keseharianku",
         "emoji": "📸",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Cemas merasa tertinggal",
+        "text": "Cemas karena merasa tertinggal",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Sedih kenapa aku tidak bisa seperti itu",
+        "text": "Sedih, kenapa aku tidak bisa seperti itu",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep2": {
-        "text": "Sinis: pasti semuanya palsu",
+        "text": "Sinis, pasti semuanya cuma pencitraan",
         "emoji": "😒",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Tidak berpikir apa-apa",
+        "text": "Melihat saja tanpa berpikir apa-apa",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q4": {
-      "scenario": "Ada presentasi atau wawancara penting yang akan datang.",
+      "scenario": "Sebentar lagi kamu ada presentasi atau wawancara penting.",
       "surface0": {
         "text": "Bersiap dengan tenang",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"Pasti bisa!\" — tetap semangat",
+        "text": "Bilang “Pasti bisa!” dengan ceria",
         "emoji": "✨",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Bersikap seolah bukan hal besar",
+        "text": "Bersikap seolah itu bukan hal besar",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Tunjukkan tekad untuk berhasil",
+        "text": "Menunjukkan tekad untuk tampil sempurna",
         "emoji": "💪",
         "emotion": "confident"
       },
@@ -227,30 +227,30 @@
         "emotion": "fearful"
       },
       "deep1": {
-        "text": "Sangat gugup sampai perut mual",
+        "text": "Gugup sampai perut mual",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep2": {
-        "text": "Penuh antusiasme dan semangat",
+        "text": "Penuh harapan dan semangat",
         "emoji": "🔥",
         "emotion": "passionate"
       },
       "deep3": {
-        "text": "Bingung tidak tahu apa yang diharapkan",
+        "text": "Bingung karena tidak tahu apa yang akan terjadi",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q5": {
-      "scenario": "Seseorang membuat komentar sarkastis tentang penampilanmu atau kepribadianmu.",
+      "scenario": "Seseorang menyindir penampilan atau kepribadianmu.",
       "surface0": {
-        "text": "Tertawa dan lupakan",
+        "text": "Tertawa lalu melupakannya",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Balas dengan balasan cerdas",
+        "text": "Membalas dengan jawaban cerdik",
         "emoji": "😎",
         "emotion": "confident"
       },
@@ -260,27 +260,27 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Abaikan saja",
+        "text": "Mengabaikannya saja",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "deep0": {
-        "text": "Sakit hati, mungkin menangis nanti",
+        "text": "Sakit hati sampai bisa menangis di rumah",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Marah besar di dalam",
+        "text": "Marahku mendidih di dalam",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "Cemas: jangan-jangan itu benar?",
+        "text": "Cemas, jangan-jangan aku memang begitu",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "Benar-benar tidak terpengaruh",
+        "text": "Tidak goyah oleh ucapan seperti itu",
         "emoji": "😌",
         "emotion": "calm"
       }
@@ -288,37 +288,37 @@
     "q6": {
       "scenario": "Seseorang yang penting bagimu sedang mengalami masa sulit.",
       "surface0": {
-        "text": "\"Semua akan baik-baik saja\" — menyemangati",
+        "text": "Bilang “Semua akan baik-baik saja” untuk menyemangati",
         "emoji": "🙂",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Tawarkan bantuan nyata",
+        "text": "Menawarkan bantuan nyata",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Diam-diam ada di sampingnya",
+        "text": "Menemaninya tanpa banyak bicara",
         "emoji": "😐",
         "emotion": "calm"
       },
       "surface3": {
-        "text": "\"Waktu akan menyembuhkan\" — tenang",
+        "text": "Bilang “Waktu akan menyembuhkan” dengan datar",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "deep0": {
-        "text": "Hati ikut sakit sampai menangis",
+        "text": "Hatiku ikut sakit sampai menangis",
         "emoji": "💗",
         "emotion": "tender"
       },
       "deep1": {
-        "text": "Merasa tidak berdaya",
+        "text": "Tidak berdaya karena tidak bisa membantu",
         "emoji": "😞",
         "emotion": "sad"
       },
       "deep2": {
-        "text": "Marah pada penyebab rasa sakitnya",
+        "text": "Marah pada hal yang membuatnya menderita",
         "emoji": "😤",
         "emotion": "angry"
       },
@@ -331,17 +331,17 @@
     "q7": {
       "scenario": "Kamu punya akhir pekan penuh untuk dirimu sendiri.",
       "surface0": {
-        "text": "\"Akhirnya libur!\" — senang",
+        "text": "Senang, “Akhirnya libur!”",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Merencanakan kegiatan",
+        "text": "Menyusun rencana ini dan itu",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Tidak melakukan sesuatu yang spesial",
+        "text": "Tidak melakukan apa-apa yang khusus",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -356,17 +356,17 @@
         "emotion": "lonely"
       },
       "deep1": {
-        "text": "Benar-benar terisi ulang dengan waktu sendiri",
+        "text": "Waktu sendiri benar-benar mengisi ulang energiku",
         "emoji": "😌",
         "emotion": "calm"
       },
       "deep2": {
-        "text": "Cemas membuang-buang waktu",
+        "text": "Cemas karena merasa membuang waktu",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "Emosi campur aduk dan bingung",
+        "text": "Bingung karena perasaanku campur aduk",
         "emoji": "🌀",
         "emotion": "confused"
       }
@@ -374,42 +374,42 @@
     "q8": {
       "scenario": "Kamu membuat kesalahan besar yang merugikan orang lain.",
       "surface0": {
-        "text": "Minta maaf dengan tenang dan cari solusi",
+        "text": "Minta maaf dengan tenang dan mencari solusi",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"Aku yang perbaiki!\" — ambil tanggung jawab",
+        "text": "Bilang “Biar aku yang bereskan!” dan langsung bertindak",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Coba meremehkan situasinya",
+        "text": "Berusaha menganggapnya sepele",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Coba cairkan suasana",
+        "text": "Berusaha mencairkan suasana dengan ceria",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "deep0": {
-        "text": "Rasa bersalah bikin tidak bisa tidur",
+        "text": "Tidak bisa tidur karena merasa bersalah",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Takut dinilai orang lain",
+        "text": "Takut pada penilaian orang lain",
         "emoji": "😨",
         "emotion": "fearful"
       },
       "deep2": {
-        "text": "Marah pada diri sendiri",
+        "text": "Marah pada diri sendiri karena kesalahan ini",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Kewalahan tidak tahu cara memperbaiki",
+        "text": "Buntu, tidak tahu cara membereskannya",
         "emoji": "🌀",
         "emotion": "confused"
       }
@@ -417,32 +417,32 @@
     "q9": {
       "scenario": "Kesempatan yang kamu impikan tiba-tiba muncul.",
       "surface0": {
-        "text": "\"Oke, coba aja\" — tenang",
+        "text": "Bilang “Oke, kucoba” dengan tenang",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Bersemangat berbagi kabar",
+        "text": "Senang dan mengabari semua orang",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Tunggu dan lihat dulu",
+        "text": "Bersikap menunggu dan melihat dulu",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Aku bisa\" — percaya diri",
+        "text": "Bilang “Aku pasti bisa” dengan percaya diri",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Cemas: apa aku pantas?",
+        "text": "Cemas, apa aku memang pantas?",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Jantung berdebar penuh semangat",
+        "text": "Jantungku berdebar penuh semangat",
         "emoji": "🔥",
         "emotion": "passionate"
       },
@@ -461,7 +461,7 @@
   "emotions": {
     "calm": "Tenang",
     "cheerful": "Ceria",
-    "indifferent": "Acuh",
+    "indifferent": "Cuek",
     "confident": "Percaya Diri",
     "angry": "Marah",
     "anxious": "Cemas",
@@ -506,7 +506,7 @@
     "retry": "Refleksi lagi",
     "nextTitle": "Pilih satu langkah praktis berikutnya",
     "plannerAction": "Buat kartu sekarang-berikutnya-nanti",
-    "stressAction": "Periksa sinyal stres saat ini",
+    "stressAction": "Periksa sinyal stresmu saat ini",
     "attachmentAction": "Tes Gaya Kelekatan",
     "hspAction": "Tes Sensitivitas HSP"
   },
@@ -514,8 +514,8 @@
     "title": "Bagikan refleksi",
     "button": "Bagikan tautan netral",
     "text": "Coba refleksi kata emosi dalam sepuluh situasi ini.",
-    "success": "Tautan disalin.",
-    "unavailable": "Berbagi tidak tersedia."
+    "success": "Tautan sudah disalin.",
+    "unavailable": "Belum bisa dibagikan saat ini."
   },
   "reading": {
     "ui": {

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "情绪冰山测试 - 表面反应与内心感受，10个情境 | DopaBrain",
-    "description": "比较你在十个日常情境中选择的外在反应和内在情绪词。",
+    "description": "在十个日常情境里，对照你表现出来的反应和心里的情绪词。",
     "timeEstimate": "约3分钟 • 10个情境 • 20次选择"
   },
   "a11y": {
@@ -12,50 +12,50 @@
   },
   "app": {
     "title": "情绪冰山测试",
-    "subtitle": "在十个日常情境中比较外在反应与内在情绪词。",
+    "subtitle": "在十个日常情境里，对照你表现出来的反应和心里的情绪词。",
     "startBtnEnhanced": "开始反思",
-    "method": "方法：每个情境分别选择一个外在反应和一个内在情绪词。结果会按照本页事先定好的对照表，看这两个答案相差多远。",
-    "rule": "冰山的名字取决于你最常选择的内在词：愤怒/热情、孤独/悲伤、温柔/焦虑、恐惧、困惑或冷静。并列时取与外在表现相差更远的一个；仍相同则取先选到的一个。",
-    "boundary": "这是创作型反思，不能揭示隐藏情绪，也不是诊断或经验证的心理测评。",
-    "source": "背景资料：情绪标记研究（并不验证本反思）"
+    "method": "方法：每个情境各选一个表现出来的反应和一个内心的情绪词。结果会按照本页事先定好的对照表，看这两个答案相差多远。",
+    "rule": "冰山的名字取决于你最常选的内心情绪：愤怒/热情、孤独/悲伤、温柔/焦虑、恐惧、困惑或冷静。次数相同时，取和外在表现相差更远的一个；还是相同，就取先选到的一个。",
+    "boundary": "这是原创的反思活动，不会揭示隐藏的情绪，也不是诊断或经过验证的心理测验。",
+    "source": "背景资料：情绪标记研究（该研究并不验证本活动）"
   },
   "question": {
-    "scenario": "场景",
-    "surfaceStep": "外在反应",
-    "deepStep": "内在词",
-    "surfaceQ": "你最可能表现哪种反应？",
-    "deepQ": "你会为自己选择哪个情绪词？"
+    "scenario": "情境",
+    "surfaceStep": "表现出来的",
+    "deepStep": "心里的感受",
+    "surfaceQ": "你最可能表现出哪种反应？",
+    "deepQ": "哪个最接近你心里的感受？"
   },
   "questions": {
     "q0": {
-      "scenario": "好朋友没叫你，和其他朋友一起去旅行了。",
+      "scenario": "好朋友没叫你，自己和别的朋友去旅行了。",
       "surface0": {
-        "text": "\"玩得开心！\"酷酷地送别",
+        "text": "潇洒地说：“玩得开心！”",
         "emoji": "😊",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"好羡慕！多拍照片\"开心地回应",
+        "text": "开心地说：“好羡慕！多拍点照片”",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "假装不在意",
+        "text": "装作不在意",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"我也快要去旅行了\"自信地说",
+        "text": "有底气地说：“我也快要去旅行了”",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "为什么只漏掉我，感到委屈",
+        "text": "委屈，为什么偏偏漏掉我",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "感觉被抛下，很孤独",
+        "text": "像是只剩自己一个人，很孤独",
         "emoji": "🥺",
         "emotion": "lonely"
       },
@@ -71,153 +71,153 @@
       }
     },
     "q1": {
-      "scenario": "你的想法在工作或学校被忽视了。",
+      "scenario": "你的想法在公司或学校被忽视了。",
       "surface0": {
-        "text": "\"这很正常\"一笑而过",
+        "text": "“难免的”，就这么带过",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "微笑着提出新想法",
+        "text": "笑着提出另一个想法",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "面无表情地沉默",
+        "text": "面不改色，不说话",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"请再听一次\"自信地说",
+        "text": "自信地说：“请再听我说一次”",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "担心自己的价值没被认可",
+        "text": "不安，觉得自己的价值没被认可",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "内心怒火中烧",
+        "text": "心里的怒火往上冒",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "难过，自信心下降",
+        "text": "难过，自信也没了",
         "emoji": "😞",
         "emotion": "sad"
       },
       "deep3": {
-        "text": "一定要证明自己的热情涌上来",
+        "text": "涌起一股热情，一定要证明自己",
         "emoji": "⚡",
         "emotion": "passionate"
       }
     },
     "q2": {
-      "scenario": "恋人或亲近的人最近联系变少了。",
+      "scenario": "恋人或亲近的人最近很少联系你。",
       "surface0": {
-        "text": "大概是忙吧，耐心等待",
+        "text": "想着大概是忙吧，等一等",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "轻松地发个消息",
+        "text": "轻松地发一句“有空联系我呀”",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "自己也不联系了",
+        "text": "我也不联系",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "主动联系约见面",
+        "text": "主动联系，约好见面",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "担心是不是不喜欢我了",
+        "text": "不安，是不是不喜欢我了",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "感觉像被抛弃一样孤独",
+        "text": "觉得只有自己一个人，很孤独",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep2": {
-        "text": "为什么这样对我，感到愤怒",
+        "text": "生气，为什么这样对我",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "担心对方，很想念",
+        "text": "担心对方，也很想念",
         "emoji": "💗",
         "emotion": "tender"
       }
     },
     "q3": {
-      "scenario": "在社交媒体上看到大家都在晒幸福。",
+      "scenario": "你在社交平台上看到，大家好像都很幸福。",
       "surface0": {
-        "text": "点赞后继续刷",
+        "text": "点个赞，继续往下刷",
         "emoji": "👍",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "留下祝贺评论",
+        "text": "留言祝贺",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "直接滑过",
+        "text": "直接划过去",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "也发自己的日常",
+        "text": "我也发自己的日常",
         "emoji": "📸",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "觉得自己落后了，很焦虑",
+        "text": "不安，好像只有我落后了",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "为什么自己不能那样，感到难过",
+        "text": "难过，为什么我做不到那样",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep2": {
-        "text": "冷笑着想都是装的",
+        "text": "冷笑，反正都是装出来的",
         "emoji": "😒",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "没什么特别感觉",
+        "text": "没多想，随便看看",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q4": {
-      "scenario": "即将进行一场重要的演讲或面试。",
+      "scenario": "你马上要做一场重要的演讲或面试。",
       "surface0": {
         "text": "冷静地准备",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"一定行的！\"积极乐观",
+        "text": "开朗地说：“一定行的！”",
         "emoji": "✨",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "装作没什么大不了的",
+        "text": "表现得像不是什么大事",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "展现一定要做好的决心",
+        "text": "表现出一定要做到完美的决心",
         "emoji": "💪",
         "emotion": "confident"
       },
@@ -227,73 +227,73 @@
         "emotion": "fearful"
       },
       "deep1": {
-        "text": "紧张得胃都翻了",
+        "text": "紧张得胃里翻腾",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep2": {
-        "text": "充满期待和兴奋",
+        "text": "满是期待和兴奋",
         "emoji": "🔥",
         "emotion": "passionate"
       },
       "deep3": {
-        "text": "不知道会怎样，感到困惑",
+        "text": "不知道会怎样，心里很乱",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q5": {
-      "scenario": "有人讽刺你的外貌或性格。",
+      "scenario": "有人拿你的外貌或性格说风凉话。",
       "surface0": {
         "text": "笑着带过",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "机智地回怼",
+        "text": "机智地回一句",
         "emoji": "😎",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "假装没听到",
+        "text": "装作没听到",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "直接无视",
+        "text": "直接不理会",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "deep0": {
-        "text": "受伤到回家可能会哭",
+        "text": "很受伤，回到家会哭",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "气得血都要沸腾了",
+        "text": "气得心里直冒火",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "焦虑地想这是不是真的",
+        "text": "不安，我是不是真的那样",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "真的不受影响",
+        "text": "这种话动摇不了我",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q6": {
-      "scenario": "你重要的人正在经历困难时期。",
+      "scenario": "对你很重要的人正在经历一段难熬的日子。",
       "surface0": {
-        "text": "\"没事的，会好起来的\"鼓励他们",
+        "text": "鼓励对方：“没事的，会好起来的”",
         "emoji": "🙂",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "提供实际的帮助",
+        "text": "主动提出实际的帮助",
         "emoji": "💪",
         "emotion": "confident"
       },
@@ -303,141 +303,141 @@
         "emotion": "calm"
       },
       "surface3": {
-        "text": "\"时间会治愈一切\"冷静地说",
+        "text": "平静地说：“时间会解决的”",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "deep0": {
-        "text": "心疼到想哭",
+        "text": "跟着心疼，想哭",
         "emoji": "💗",
         "emotion": "tender"
       },
       "deep1": {
-        "text": "感到无能为力",
+        "text": "帮不上什么，觉得无力",
         "emoji": "😞",
         "emotion": "sad"
       },
       "deep2": {
-        "text": "对造成伤害的事物感到愤怒",
+        "text": "对让TA难受的事感到愤怒",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "不知道该怎么做",
+        "text": "不知道该怎么办",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q7": {
-      "scenario": "难得一个人度过的周末。",
+      "scenario": "这个周末，你难得一个人过。",
       "surface0": {
-        "text": "\"终于可以休息了！\"开心地说",
+        "text": "高兴地说：“终于可以休息了！”",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "制定各种计划",
+        "text": "计划好做这做那",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "不做什么特别的事",
+        "text": "没有特别做什么",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "说自己在放松",
+        "text": "说自己在好好休息",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "deep0": {
-        "text": "没人找我，好孤独",
+        "text": "没有人找我，很孤独",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep1": {
-        "text": "真心享受独处时光",
+        "text": "真心喜欢一个人的时间，像充了电",
         "emoji": "😌",
         "emotion": "calm"
       },
       "deep2": {
-        "text": "焦虑这段时间该做什么",
+        "text": "不安，这段时间该做什么",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "各种情绪交织在一起很混乱",
+        "text": "各种情绪混在一起，很乱",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q8": {
-      "scenario": "犯了大错，给别人造成了损失。",
+      "scenario": "你犯了大错，给别人造成了麻烦。",
       "surface0": {
-        "text": "冷静地道歉并寻找解决方案",
+        "text": "冷静地道歉，寻找解决办法",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"我来解决！\"积极应对",
+        "text": "主动站出来：“我来解决！”",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "试图淡化事态",
+        "text": "装作不是什么大事，想带过去",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "试图用幽默缓解气氛",
+        "text": "想用开朗的样子缓和气氛",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "deep0": {
-        "text": "自责到失眠",
+        "text": "自责得睡不着",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "害怕别人怎么看自己",
+        "text": "害怕别人的眼光",
         "emoji": "😨",
         "emotion": "fearful"
       },
       "deep2": {
-        "text": "对自己犯的错感到愤怒",
+        "text": "气自己为什么会犯这种错",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "不知如何收拾，一片茫然",
+        "text": "不知道怎么收拾，心里茫然",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q9": {
-      "scenario": "梦寐以求的机会突然出现了。",
+      "scenario": "梦想已久的机会突然来了。",
       "surface0": {
-        "text": "\"不错，试试看\"淡定地回应",
+        "text": "平静地说：“好啊，我试试”",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "兴奋地告诉周围的人",
+        "text": "高兴地告诉身边的人",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "先观望一下",
+        "text": "表示先看看再说",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"我能行\"展现自信",
+        "text": "自信地说：“我能做到”",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "焦虑自己是否配得上",
+        "text": "不安，我配得上吗",
         "emoji": "😰",
         "emotion": "anxious"
       },
@@ -452,7 +452,7 @@
         "emotion": "fearful"
       },
       "deep3": {
-        "text": "充满感恩和感动",
+        "text": "感激又激动",
         "emoji": "💗",
         "emotion": "tender"
       }
@@ -499,21 +499,21 @@
     }
   },
   "result": {
-    "kicker": "你的选词模式",
-    "boundary": "这个比喻只概括你的选择，不揭示隐藏感受、不衡量心理健康，也不与他人比较。",
-    "aboveLabel": "外在选择",
-    "belowLabel": "内在词选择",
+    "kicker": "你选出的情绪",
+    "boundary": "这个比喻只概括你的选择，不会揭示隐藏的感受，不衡量心理健康，也不和别人比较。",
+    "aboveLabel": "表现出来的选择",
+    "belowLabel": "心里感受的选择",
     "retry": "再次反思",
-    "nextTitle": "选择一个实用的下一步",
-    "plannerAction": "制作现在-下一步-以后行动卡",
-    "stressAction": "检查当前压力信号",
-    "attachmentAction": "依恋风格测试",
+    "nextTitle": "挑一个实际的下一步",
+    "plannerAction": "制作“现在、接下来、以后”行动卡",
+    "stressAction": "看看当前的压力信号",
+    "attachmentAction": "依恋类型测试",
     "hspAction": "HSP高敏感测试"
   },
   "share": {
-    "title": "分享反思",
-    "button": "分享中性链接",
-    "text": "试试这个十情境情绪词反思。",
+    "title": "分享这个测试",
+    "button": "分享测试链接（不含结果）",
+    "text": "来试试这个有十个情境的情绪词测试。",
     "success": "链接已复制。",
     "unavailable": "无法分享。"
   },
