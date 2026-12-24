@@ -336,7 +336,7 @@
     const data = {
       title: t('app.title', 'Emotion Iceberg Reflection'),
       text: t('share.text', 'Try this ten-scenario emotion-word reflection.'),
-      url: 'https://dopabrain.com/emotion-iceberg/'
+      url: 'https://dopabrain.com/emotion-iceberg/?lang=' + document.documentElement.lang
     };
     const status = $('share-status');
     try {
