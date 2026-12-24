@@ -20,7 +20,7 @@
     "source": "Contexte : étude sur l’étiquetage affectif ; elle ne valide pas cette réflexion"
   },
   "question": {
-    "scenario": "Scenario",
+    "scenario": "Scénario",
     "surfaceStep": "Réaction extérieure",
     "deepStep": "Mot intérieur",
     "surfaceQ": "Quelle réaction montreriez-vous probablement ?",
@@ -40,45 +40,45 @@
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Faites comme si ca ne vous faisait rien",
+        "text": "Faites comme si ça ne vous faisait rien",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Je prevois aussi un voyage bientot\" — confiant",
+        "text": "\"Je prévois aussi un voyage bientôt\" — confiant",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Blesse d'avoir ete mis de cote",
+        "text": "Blessé d'avoir été mis de côté",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Se sentir seul d'etre laisse derriere",
+        "text": "Se sentir seul d'être laissé derrière",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep2": {
-        "text": "En fait assez en colere",
+        "text": "En fait assez en colère",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Sincerement indifferent",
+        "text": "Sincèrement indifférent",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q1": {
-      "scenario": "Votre idee a ete ignoree au travail ou a l'ecole.",
+      "scenario": "Votre idée a été ignorée au travail ou à l'école.",
       "surface0": {
-        "text": "\"Ca arrive\" — vous haussez les epaules",
+        "text": "\"Ça arrive\" — vous haussez les épaules",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Souriez et proposez une autre idee",
+        "text": "Souriez et proposez une autre idée",
         "emoji": "😄",
         "emotion": "cheerful"
       },
@@ -88,17 +88,17 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Ecoutez-moi encore\" — vous tenez bon",
+        "text": "\"Écoutez-moi encore\" — vous tenez bon",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Anxiete de ne pas etre reconnu",
+        "text": "Anxiété de ne pas être reconnu",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "La rage bouillonne a l'interieur",
+        "text": "La rage bouillonne à l'intérieur",
         "emoji": "🔥",
         "emotion": "angry"
       },
@@ -108,25 +108,25 @@
         "emotion": "sad"
       },
       "deep3": {
-        "text": "Desir ardent de prouver sa valeur",
+        "text": "Désir ardent de prouver sa valeur",
         "emoji": "⚡",
         "emotion": "passionate"
       }
     },
     "q2": {
-      "scenario": "Votre partenaire ou personne proche s'est eloigne recemment.",
+      "scenario": "Votre partenaire ou personne proche s'est éloigné récemment.",
       "surface0": {
-        "text": "Il/elle doit etre occupe(e) — vous attendez",
+        "text": "Il/elle doit être occupé(e) — vous attendez",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Envoyez un message leger",
+        "text": "Envoyez un message léger",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Arretez aussi de contacter",
+        "text": "Arrêtez aussi de contacter",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -136,17 +136,17 @@
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Anxiete : ne m'aime-t-il/elle plus ?",
+        "text": "Anxiété : ne m'aime-t-il/elle plus ?",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Se sentir seul et abandonne",
+        "text": "Se sentir seul et abandonné",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep2": {
-        "text": "En colere d'etre traite ainsi",
+        "text": "En colère d'être traité ainsi",
         "emoji": "😤",
         "emotion": "angry"
       },
@@ -157,19 +157,19 @@
       }
     },
     "q3": {
-      "scenario": "Sur les reseaux sociaux, tout le monde publie des moments heureux.",
+      "scenario": "Sur les réseaux sociaux, tout le monde publie des moments heureux.",
       "surface0": {
-        "text": "Aimez et continuez a defiler",
+        "text": "Aimez et continuez à défiler",
         "emoji": "👍",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Laissez un commentaire de felicitations",
+        "text": "Laissez un commentaire de félicitations",
         "emoji": "🎉",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Defilez simplement sans interagir",
+        "text": "Défilez simplement sans interagir",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -179,12 +179,12 @@
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Anxiete d'etre en retard",
+        "text": "Anxiété d'être en retard",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Triste de ne pas pouvoir avoir ca",
+        "text": "Triste de ne pas pouvoir avoir ça",
         "emoji": "😢",
         "emotion": "sad"
       },
@@ -200,9 +200,9 @@
       }
     },
     "q4": {
-      "scenario": "Une presentation ou un entretien important approche.",
+      "scenario": "Une présentation ou un entretien important approche.",
       "surface0": {
-        "text": "Vous vous preparez calmement",
+        "text": "Vous vous préparez calmement",
         "emoji": "🙂",
         "emotion": "calm"
       },
@@ -212,17 +212,17 @@
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Agissez comme si ce n'etait pas grave",
+        "text": "Agissez comme si ce n'était pas grave",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Montrez votre determination",
+        "text": "Montrez votre détermination",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Terreur d'echouer",
+        "text": "Terreur d'échouer",
         "emoji": "😨",
         "emotion": "fearful"
       },
@@ -243,14 +243,14 @@
       }
     },
     "q5": {
-      "scenario": "Quelqu'un a fait une remarque sarcastique sur votre apparence ou personnalite.",
+      "scenario": "Quelqu'un a fait une remarque sarcastique sur votre apparence ou personnalité.",
       "surface0": {
-        "text": "Riez et passez a autre chose",
+        "text": "Riez et passez à autre chose",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Repondez avec esprit",
+        "text": "Répondez avec esprit",
         "emoji": "😎",
         "emotion": "confident"
       },
@@ -265,50 +265,50 @@
         "emotion": "calm"
       },
       "deep0": {
-        "text": "Si blesse que vous pourriez pleurer plus tard",
+        "text": "Si blessé que vous pourriez pleurer plus tard",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Le sang bout de colere",
+        "text": "Le sang bout de colère",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "Anxiete : et si c'etait vrai ?",
+        "text": "Anxiété : et si c'était vrai ?",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "Vraiment pas affecte",
+        "text": "Vraiment pas affecté",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q6": {
-      "scenario": "Quelqu'un d'important traverse une periode difficile.",
+      "scenario": "Quelqu'un d'important traverse une période difficile.",
       "surface0": {
-        "text": "\"Ca va aller\" — vous encouragez",
+        "text": "\"Ça va aller\" — vous encouragez",
         "emoji": "🙂",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Proposez une aide concrete",
+        "text": "Proposez une aide concrète",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Restez silencieusement a ses cotes",
+        "text": "Restez silencieusement à ses côtés",
         "emoji": "😐",
         "emotion": "calm"
       },
       "surface3": {
-        "text": "\"Le temps guerit tout\" — compose",
+        "text": "\"Le temps guérit tout\" — posé",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "deep0": {
-        "text": "Le coeur fait si mal que les larmes viennent",
+        "text": "Le cœur fait si mal que les larmes viennent",
         "emoji": "💗",
         "emotion": "tender"
       },
@@ -318,7 +318,7 @@
         "emotion": "sad"
       },
       "deep2": {
-        "text": "Colere contre la cause de la douleur",
+        "text": "Colère contre la cause de la douleur",
         "emoji": "😤",
         "emotion": "angry"
       },
@@ -336,12 +336,12 @@
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Planifiez des activites",
+        "text": "Planifiez des activités",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Ne faites rien de special",
+        "text": "Ne faites rien de spécial",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -351,35 +351,35 @@
         "emotion": "calm"
       },
       "deep0": {
-        "text": "Solitude car personne n'a appele",
+        "text": "Solitude car personne n'a appelé",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep1": {
-        "text": "Se ressource genuinement seul",
+        "text": "Se ressourcer vraiment seul",
         "emoji": "😌",
         "emotion": "calm"
       },
       "deep2": {
-        "text": "Anxiete de gaspiller du temps",
+        "text": "Anxiété de gaspiller du temps",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "Emotions melangees et confusion",
+        "text": "Émotions mélangées et confusion",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q8": {
-      "scenario": "Vous avez commis une grosse erreur qui a affecte quelqu'un d'autre.",
+      "scenario": "Vous avez commis une grosse erreur qui a affecté quelqu'un d'autre.",
       "surface0": {
         "text": "Vous excusez calmement et cherchez des solutions",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"Je vais arranger ca !\" — prenez la responsabilite",
+        "text": "\"Je vais arranger ça !\" — prenez la responsabilité",
         "emoji": "💪",
         "emotion": "confident"
       },
@@ -389,12 +389,12 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Essayez de detendre l'atmosphere",
+        "text": "Essayez de détendre l'atmosphère",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "deep0": {
-        "text": "La culpabilite empeche de dormir",
+        "text": "La culpabilité empêche de dormir",
         "emoji": "😢",
         "emotion": "sad"
       },
@@ -409,15 +409,15 @@
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Submerge sans savoir comment reparer",
+        "text": "Submergé sans savoir comment réparer",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q9": {
-      "scenario": "L'opportunite dont vous reviez apparait soudainement.",
+      "scenario": "L'opportunité dont vous rêviez apparaît soudainement.",
       "surface0": {
-        "text": "\"Cool, je vais essayer\" — compose",
+        "text": "\"Cool, je vais essayer\" — posé",
         "emoji": "🙂",
         "emotion": "calm"
       },
@@ -437,22 +437,22 @@
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Anxiete : est-ce que je le merite ?",
+        "text": "Anxiété : est-ce que je le mérite ?",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Le coeur bat de passion",
+        "text": "Le cœur bat de passion",
         "emoji": "🔥",
         "emotion": "passionate"
       },
       "deep2": {
-        "text": "Peur d'echouer",
+        "text": "Peur d'échouer",
         "emoji": "😨",
         "emotion": "fearful"
       },
       "deep3": {
-        "text": "Debordant de gratitude",
+        "text": "Débordant de gratitude",
         "emoji": "💗",
         "emotion": "tender"
       }
@@ -463,8 +463,8 @@
     "cheerful": "Joie",
     "indifferent": "Indifference",
     "confident": "Confiance",
-    "angry": "Colere",
-    "anxious": "Anxiete",
+    "angry": "Colère",
+    "anxious": "Anxiété",
     "lonely": "Solitude",
     "sad": "Tristesse",
     "passionate": "Passion",
