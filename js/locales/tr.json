@@ -5,10 +5,10 @@
     "timeEstimate": "~3 dk • 10 durum • 20 seçim"
   },
   "a11y": {
-    "skipToContent": "Icerige atla"
+    "skipToContent": "İçeriğe atla"
   },
   "loader": {
-    "loading": "Yukleniyor..."
+    "loading": "Yükleniyor..."
   },
   "app": {
     "title": "Duygu Buzdağı Yansıtması",
@@ -28,14 +28,14 @@
   },
   "questions": {
     "q0": {
-      "scenario": "Yakin arkadasin seni cagirmadan baska arkadaslarla tatile gitti.",
+      "scenario": "Yakın arkadaşın seni çağırmadan başka arkadaşlarla tatile gitti.",
       "surface0": {
-        "text": "\"Iyi eglenceler!\" — sakin kalinir",
+        "text": "\"İyi eğlenceler!\" — sakin kalınır",
         "emoji": "😊",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"Cok kiskandim! Foto atin\" — neseli",
+        "text": "\"Çok kıskandım! Foto atın\" — neşeli",
         "emoji": "😄",
         "emotion": "cheerful"
       },
@@ -45,121 +45,121 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Ben de yakinda gidecegim\" — ozguvenli",
+        "text": "\"Ben de yakında gideceğim\" — özgüvenli",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Disarida birakilmak acitiyor",
+        "text": "Dışarıda bırakılmak acıtıyor",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Geride kalmak yalniz hissettiriyor",
+        "text": "Geride kalmak yalnız hissettiriyor",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep2": {
-        "text": "Aslinda biraz kizgin",
+        "text": "Aslında biraz kızgın",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Gercekten umursamiyorum",
+        "text": "Gerçekten umursamıyorum",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q1": {
-      "scenario": "Is yerinde veya okulda fikrin gormezden gelindi.",
+      "scenario": "İş yerinde veya okulda fikrin görmezden gelindi.",
       "surface0": {
-        "text": "\"Olur boyle seyler\" — gecistirirsin",
+        "text": "\"Olur böyle şeyler\" — geçiştirirsin",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Gulumseyip baska bir fikir onerirsin",
+        "text": "Gülümseyip başka bir fikir önerirsin",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Ifadesiz sessiz kalirsin",
+        "text": "İfadesiz sessiz kalırsın",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Tekrar dinleyin\" — israr edersin",
+        "text": "\"Tekrar dinleyin\" — ısrar edersin",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Degerinin taninmamasi endise verir",
+        "text": "Değerinin tanınmaması endişe verir",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Icinde ofke kaynyor",
+        "text": "İçinde öfke kaynıyor",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "Uzulursun ve ozguvenin duser",
+        "text": "Üzülürsün ve özgüvenin düşer",
         "emoji": "😞",
         "emotion": "sad"
       },
       "deep3": {
-        "text": "Kanitlama istegi alev alir",
+        "text": "Kanıtlama isteği alev alır",
         "emoji": "⚡",
         "emotion": "passionate"
       }
     },
     "q2": {
-      "scenario": "Partnerin veya yakin birin son zamanlarda az iletisim kuruyor.",
+      "scenario": "Partnerin veya yakın birin son zamanlarda az iletişim kuruyor.",
       "surface0": {
         "text": "Mesguldur diye beklersin",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "Hafif bir mesaj atarsin",
+        "text": "Hafif bir mesaj atarsın",
         "emoji": "😄",
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Sen de iletisimi kesersin",
+        "text": "Sen de iletişimi kesersin",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Insiyatif alip bulusma ayarlarsin",
+        "text": "İnisiyatif alıp buluşma ayarlarsın",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Benden hoslanmiyor mu diye endise",
+        "text": "Benden hoşlanmıyor mu diye endişe",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Yalniz ve terk edilmis hissedersin",
+        "text": "Yalnız ve terk edilmiş hissedersin",
         "emoji": "🥺",
         "emotion": "lonely"
       },
       "deep2": {
-        "text": "Boyle davranilmasina kizarsin",
+        "text": "Böyle davranılmasına kızarsın",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Merak eder ve cok ozlersin",
+        "text": "Merak eder ve çok özlersin",
         "emoji": "💗",
         "emotion": "tender"
       }
     },
     "q3": {
-      "scenario": "Sosyal medyada herkes mutlu anlarini paylasiyor.",
+      "scenario": "Sosyal medyada herkes mutlu anlarını paylaşıyor.",
       "surface0": {
-        "text": "Begeni atip gecersin",
+        "text": "Beğeni atıp geçersin",
         "emoji": "👍",
         "emotion": "calm"
       },
@@ -174,33 +174,33 @@
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Sen de kendi anlarini paylasirsn",
+        "text": "Sen de kendi anlarını paylaşırsın",
         "emoji": "📸",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Geride kalma endisesi",
+        "text": "Geride kalma endişesi",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Neden ben olamiyorum diye uzulursun",
+        "text": "Neden ben olamıyorum diye üzülürsün",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep2": {
-        "text": "Hepsi yapmacik diye dusunursun",
+        "text": "Hepsi yapmacık diye düşünürsün",
         "emoji": "😒",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Pek bir sey dusunmezsin",
+        "text": "Pek bir şey düşünmezsin",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q4": {
-      "scenario": "Onemli bir sunum veya mulakat yaklsiyor.",
+      "scenario": "Önemli bir sunum veya mülakat yaklaşıyor.",
       "surface0": {
         "text": "Sakin sakin hazirlanirsin",
         "emoji": "🙂",
@@ -212,17 +212,17 @@
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Buyuk is degil gibi davranirsin",
+        "text": "Büyük iş değil gibi davranırsın",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Basarma kararliligi gosterirsin",
+        "text": "Başarma kararlılığı gösterirsin",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Basarisiz olma korkusu",
+        "text": "Başarısız olma korkusu",
         "emoji": "😨",
         "emotion": "fearful"
       },
@@ -232,98 +232,98 @@
         "emotion": "anxious"
       },
       "deep2": {
-        "text": "Heyecan ve istekle dolusin",
+        "text": "Heyecan ve istekle dolusun",
         "emoji": "🔥",
         "emotion": "passionate"
       },
       "deep3": {
-        "text": "Ne olacak bilememe kargasasi",
+        "text": "Ne olacak bilememe kargaşası",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q5": {
-      "scenario": "Biri gorunusun veya kisiligine alayli bir yorum yapti.",
+      "scenario": "Biri görünüşün veya kişiliğine alaylı bir yorum yaptı.",
       "surface0": {
-        "text": "Gulerek gecistirirsin",
+        "text": "Gülerek geçiştirirsin",
         "emoji": "😅",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Hazircevap karsilik verirsin",
+        "text": "Hazırcevap karşılık verirsin",
         "emoji": "😎",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Duymamis gibi yaparsin",
+        "text": "Duymamış gibi yaparsın",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Gormezden gelirsin",
+        "text": "Görmezden gelirsin",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "deep0": {
-        "text": "O kadar incinirsin ki sonra aglayabilirsin",
+        "text": "O kadar incinirsin ki sonra ağlayabilirsin",
         "emoji": "😢",
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Icinden ofke kaynyor",
+        "text": "İçinden öfke kaynıyor",
         "emoji": "🔥",
         "emotion": "angry"
       },
       "deep2": {
-        "text": "Ya dogrsuysa diye endise",
+        "text": "Ya doğruysa diye endişe",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "Gercekten etkilenmezsin",
+        "text": "Gerçekten etkilenmezsin",
         "emoji": "😌",
         "emotion": "calm"
       }
     },
     "q6": {
-      "scenario": "Onemli biri zor bir donemden geciyor.",
+      "scenario": "Önemli biri zor bir dönemden geçiyor.",
       "surface0": {
-        "text": "\"Her sey duzulecek\" — cesaret verirsin",
+        "text": "\"Her şey düzelecek\" — cesaret verirsin",
         "emoji": "🙂",
         "emotion": "cheerful"
       },
       "surface1": {
-        "text": "Pratik yardim teklif edersin",
+        "text": "Pratik yardım teklif edersin",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Sessizce yaninda olursun",
+        "text": "Sessizce yanında olursun",
         "emoji": "😐",
         "emotion": "calm"
       },
       "surface3": {
-        "text": "\"Zaman herseyi cozer\" — sakin",
+        "text": "\"Zaman her şeyi çözer\" — sakin",
         "emoji": "😶",
         "emotion": "indifferent"
       },
       "deep0": {
-        "text": "Kalbin o kadar agriyor ki gozlerin doluyor",
+        "text": "Kalbin o kadar ağrıyor ki gözlerin doluyor",
         "emoji": "💗",
         "emotion": "tender"
       },
       "deep1": {
-        "text": "Daha fazla yapamama caresizligi",
+        "text": "Daha fazla yapamama çaresizliği",
         "emoji": "😞",
         "emotion": "sad"
       },
       "deep2": {
-        "text": "Acinin sebebine ofke",
+        "text": "Acının sebebine öfke",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Ne yapmam gerektigini bilememe",
+        "text": "Ne yapmam gerektiğini bilememe",
         "emoji": "🌀",
         "emotion": "confused"
       }
@@ -341,7 +341,7 @@
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Ozel bir sey yapmazsin",
+        "text": "Özel bir şey yapmazsın",
         "emoji": "😐",
         "emotion": "indifferent"
       },
@@ -356,40 +356,40 @@
         "emotion": "lonely"
       },
       "deep1": {
-        "text": "Yalniz kalmaktan gercekten enerji alirsin",
+        "text": "Yalnız kalmaktan gerçekten enerji alırsın",
         "emoji": "😌",
         "emotion": "calm"
       },
       "deep2": {
-        "text": "Zamani bosa harcama endisesi",
+        "text": "Zamanı boşa harcama endişesi",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep3": {
-        "text": "Karisik duygular ve kargasa",
+        "text": "Karışık duygular ve kargaşa",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q8": {
-      "scenario": "Buyuk bir hata yapip baska birini etkiledm.",
+      "scenario": "Büyük bir hata yapıp başka birini etkiledin.",
       "surface0": {
-        "text": "Sakin ozur diler ve cozum ararsin",
+        "text": "Sakin özür diler ve çözüm ararsın",
         "emoji": "🙂",
         "emotion": "calm"
       },
       "surface1": {
-        "text": "\"Ben hallederim!\" — sorumluluk alirsin",
+        "text": "\"Ben hallederim!\" — sorumluluk alırsın",
         "emoji": "💪",
         "emotion": "confident"
       },
       "surface2": {
-        "text": "Durumu kucultsemeye calisirsin",
+        "text": "Durumu küçümsemeye çalışırsın",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "Havay hafifletmeye calisirsin",
+        "text": "Havayı hafifletmeye çalışırsın",
         "emoji": "😅",
         "emotion": "cheerful"
       },
@@ -399,25 +399,25 @@
         "emotion": "sad"
       },
       "deep1": {
-        "text": "Baskalrinin gozunde nasil goruneceginin korkusu",
+        "text": "Başkalarının gözünde nasıl görüneceğinin korkusu",
         "emoji": "😨",
         "emotion": "fearful"
       },
       "deep2": {
-        "text": "Hatandan dolayi kendine ofke",
+        "text": "Hatandan dolayı kendine öfke",
         "emoji": "😤",
         "emotion": "angry"
       },
       "deep3": {
-        "text": "Nasil duzeltecegini bilememe",
+        "text": "Nasıl düzelteceğini bilememe",
         "emoji": "🌀",
         "emotion": "confused"
       }
     },
     "q9": {
-      "scenario": "Hayal ettigin firsat aniden ortaya cikti.",
+      "scenario": "Hayal ettiğin fırsat aniden ortaya çıktı.",
       "surface0": {
-        "text": "\"Guzel, denerim\" — sakin",
+        "text": "\"Güzel, denerim\" — sakin",
         "emoji": "🙂",
         "emotion": "calm"
       },
@@ -427,27 +427,27 @@
         "emotion": "cheerful"
       },
       "surface2": {
-        "text": "Bekle-gor tavrini takinirsn",
+        "text": "Bekle-gör tavrını takınırsın",
         "emoji": "😐",
         "emotion": "indifferent"
       },
       "surface3": {
-        "text": "\"Yapabilirim\" — ozguvenli",
+        "text": "\"Yapabilirim\" — özgüvenli",
         "emoji": "💪",
         "emotion": "confident"
       },
       "deep0": {
-        "text": "Bunu hak ediyor muyum endisesi",
+        "text": "Bunu hak ediyor muyum endişesi",
         "emoji": "😰",
         "emotion": "anxious"
       },
       "deep1": {
-        "text": "Kalbin tutku ile carpiyor",
+        "text": "Kalbin tutku ile çarpıyor",
         "emoji": "🔥",
         "emotion": "passionate"
       },
       "deep2": {
-        "text": "Basarisiz olma korkusu",
+        "text": "Başarısız olma korkusu",
         "emoji": "😨",
         "emotion": "fearful"
       },
@@ -463,38 +463,38 @@
     "cheerful": "Neselilik",
     "indifferent": "Kayitsizlik",
     "confident": "Ozguven",
-    "angry": "Ofke",
-    "anxious": "Kaygi",
-    "lonely": "Yalnizlik",
+    "angry": "Öfke",
+    "anxious": "Kaygı",
+    "lonely": "Yalnızlık",
     "sad": "Huzun",
     "passionate": "Tutku",
-    "tender": "Sefkat",
-    "confused": "Kargasa",
+    "tender": "Şefkat",
+    "confused": "Kargaşa",
     "fearful": "Korku"
   },
   "results": {
     "volcano": {
-      "name": "Yanardagi Buzdagi",
+      "name": "Yanardağı Buzdağı",
       "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
     },
     "aurora": {
-      "name": "Kutup Isigi Buzdagi",
+      "name": "Kutup Işığı Buzdağı",
       "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
     },
     "coral": {
-      "name": "Mercan Buzdagi",
+      "name": "Mercan Buzdağı",
       "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
     },
     "abyss": {
-      "name": "Derin Deniz Buzdagi",
+      "name": "Derin Deniz Buzdağı",
       "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
     },
     "crystal": {
-      "name": "Kristal Buzdagi",
+      "name": "Kristal Buzdağı",
       "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
     },
     "fog": {
-      "name": "Sis Buzdagi",
+      "name": "Sis Buzdağı",
       "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
     }
   },
