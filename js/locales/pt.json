@@ -14,8 +14,8 @@
     "title": "Reflexão do iceberg emocional",
     "subtitle": "Compare as respostas visíveis e as palavras emocionais internas que você escolhe.",
     "startBtnEnhanced": "Iniciar a reflexão",
-    "method": "Método: em cada situação, escolha uma resposta externa e uma palavra emocional interna. As listas são contadas separadamente; empates seguem a ordem publicada.",
-    "rule": "A metáfora depende apenas da palavra interna mais frequente: raiva/paixão, solidão/tristeza, ternura/ansiedade, medo, confusão ou calma.",
+    "method": "Método: em cada situação, você escolhe uma resposta externa e uma palavra emocional interna. O resultado lê a distância entre as duas com uma tabela que esta página definiu antes.",
+    "rule": "O nome do iceberg segue a sua palavra interna mais frequente: raiva/paixão, solidão/tristeza, ternura/ansiedade, medo, confusão ou calma. Se houver empate, vale a mais distante do que você mostrou e, depois, a que foi escolhida primeiro.",
     "boundary": "Esta reflexão autoral não revela emoções ocultas nem é diagnóstico ou avaliação psicológica validada.",
     "source": "Contexto: estudo sobre rotulagem afetiva; ele não valida esta reflexão"
   },
@@ -475,27 +475,27 @@
   "results": {
     "volcano": {
       "name": "Iceberg Vulcânico",
-      "desc": "Esta metáfora corresponde à palavra interna escolhida com mais frequência."
+      "desc": "É o nome que aparece quando a raiva ou a paixão vem mais vezes."
     },
     "aurora": {
       "name": "Iceberg Aurora",
-      "desc": "Esta metáfora corresponde à palavra interna escolhida com mais frequência."
+      "desc": "É o nome que aparece quando a solidão ou a tristeza vem mais vezes."
     },
     "coral": {
       "name": "Iceberg de Coral",
-      "desc": "Esta metáfora corresponde à palavra interna escolhida com mais frequência."
+      "desc": "É o nome que aparece quando a ternura ou a ansiedade, dois jeitos de se importar, vem mais vezes."
     },
     "abyss": {
       "name": "Iceberg do Abismo",
-      "desc": "Esta metáfora corresponde à palavra interna escolhida com mais frequência."
+      "desc": "É o nome que aparece quando o medo vem mais vezes."
     },
     "crystal": {
       "name": "Iceberg de Cristal",
-      "desc": "Esta metáfora corresponde à palavra interna escolhida com mais frequência."
+      "desc": "É o nome que aparece quando a calma vem mais vezes também por dentro."
     },
     "fog": {
       "name": "Iceberg de Neblina",
-      "desc": "Esta metáfora corresponde à palavra interna escolhida com mais frequência."
+      "desc": "É o nome que aparece quando a confusão, algo ainda sem arrumar, vem mais vezes."
     }
   },
   "result": {
@@ -507,7 +507,6 @@
     "nextTitle": "Escolha um próximo passo prático",
     "plannerAction": "Criar cartão agora-próximo-depois",
     "stressAction": "Verificar sinais atuais de estresse",
-    "narrative": "Palavra externa mais escolhida: {surface}. Palavra interna mais escolhida: {deep}.",
     "attachmentAction": "Estilo de apego",
     "hspAction": "Teste de sensibilidade HSP"
   },
@@ -517,5 +516,168 @@
     "text": "Experimente esta reflexão de dez situações.",
     "success": "Link copiado.",
     "unavailable": "Não foi possível compartilhar."
+  },
+  "reading": {
+    "ui": {
+      "diff": "Situações em que fora e dentro foram diferentes",
+      "far": "O momento em que fora e dentro ficaram mais distantes",
+      "shown": "Você mostrou",
+      "felt": "Você sentiu",
+      "say": "Uma frase que caberia nesse momento",
+      "more": "Ler mais das suas respostas",
+      "near": "O momento em que fora e dentro ficaram mais próximos",
+      "nearNone": "Em nenhuma situação os dois ficaram próximos. Nas dez vezes, você escolheu um sentimento diferente do que mostrava.",
+      "cover": "O que você mais mostrou e o que havia por baixo",
+      "coverNone": "Quando você mostrava esse lado, por dentro não era muito diferente.",
+      "place": "Com pessoas próximas e quando a sua capacidade está em jogo",
+      "placeClose": "Diferenças com pessoas próximas",
+      "placeTask": "Diferenças quando a sua capacidade estava em jogo",
+      "odd": "Um sentimento escolhido uma única vez",
+      "oddNone": "Nenhum sentimento apareceu uma única vez. Cada um que você escolheu veio pelo menos duas vezes.",
+      "all": "Suas dez respostas",
+      "g1": "Próximo",
+      "g2": "Diferente",
+      "g3": "Muito diferente",
+      "how": "A distância vem de uma tabela que esta página definiu antes para 4 respostas externas e 9 palavras internas. Não é pontuação de teste psicológico."
+    },
+    "lead": {
+      "clear": "Um sentimento apareceu pelo menos duas vezes a mais que qualquer outro.",
+      "close": "Entre o primeiro e o segundo sentimento há só uma escolha de diferença, por isso os dois são lidos juntos.",
+      "tie": "Dois sentimentos apareceram o mesmo número de vezes. O nome vem do que estava mais longe do que você mostrava ou do que surgiu primeiro.",
+      "many": "Três ou mais sentimentos apareceram o mesmo número de vezes, então um nome só não dá conta. Aqui lemos os dois que estavam mais longe do que você mostrava ou que surgiram primeiro."
+    },
+    "level": {
+      "low": "No geral, você mostrou mais ou menos o que sentia.",
+      "some": "Às vezes você mostrou o que sentia, às vezes outra coisa.",
+      "often": "Em muitas situações, o que você sentia não combinava com o que mostrava.",
+      "nearly": "Em quase todas as situações, olhando de fora era difícil saber o que você sentia."
+    },
+    "pair": {
+      "calm_angry": "Você deixou passar com calma, mas por dentro havia algo afiado. Com tanto silêncio, é difícil notar a raiva.",
+      "calm_passionate": "Por fora havia calma, por dentro já estava pegando fogo. Talvez ninguém tenha percebido o quanto você queria aquilo.",
+      "calm_lonely": "Você agiu como se estivesse tudo bem, com a sensação de ter ficado de lado. É um momento tão silencioso que é fácil ninguém se aproximar.",
+      "calm_sad": "Você não deixou transparecer, mas o ânimo tinha caído. Talvez quisesse resolver a mágoa por conta própria.",
+      "calm_tender": "Você mostrou pouco, mas o coração estava ali. Parece mais um carinho quieto do que algo escondido.",
+      "calm_anxious": "Por fora, silêncio; na cabeça, tudo a mil. Com tanta calma à vista, talvez ninguém tenha perguntado se algo te preocupava.",
+      "calm_fearful": "Você sentiu medo e colocou a calma na frente. Isso também quer dizer que seguiu mesmo com medo.",
+      "calm_confused": "Parecia que estava tudo organizado, mas por dentro você ainda procurava o fio da meada.",
+      "calm_calm": "Por fora e por dentro estava tranquilo. Parece menos segurar a barra e mais estar bem de verdade.",
+      "cheerful_angry": "Você respondeu sorrindo, mas por dentro havia algo afiado. Olhando só o sorriso, ninguém imaginaria a raiva.",
+      "cheerful_passionate": "A energia de dentro apareceu direto na sua alegria. Você não escondeu a empolgação.",
+      "cheerful_lonely": "Por fora havia alegria e, por dentro, solidão. Poucas combinações aqui são mais distantes.",
+      "cheerful_sad": "Você levou no bom humor e a mágoa ficou. A outra pessoa provavelmente só vai lembrar do sorriso.",
+      "cheerful_tender": "Dentro das palavras leves havia carinho. O tom era solto, mas a direção era a mesma.",
+      "cheerful_anxious": "As palavras alegres vieram primeiro, mas a preocupação continuou igual. Talvez fossem também para acalmar você.",
+      "cheerful_fearful": "Quanto maior o medo, mais alegria você mostrava. Quem estava ao lado provavelmente nem percebeu.",
+      "cheerful_confused": "Você sorriu primeiro, sem saber direito o que sentia. O sorriso te deu um pouco de tempo.",
+      "cheerful_calm": "Você levou com leveza e por dentro também estava leve. Não parece um sorriso forçado.",
+      "indifferent_angry": "Você fingiu desinteresse, mas na verdade havia raiva. Um pouco dela pode ter escapado como frieza.",
+      "indifferent_passionate": "Você fez pouco caso enquanto ardia por dentro. Talvez não quisesse que vissem o tamanho da sua expectativa.",
+      "indifferent_lonely": "Parecia que você não ligava, mas queria que alguém notasse. Com distância, esse sentimento fica ainda mais solitário.",
+      "indifferent_sad": "Você agiu como se nada tivesse acontecido, mas doeu. Pesava mais do que você deixou ver.",
+      "indifferent_tender": "Por fora parecia indiferença, mas aquilo mexeu com você. Talvez a outra pessoa não saiba o quanto você se importava.",
+      "indifferent_anxious": "Você agiu como se não fosse nada, mas aquilo não saía da cabeça. A preocupação ficou toda escondida.",
+      "indifferent_fearful": "Atrás do rosto neutro havia medo. Dizer que não era grande coisa talvez deixasse tudo menos assustador.",
+      "indifferent_confused": "Não reagir não foi falta de interesse. Os sentimentos é que estavam embolados.",
+      "indifferent_calm": "Parecia que aquilo não te afetava, e quase não afetava mesmo. Aqui não havia quase nada escondido.",
+      "confident_angry": "Na sua firmeza havia também raiva. Talvez você tenha dito o que precisava, menos que sentiu raiva.",
+      "confident_passionate": "Você mostrou segurança e por dentro ardia do mesmo jeito. As duas coisas iam na mesma direção.",
+      "confident_lonely": "Parecia que você dava conta sem ninguém, mas por dentro havia um vazio. Isso torna mais difícil pedir companhia.",
+      "confident_sad": "Você foi em frente com coragem e o ânimo lá embaixo. De tanto ser forte, talvez não tenha sobrado tempo para a tristeza.",
+      "confident_tender": "Tomar a frente vinha do próprio sentimento. Você mostrou carinho ou gratidão com atitudes.",
+      "confident_anxious": "Você mostrou segurança sem ter certeza. Quanto melhor isso sai, menos os outros sabem da sua preocupação.",
+      "confident_fearful": "Na hora de maior medo, você escolheu o rosto mais corajoso. A coragem era real, e o medo também.",
+      "confident_confused": "Você tomou a frente como quem sabe a resposta, mas por dentro não sabia o que fazer. Desse lugar é difícil pedir ajuda.",
+      "confident_calm": "Você mostrou segurança e por dentro nada tremia. Não parece uma confiança forçada."
+    },
+    "mix": {
+      "angry_passionate": "Raiva e paixão apareceram bastante. Onde algo pareceu injusto, também havia força para mudar.",
+      "angry_lonely": "Raiva e solidão apareceram bastante. Pode ser raiva por ficar de fora, e não vontade de se afastar.",
+      "angry_sad": "Raiva e tristeza apareceram bastante. Quando a raiva passa, costuma sobrar mágoa.",
+      "angry_tender": "Raiva e ternura apareceram bastante. Sua raiva cresce quando envolve alguém ou algo importante para você.",
+      "angry_anxious": "Raiva e ansiedade apareceram bastante. A raiva dos outros e as dúvidas sobre você se revezaram.",
+      "angry_fearful": "Raiva e medo apareceram bastante. Uma parte queria enfrentar, a outra queria recuar.",
+      "angry_confused": "Raiva e confusão apareceram bastante. A raiva estava clara, o primeiro passo não.",
+      "angry_calm": "O que te dá raiva e o que realmente não te incomoda ficaram bem separados. Você não escolheu raiva para qualquer coisa.",
+      "passionate_lonely": "Paixão e solidão apareceram bastante. Ao lado da vontade de fazer bem, faltava alguém para dividir isso.",
+      "passionate_sad": "Paixão e tristeza apareceram bastante. Quanto maior a expectativa, maior a queda quando deu errado.",
+      "passionate_tender": "Paixão e ternura apareceram bastante. Com projetos e com pessoas, seu coração foi na frente.",
+      "passionate_anxious": "Paixão e ansiedade apareceram bastante. Quanto mais você queria algo, mais temia que desse errado.",
+      "passionate_fearful": "Paixão e medo apareceram bastante. A mesma chance te atraía e te assustava.",
+      "passionate_confused": "Paixão e confusão apareceram bastante. Energia tem de sobra, a direção ainda está sendo escolhida.",
+      "passionate_calm": "Você separou o que merece o seu fogo do que dá para deixar passar. Não gastou energia com tudo.",
+      "lonely_sad": "Solidão e tristeza apareceram bastante. A sensação de ficar de lado virou mágoa.",
+      "lonely_tender": "Solidão e ternura apareceram bastante. A saudade e o vazio estavam lado a lado.",
+      "lonely_anxious": "Solidão e ansiedade apareceram bastante. Quando não vem mensagem ou convite, você tende a procurar o motivo em si.",
+      "lonely_fearful": "Solidão e medo apareceram bastante. Sentir que precisava carregar tudo talvez tenha aumentado o medo.",
+      "lonely_confused": "Solidão e confusão apareceram bastante. Você queria alguém por perto, mas não sabia o que dizer.",
+      "lonely_calm": "Houve momentos de solidão e outros em que estava mesmo tudo bem. Ficar sem companhia nem sempre pesou.",
+      "sad_tender": "Tristeza e ternura apareceram bastante. Quando você se importa, o que não deu para fazer fica por muito tempo.",
+      "sad_anxious": "Tristeza e ansiedade apareceram bastante. Depois da mágoa vinha a preocupação de não ser suficiente.",
+      "sad_fearful": "Tristeza e medo apareceram bastante. O peso do que aconteceu e o medo do que vem estavam juntos.",
+      "sad_confused": "Tristeza e confusão apareceram bastante. Doía, e você não sabia por onde começar.",
+      "sad_calm": "Algumas coisas te machucaram e outras nem encostaram. Nem todo comentário te atinge.",
+      "tender_anxious": "Ternura e ansiedade apareceram bastante. Quanto mais alguém importa, mais você teme perder essa pessoa.",
+      "tender_fearful": "Ternura e medo apareceram bastante. Era precioso para você, por isso o medo de estragar.",
+      "tender_confused": "Ternura e confusão apareceram bastante. Você queria ajudar e ficava pensando qual seria o jeito certo.",
+      "tender_calm": "Você colocou o coração onde importava e levou o resto com leveza. Dá para ver bem o que você valoriza.",
+      "anxious_fearful": "Ansiedade e medo apareceram bastante. Sem saber o final, você imaginou primeiro o ruim.",
+      "anxious_confused": "Ansiedade e confusão apareceram bastante. As preocupações iam para vários lados e não viravam uma só.",
+      "anxious_calm": "O que te deixa em alerta e o que te deixa em paz ficaram bem separados. A ansiedade não era constante, dependia da situação.",
+      "fearful_confused": "Medo e confusão apareceram bastante. Não saber o que vem depois foi o que mais te travou.",
+      "fearful_calm": "No dia a dia havia calma, e diante das coisas grandes veio o medo. Os dois sentimentos aparecem em lugares diferentes.",
+      "confused_calm": "Momentos tranquilos e momentos embolados se alternaram. Mesmo sem conseguir organizar tudo, nem tudo balançou.",
+      "solo": "Só o sentimento abaixo voltou mais de uma vez. Os outros passaram uma única vez cada."
+    },
+    "say": {
+      "q0_0": "Eu também queria ter ido. Me chama da próxima vez?",
+      "q0_1": "Ver vocês juntos me deu um pouco de solidão. A gente faz algo quando você voltar?",
+      "q0_2": "Você não me contar me magoou e me deu raiva. Quero entender o motivo.",
+      "q1_0": "Queria saber como a minha ideia soou. Pode me dizer uma coisa que falta?",
+      "q1_1": "Não gostei de cortarem a minha fala. Prefiro que ouçam até o fim antes de decidir.",
+      "q1_2": "Fiquei um pouco mal por termos passado direto. Podemos retomar por cinco minutos?",
+      "q1_3": "Quero muito mostrar essa ideia. Posso voltar com uma versão pequena?",
+      "q2_0": "A gente tem se falado menos e isso está me preocupando. Aconteceu alguma coisa?",
+      "q2_1": "Senti falta da sua voz. Conversamos dez minutos hoje?",
+      "q2_2": "Fiquei com raiva porque você demorou a responder. Se a semana está cheia, é só me dizer.",
+      "q2_3": "Me preocupo com você e estou com saudade. Me diz se precisar de algo.",
+      "q3_0": "O que acabei de ver é o melhor momento do dia de outra pessoa. Por hoje chega.",
+      "q3_1": "É inveja, e dói. Que parte disso eu quero de verdade?",
+      "q3_2": "De tanto olhar, estou ficando sem paciência. Vou fechar o aplicativo por hoje.",
+      "q4_0": "Tenho medo de fracassar. Dê no que der, você janta comigo depois?",
+      "q4_1": "Meu estômago está embrulhado de nervoso. Você ouve só a minha primeira frase?",
+      "q4_2": "Na verdade, estou com muita expectativa. Quer ver o que preparei?",
+      "q4_3": "Não sei o que vão perguntar e isso me deixa sem rumo. Vamos pensar em três perguntas possíveis?",
+      "q5_0": "Talvez fosse brincadeira, mas me machucou. Por favor, não fala mais disso.",
+      "q5_1": "Não gostei do que você acabou de dizer. Não fala assim comigo.",
+      "q5_2": "Aquele comentário não sai da minha cabeça. O que você acha? Pode falar com sinceridade.",
+      "q6_0": "Dói te ver assim. Hoje eu só fico aqui do seu lado.",
+      "q6_1": "Desculpa por não conseguir resolver. Mas te escuto sempre que quiser.",
+      "q6_2": "Me dá raiva que isso tenha acontecido com você. A culpa não é sua.",
+      "q6_3": "Não sei bem como ajudar. Quer que eu escute ou que a gente procure uma saída?",
+      "q7_0": "Meu fim de semana está meio vazio. Vamos dar uma volta?",
+      "q7_2": "Hoje nada é obrigatório. Vou fazer uma coisa de que gosto e depois descansar.",
+      "q7_3": "Não sei se estou curtindo ou sentindo um vazio. Primeiro eu como, depois penso nisso.",
+      "q8_0": "Peço desculpas de verdade, isso não sai da minha cabeça. O que faço primeiro?",
+      "q8_1": "Tive medo do que iam pensar e demorei a falar. O erro foi meu.",
+      "q8_2": "Estou com muita raiva de mim. Mesmo assim, hoje começo por uma coisa que dá para consertar.",
+      "q8_3": "Não sei por onde começar a resolver. Podemos definir a ordem juntos?",
+      "q9_0": "Fico pensando se dou conta disso. O que você acha que eu faço bem?",
+      "q9_1": "Sinceramente, eu quero isso há muito tempo. Adoraria fazer.",
+      "q9_2": "Quero agarrar essa chance, mas tenho medo de fracassar. Vamos olhar juntos a minha maior preocupação?",
+      "q9_3": "Essa oportunidade significa muito para mim. Agradeço por ter pensado em mim."
+    },
+    "cover": {
+      "calm": "Era isso que havia quando você mantinha a calma. Como você passa tranquilidade, é fácil ninguém notar que uma ajuda cairia bem.",
+      "cheerful": "Era isso que havia quando você mostrava alegria. Cuidando do clima, talvez tenha deixado a sua história para depois.",
+      "indifferent": "Era isso que havia quando você parecia não ligar. Talvez a distância viesse justamente porque importava.",
+      "confident": "Era isso que havia quando você mostrava segurança. Quem passa firmeza tem mais dificuldade de dizer que não está bem."
+    },
+    "place": {
+      "close": "Fora e dentro foram diferentes mais vezes com pessoas próximas. Quando há uma relação em jogo, talvez você pense duas vezes antes de dizer a verdade.",
+      "task": "Fora e dentro foram diferentes mais vezes quando a sua capacidade estava em jogo. Onde há avaliação, talvez você guarde o que sente.",
+      "both": "A diferença foi igualmente frequente nos dois casos. Seja quem for à sua frente, você costuma guardar primeiro o que sente.",
+      "neither": "A diferença foi rara nos dois casos. Com pessoas e com tarefas, você mostrou algo parecido com o que sentia."
+    }
   }
 }

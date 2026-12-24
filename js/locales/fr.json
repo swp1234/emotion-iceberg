@@ -14,8 +14,8 @@
     "title": "Réflexion de l’iceberg émotionnel",
     "subtitle": "Comparez les réactions visibles et les mots émotionnels intérieurs que vous choisissez.",
     "startBtnEnhanced": "Commencer la réflexion",
-    "method": "Méthode : chaque situation demande une réaction extérieure et un mot émotionnel intérieur. Les listes sont comptées séparément ; les égalités suivent l’ordre publié.",
-    "rule": "La métaphore dépend uniquement du mot intérieur le plus fréquent : colère/passion, solitude/tristesse, tendresse/anxiété, peur, confusion ou calme.",
+    "method": "Méthode : chaque situation demande une réaction extérieure et un mot émotionnel intérieur. Le résultat lit l’écart entre les deux, à l’aide d’un tableau fixé à l’avance par cette page.",
+    "rule": "Le nom de l’iceberg suit votre mot intérieur le plus fréquent : colère/passion, solitude/tristesse, tendresse/anxiété, peur, confusion ou calme. En cas d’égalité, on retient le mot le plus éloigné de ce que vous avez montré, puis le premier choisi.",
     "boundary": "Cette réflexion créée ne révèle pas d’émotions cachées et n’est ni un diagnostic ni une évaluation psychologique validée.",
     "source": "Contexte : étude sur l’étiquetage affectif ; elle ne valide pas cette réflexion"
   },
@@ -404,7 +404,7 @@
         "emotion": "fearful"
       },
       "deep2": {
-        "text": "Furieux contre vous-meme",
+        "text": "Furieux contre vous-même",
         "emoji": "😤",
         "emotion": "angry"
       },
@@ -461,7 +461,7 @@
   "emotions": {
     "calm": "Calme",
     "cheerful": "Joie",
-    "indifferent": "Indifference",
+    "indifferent": "Indifférence",
     "confident": "Confiance",
     "angry": "Colère",
     "anxious": "Anxiété",
@@ -475,27 +475,27 @@
   "results": {
     "volcano": {
       "name": "Iceberg Volcanique",
-      "desc": "Cette métaphore correspond au mot intérieur le plus souvent choisi."
+      "desc": "C’est le nom donné quand la colère ou la passion revient le plus souvent."
     },
     "aurora": {
       "name": "Iceberg Aurore",
-      "desc": "Cette métaphore correspond au mot intérieur le plus souvent choisi."
+      "desc": "C’est le nom donné quand la solitude ou la tristesse revient le plus souvent."
     },
     "coral": {
       "name": "Iceberg de Corail",
-      "desc": "Cette métaphore correspond au mot intérieur le plus souvent choisi."
+      "desc": "C’est le nom donné quand la tendresse ou l’anxiété, deux façons de tenir à quelque chose, revient le plus souvent."
     },
     "abyss": {
       "name": "Iceberg des Abysses",
-      "desc": "Cette métaphore correspond au mot intérieur le plus souvent choisi."
+      "desc": "C’est le nom donné quand la peur revient le plus souvent."
     },
     "crystal": {
       "name": "Iceberg de Cristal",
-      "desc": "Cette métaphore correspond au mot intérieur le plus souvent choisi."
+      "desc": "C’est le nom donné quand le calme revient le plus souvent, à l’intérieur aussi."
     },
     "fog": {
       "name": "Iceberg de Brume",
-      "desc": "Cette métaphore correspond au mot intérieur le plus souvent choisi."
+      "desc": "C’est le nom donné quand la confusion, un ressenti pas encore démêlé, revient le plus souvent."
     }
   },
   "result": {
@@ -507,7 +507,6 @@
     "nextTitle": "Choisissez une prochaine étape pratique",
     "plannerAction": "Créer une carte maintenant-ensuite-plus tard",
     "stressAction": "Vérifier les signes actuels de stress",
-    "narrative": "Mot extérieur le plus choisi : {surface}. Mot intérieur le plus choisi : {deep}.",
     "attachmentAction": "Style d'attachement",
     "hspAction": "Test de sensibilité HSP"
   },
@@ -517,5 +516,168 @@
     "text": "Essayez cette réflexion en dix situations.",
     "success": "Lien copié.",
     "unavailable": "Partage indisponible."
+  },
+  "reading": {
+    "ui": {
+      "diff": "Situations où l’extérieur et l’intérieur différaient",
+      "far": "Le moment où l’extérieur et l’intérieur étaient le plus éloignés",
+      "shown": "Montré",
+      "felt": "Ressenti",
+      "say": "Une phrase possible à ce moment-là",
+      "more": "Lire la suite de vos réponses",
+      "near": "Le moment où l’extérieur et l’intérieur étaient le plus proches",
+      "nearNone": "Dans aucune situation les deux n’étaient proches. Dix fois sur dix, vous avez choisi un ressenti différent de ce que vous montriez.",
+      "cover": "Votre façade la plus fréquente et ce qu’il y avait dessous",
+      "coverNone": "Quand vous montriez ce visage, l’intérieur n’était pas très différent.",
+      "place": "Avec vos proches, et quand vos capacités sont en jeu",
+      "placeClose": "Écarts avec vos proches",
+      "placeTask": "Écarts quand vos capacités étaient en jeu",
+      "odd": "Un ressenti choisi une seule fois",
+      "oddNone": "Aucun ressenti n’est apparu une seule fois. Chacun de ceux que vous avez choisis est revenu au moins deux fois.",
+      "all": "Vos dix réponses",
+      "g1": "Proche",
+      "g2": "Différent",
+      "g3": "Très différent",
+      "how": "L’écart vient d’un tableau fixé à l’avance par cette page pour 4 réactions extérieures et 9 mots intérieurs. Ce n’est pas un score de test psychologique."
+    },
+    "lead": {
+      "clear": "Un ressenti est revenu au moins deux fois de plus que tous les autres.",
+      "close": "Vos deux premiers ressentis n’ont qu’un choix d’écart, ils sont donc lus ensemble.",
+      "tie": "Deux ressentis sont revenus aussi souvent l’un que l’autre. Le nom vient de celui qui était le plus loin de ce que vous montriez, ou apparu en premier.",
+      "many": "Au moins trois ressentis sont à égalité, un seul nom convient donc mal. On lit ici les deux qui étaient le plus loin de ce que vous montriez, ou apparus en premier."
+    },
+    "level": {
+      "low": "Dans l’ensemble, vous avez montré à peu près ce que vous ressentiez.",
+      "some": "Parfois vous avez montré ce que vous ressentiez, parfois autre chose.",
+      "often": "Dans beaucoup de situations, votre ressenti ne correspondait pas à ce que vous montriez.",
+      "nearly": "Dans presque toutes les situations, il était difficile de deviner votre ressenti de l’extérieur."
+    },
+    "pair": {
+      "calm_angry": "Vous avez laissé passer calmement, mais il restait une pointe à l’intérieur. Dans un tel silence, la colère est difficile à remarquer.",
+      "calm_passionate": "Vous aviez l’air posé alors que ça brûlait déjà dedans. Votre envie ne s’est peut-être pas vue.",
+      "calm_lonely": "Vous faisiez comme si tout allait bien, avec l’impression de rester à l’écart. C’est un moment si discret que personne ne vient facilement vers vous.",
+      "calm_sad": "Vous n’avez rien laissé paraître, mais le moral avait baissé. Vous cherchiez peut-être à régler ce chagrin en silence.",
+      "calm_tender": "Vous l’avez montré discrètement, mais le cœur y était. C’est plus proche d’une affection silencieuse que d’un secret.",
+      "calm_anxious": "Tout était calme dehors et agité dans la tête. Avec cet air posé, personne ne vous a peut-être demandé si quelque chose vous inquiétait.",
+      "calm_fearful": "Vous aviez peur et vous avez mis le calme devant. Cela veut aussi dire que vous avez avancé malgré la peur.",
+      "calm_confused": "De l’extérieur tout semblait en ordre, mais à l’intérieur vous cherchiez encore le fil.",
+      "calm_calm": "Dehors comme dedans, c’était tranquille. Cela ressemble moins à de la retenue qu’à un vrai « ça va ».",
+      "cheerful_angry": "Vous avez répondu avec le sourire, mais il y avait une pointe à l’intérieur. À ne voir que le sourire, personne ne penserait à de la colère.",
+      "cheerful_passionate": "Votre élan intérieur se voyait dans votre gaieté. Vous n’avez pas caché votre enthousiasme.",
+      "cheerful_lonely": "Vous aviez l’air gai et, à l’intérieur, il y avait de la solitude. Peu de combinaisons ici sont aussi éloignées.",
+      "cheerful_sad": "Vous avez glissé dessus gaiement, et la peine est restée. L’autre ne se souviendra sans doute que du sourire.",
+      "cheerful_tender": "Il y avait une vraie affection dans ces mots légers. Le ton était simple, l’intention la même.",
+      "cheerful_anxious": "Les mots joyeux sont venus d’abord, mais l’inquiétude n’a pas bougé. Vous cherchiez peut-être aussi à vous rassurer.",
+      "cheerful_fearful": "Plus la peur montait, plus vous montriez de gaieté. À côté de vous, personne ne l’a sans doute vue.",
+      "cheerful_confused": "Vous avez d’abord souri, sans trop savoir ce que vous ressentiez. Ce sourire vous a donné un peu de temps.",
+      "cheerful_calm": "Vous l’avez pris avec légèreté, et c’était léger à l’intérieur aussi. Cela ne ressemble pas à un sourire forcé.",
+      "indifferent_angry": "Vous jouiez le désintérêt, mais vous étiez en colère. Un peu de cette colère est peut-être passée dans votre froideur.",
+      "indifferent_passionate": "Vous faisiez comme si de rien n’était alors que ça brûlait dedans. Vous ne vouliez peut-être pas montrer à quel point vous y croyiez.",
+      "indifferent_lonely": "Vous sembliez vous en moquer, mais vous espériez que quelqu’un le remarque. Avec la distance, ce sentiment devient encore plus seul.",
+      "indifferent_sad": "Vous faisiez comme si ce n’était rien, mais cela vous avait fait mal. C’était plus lourd que ce que vous montriez.",
+      "indifferent_tender": "Vous paraissiez neutre, mais cela vous touchait. L’autre ne sait peut-être pas combien cela comptait.",
+      "indifferent_anxious": "Vous faisiez comme si ce n’était rien, mais vous y pensiez sans cesse. L’inquiétude a complètement disparu derrière cet air détaché.",
+      "indifferent_fearful": "Derrière ce visage neutre, il y avait de la peur. Dire que ce n’était pas grave la rendait peut-être plus supportable.",
+      "indifferent_confused": "Si vous n’avez pas réagi, ce n’était pas par désintérêt. Vos émotions étaient emmêlées.",
+      "indifferent_calm": "Vous aviez l’air détaché, et vous l’étiez à peu près. Presque rien n’était caché ici.",
+      "confident_angry": "Il y avait de la colère dans votre assurance. Vous avez peut-être dit l’essentiel, sauf que vous étiez en colère.",
+      "confident_passionate": "Vous montriez de l’assurance, et dedans l’élan était le même. Les deux allaient dans la même direction.",
+      "confident_lonely": "Vous sembliez très bien vous débrouiller, mais il y avait un vide. Cela rend plus difficile de demander de la compagnie.",
+      "confident_sad": "Vous avez fait face avec courage, le moral bas. À force de tenir bon, vous n’avez peut-être pas eu le temps d’avoir de la peine.",
+      "confident_tender": "Votre geste venait du sentiment lui-même. Vous avez montré votre affection ou votre gratitude en agissant.",
+      "confident_anxious": "Vous montriez de l’assurance sans en avoir. Mieux cela réussit, moins les autres devinent votre inquiétude.",
+      "confident_fearful": "Au moment où vous aviez le plus peur, vous avez choisi votre visage le plus assuré. Le courage était réel, la peur aussi.",
+      "confident_confused": "Vous avez pris les devants comme si vous aviez la réponse, sans savoir quoi faire. De cette place, il est difficile de demander de l’aide.",
+      "confident_calm": "Vous montriez de l’assurance, et rien ne tremblait dedans. Cela ne ressemble pas à une confiance forcée."
+    },
+    "mix": {
+      "angry_passionate": "La colère et la passion reviennent toutes les deux souvent. Là où c’était injuste, vous aviez aussi l’énergie de changer les choses.",
+      "angry_lonely": "La colère et la solitude reviennent toutes les deux souvent. C’est peut-être la colère de rester en dehors, et non l’envie de s’éloigner.",
+      "angry_sad": "La colère et la tristesse reviennent toutes les deux souvent. Une fois la colère passée, il reste plutôt de la peine.",
+      "angry_tender": "La colère et la tendresse reviennent toutes les deux souvent. Votre colère grandit quand quelqu’un ou quelque chose qui compte est concerné.",
+      "angry_anxious": "La colère et l’anxiété reviennent toutes les deux souvent. En vouloir aux autres et douter de vous se sont relayés.",
+      "angry_fearful": "La colère et la peur reviennent toutes les deux souvent. Une part de vous voulait tenir tête, l’autre reculer.",
+      "angry_confused": "La colère et la confusion reviennent toutes les deux souvent. La colère était claire, la première chose à faire ne l’était pas.",
+      "angry_calm": "Ce qui vous met en colère et ce qui ne vous touche vraiment pas sont bien séparés. Vous n’avez pas choisi la colère pour tout.",
+      "passionate_lonely": "La passion et la solitude reviennent toutes les deux souvent. À côté de l’envie de réussir, il manquait quelqu’un avec qui la partager.",
+      "passionate_sad": "La passion et la tristesse reviennent toutes les deux souvent. Plus l’espoir était haut, plus la chute était forte.",
+      "passionate_tender": "La passion et la tendresse reviennent toutes les deux souvent. Pour les projets comme pour les gens, le cœur est parti en premier.",
+      "passionate_anxious": "La passion et l’anxiété reviennent toutes les deux souvent. Plus vous en aviez envie, plus vous craigniez que ça tourne mal.",
+      "passionate_fearful": "La passion et la peur reviennent toutes les deux souvent. La même chance vous attirait et vous effrayait.",
+      "passionate_confused": "La passion et la confusion reviennent toutes les deux souvent. L’énergie est là, la direction se cherche encore.",
+      "passionate_calm": "Vous avez séparé ce qui mérite votre feu et ce que vous laissez passer. Vous n’avez pas mis votre énergie partout.",
+      "lonely_sad": "La solitude et la tristesse reviennent toutes les deux souvent. L’impression de rester à l’écart s’est changée en peine.",
+      "lonely_tender": "La solitude et la tendresse reviennent toutes les deux souvent. Le manque et l’affection étaient côte à côte.",
+      "lonely_anxious": "La solitude et l’anxiété reviennent toutes les deux souvent. Sans message ni invitation, vous cherchez plutôt la raison en vous.",
+      "lonely_fearful": "La solitude et la peur reviennent toutes les deux souvent. Penser que vous deviez tout porter a peut-être agrandi la peur.",
+      "lonely_confused": "La solitude et la confusion reviennent toutes les deux souvent. Vous vouliez quelqu’un près de vous, sans savoir quoi lui dire.",
+      "lonely_calm": "Il y a eu des moments de solitude, et d’autres où tout allait vraiment bien. Rester sans compagnie n’était pas toujours difficile.",
+      "sad_tender": "La tristesse et la tendresse reviennent toutes les deux souvent. Quand vous tenez à quelqu’un, ce que vous n’avez pas pu faire reste longtemps.",
+      "sad_anxious": "La tristesse et l’anxiété reviennent toutes les deux souvent. Après la peine venait la crainte de ne pas être à la hauteur.",
+      "sad_fearful": "La tristesse et la peur reviennent toutes les deux souvent. Le poids de ce qui est arrivé et la peur de la suite étaient là ensemble.",
+      "sad_confused": "La tristesse et la confusion reviennent toutes les deux souvent. Cela faisait mal, et vous ne saviez pas par où commencer.",
+      "sad_calm": "Certaines choses vous ont fait mal, d’autres ne vous ont pas atteint. Toutes les remarques ne passent pas.",
+      "tender_anxious": "La tendresse et l’anxiété reviennent toutes les deux souvent. Plus quelqu’un compte, plus vous craignez de le perdre.",
+      "tender_fearful": "La tendresse et la peur reviennent toutes les deux souvent. C’était précieux, donc vous aviez peur de tout gâcher.",
+      "tender_confused": "La tendresse et la confusion reviennent toutes les deux souvent. Vous vouliez aider en vous demandant quelle était la bonne façon.",
+      "tender_calm": "Vous avez mis du cœur là où cela comptait et laissé le reste tranquille. On voit bien ce qui vous importe.",
+      "anxious_fearful": "L’anxiété et la peur reviennent toutes les deux souvent. Quand l’issue était inconnue, vous avez d’abord imaginé la mauvaise.",
+      "anxious_confused": "L’anxiété et la confusion reviennent toutes les deux souvent. Les soucis partaient dans plusieurs directions sans se rassembler.",
+      "anxious_calm": "Ce qui vous inquiète et ce qui vous laisse tranquille sont nettement séparés. L’anxiété n’est pas constante, elle vient dans certaines situations.",
+      "fearful_confused": "La peur et la confusion reviennent toutes les deux souvent. C’est quand la suite était inconnue que tout se figeait le plus.",
+      "fearful_calm": "Au quotidien c’était calme, et devant les grands moments la peur venait. Ces deux ressentis n’ont pas la même place.",
+      "confused_calm": "Des moments paisibles et des moments emmêlés se sont succédé. Même sans tout démêler, tout ne vacillait pas.",
+      "solo": "Seul le ressenti ci-dessous est revenu plusieurs fois. Les autres n’ont fait que passer, une fois chacun."
+    },
+    "say": {
+      "q0_0": "J’aurais aimé venir aussi. Tu me proposeras la prochaine fois ?",
+      "q0_1": "En vous voyant partir ensemble, j’ai eu l’impression d’être un peu à l’écart. On fait quelque chose à ton retour ?",
+      "q0_2": "Que tu ne m’aies rien dit m’a fait de la peine, et ça me met en colère. J’aimerais comprendre pourquoi.",
+      "q1_0": "J’aimerais savoir comment mon idée a été reçue. Pouvez-vous me citer un point qui manque ?",
+      "q1_1": "Je n’ai pas aimé qu’on me coupe. J’aimerais qu’on m’écoute jusqu’au bout avant de décider.",
+      "q1_2": "Qu’on passe à autre chose m’a fait un peu de peine. On peut en reparler cinq minutes ?",
+      "q1_3": "Je tiens vraiment à montrer cette idée. Puis-je revenir avec une petite version ?",
+      "q2_0": "On se parle moins et je m’inquiète dans mon coin. Il se passe quelque chose ?",
+      "q2_1": "Ta voix me manque. On s’appelle dix minutes aujourd’hui ?",
+      "q2_2": "Tes réponses tardives me mettent en colère. Si tu as trop à faire, dis-le-moi simplement.",
+      "q2_3": "Je m’inquiète pour toi et tu me manques. Dis-moi si tu as besoin de quelque chose.",
+      "q3_0": "Ce que je viens de voir, c’est le meilleur moment de la journée de quelqu’un d’autre. Ça suffit pour aujourd’hui.",
+      "q3_1": "Oui, j’envie ça, et ça fait mal. Là-dedans, qu’est-ce que je veux vraiment ?",
+      "q3_2": "À force de regarder, ça me met de mauvaise humeur. Je ferme l’application pour aujourd’hui.",
+      "q4_0": "J’ai peur d’échouer. Quoi qu’il arrive, on mange ensemble après ?",
+      "q4_1": "J’ai tellement le trac que j’ai mal au ventre. Tu veux bien écouter juste ma première phrase ?",
+      "q4_2": "En vrai, j’ai vraiment hâte. Tu veux voir ce que j’ai préparé ?",
+      "q4_3": "Je ne sais pas ce qu’on va me demander et je m’y perds. On imagine trois questions ensemble ?",
+      "q5_0": "C’était peut-être une blague, mais ça m’a fait mal. Évite ce sujet, s’il te plaît.",
+      "q5_1": "Ce que tu viens de dire ne me plaît pas. Ne me parle pas comme ça.",
+      "q5_2": "Cette remarque tourne dans ma tête. Tu en penses quoi ? Sois sincère.",
+      "q6_0": "Ça me fait mal de te voir comme ça. Aujourd’hui, je reste simplement avec toi.",
+      "q6_1": "Je m’en veux de ne pas pouvoir faire plus. Mais je t’écoute quand tu veux.",
+      "q6_2": "Ce qui t’est arrivé me met en colère. Ce n’est pas ta faute.",
+      "q6_3": "Je ne sais pas trop comment t’aider. Tu préfères que je t’écoute ou qu’on cherche une solution ?",
+      "q7_0": "Mon week-end est un peu vide. On va marcher un moment ?",
+      "q7_2": "Rien n’est obligatoire aujourd’hui. Je fais une chose qui me plaît, puis je me repose.",
+      "q7_3": "Je ne sais pas si je savoure ou si je me sens vide. Je mange d’abord, j’y penserai après.",
+      "q8_0": "Je vous demande pardon, ça ne me quitte pas. Que puis-je faire en premier ?",
+      "q8_1": "J’avais peur de votre regard, alors j’en ai parlé trop tard. C’est mon erreur.",
+      "q8_2": "Je m’en veux beaucoup. Mais aujourd’hui, je commence par une chose que je peux réparer.",
+      "q8_3": "Je ne sais pas par où commencer. On peut fixer l’ordre ensemble ?",
+      "q9_0": "Je me demande sans cesse si je suis à la hauteur. À ton avis, qu’est-ce que je fais bien ?",
+      "q9_1": "Honnêtement, j’en ai envie depuis longtemps. J’aimerais beaucoup le faire.",
+      "q9_2": "Je veux saisir cette chance, mais j’ai peur d’échouer. On regarde ensemble ma plus grosse crainte ?",
+      "q9_3": "Cette occasion compte beaucoup pour moi. Merci d’avoir pensé à moi."
+    },
+    "cover": {
+      "calm": "Voilà ce qu’il y avait quand vous restiez calme. Comme vous avez l’air posé, on ne voit pas toujours que vous avez besoin d’aide.",
+      "cheerful": "Voilà ce qu’il y avait quand vous aviez le sourire. En veillant à l’ambiance, vous avez peut-être laissé votre histoire de côté.",
+      "indifferent": "Voilà ce qu’il y avait quand vous preniez un air détaché. Vous avez peut-être joué la distance justement parce que cela comptait.",
+      "confident": "Voilà ce qu’il y avait quand vous montriez de l’assurance. Quand on paraît solide, il est plus dur de dire que ça ne va pas."
+    },
+    "place": {
+      "close": "L’extérieur et l’intérieur différaient plus souvent avec vos proches. Quand une relation est en jeu, vous pesez peut-être deux fois les mots sincères.",
+      "task": "L’extérieur et l’intérieur différaient plus souvent quand vos capacités étaient en jeu. Là où l’on vous évalue, vous rangez peut-être vos émotions.",
+      "both": "Ils différaient aussi souvent dans les deux cas. Quelle que soit la personne en face, vous rangez plutôt vos émotions d’abord.",
+      "neither": "Ils différaient rarement dans les deux cas. Avec les gens comme au travail, vous montriez à peu près ce que vous ressentiez."
+    }
   }
 }

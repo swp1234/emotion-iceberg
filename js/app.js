@@ -8,8 +8,22 @@
     angry: 'volcano', passionate: 'volcano', lonely: 'aurora', sad: 'aurora',
     tender: 'coral', anxious: 'coral', fearful: 'abyss', confused: 'fog', calm: 'crystal'
   };
+  // Authored distance between what was shown and what was felt: 0-1 close, 2 different, 3 very different.
+  // Each row follows DEEP_ORDER.
+  const GAP = {
+    calm: [3, 2, 2, 2, 1, 3, 3, 2, 0],
+    cheerful: [3, 1, 3, 3, 1, 2, 3, 2, 1],
+    indifferent: [2, 3, 2, 2, 3, 3, 3, 2, 1],
+    confident: [2, 0, 3, 3, 1, 3, 3, 3, 1]
+  };
+  const DIFFERENT = 2;
+  // Three scenarios with close people, three where ability is on the line.
+  const CLOSE_PEOPLE = [0, 2, 6];
+  const ABILITY = [1, 4, 9];
   const TOTAL_QUESTIONS = 10;
-  const answers = { surface: [], deep: [] };
+  // Kept in memory only: { question, surface, surfaceOption, deep, deepOption, gap }
+  let picks = [];
+  let pending = null;
   const emittedEvents = new Set();
   let currentQuestion = 0;
   let currentStep = 'surface';
@@ -22,7 +36,10 @@
     selectionsPerQuestion: 2,
     surfaceOrder: [...SURFACE_ORDER],
     deepOrder: [...DEEP_ORDER],
-    typeByDeep: { ...TYPE_BY_DEEP }
+    typeByDeep: { ...TYPE_BY_DEEP },
+    gap: JSON.parse(JSON.stringify(GAP)),
+    different: DIFFERENT,
+    read: readAnswers
   });
 
   const $ = id => document.getElementById(id);
@@ -51,14 +68,18 @@
     }));
   }
 
-  function startReflection() {
+  function resetAnswers() {
     currentQuestion = 0;
     currentStep = 'surface';
-    answers.surface = [];
-    answers.deep = [];
+    picks = [];
+    pending = null;
     isTransitioning = false;
     hasCompleted = false;
     lastResult = null;
+  }
+
+  function startReflection() {
+    resetAnswers();
     showScreen('question-screen');
     renderQuestion();
     trackOnce('emotion_reflection_start');
@@ -85,7 +106,7 @@
     const options = getOptions(currentQuestion, currentStep);
     const grid = $('options-grid');
     grid.innerHTML = '';
-    options.forEach(option => {
+    options.forEach((option, index) => {
       const button = document.createElement('button');
       button.className = 'option-btn';
       const emoji = document.createElement('span');
@@ -94,13 +115,13 @@
       const label = document.createElement('span');
       label.textContent = option.text;
       button.append(emoji, label);
-      button.addEventListener('click', () => selectOption(option.emotion, button));
+      button.addEventListener('click', () => selectOption(option.emotion, index, button));
       grid.appendChild(button);
     });
     updateMiniIceberg();
   }
 
-  function selectOption(emotion, button) {
+  function selectOption(emotion, option, button) {
     if (isTransitioning) return;
     isTransitioning = true;
     document.querySelectorAll('.option-btn').forEach(control => {
@@ -109,13 +130,14 @@
     });
     setTimeout(() => {
       if (currentStep === 'surface') {
-        answers.surface.push(emotion);
+        pending = { question: currentQuestion, surface: emotion, surfaceOption: option };
         currentStep = 'deep';
         isTransitioning = false;
         renderQuestion();
         return;
       }
-      answers.deep.push(emotion);
+      picks.push({ ...pending, deep: emotion, deepOption: option });
+      pending = null;
       if (currentQuestion === 4) trackOnce('emotion_reflection_halfway');
       currentQuestion += 1;
       currentStep = 'surface';
@@ -138,47 +160,161 @@
         container.appendChild(dot);
       });
     };
-    addDots($('surface-tags'), answers.surface, 30, '#7ED6F5');
-    addDots($('deep-tags'), answers.deep, 75, '#2E86AB');
+    addDots($('surface-tags'), pending ? [...picks, pending] : picks, 30, '#7ED6F5');
+    addDots($('deep-tags'), picks, 75, '#2E86AB');
   }
 
-  function rank(values, order) {
-    return order
-      .map(emotion => ({ emotion, count: values.filter(value => value === emotion).length }))
-      .sort((left, right) => right.count - left.count || order.indexOf(left.emotion) - order.indexOf(right.emotion))
-      .filter(item => item.count > 0)
-      .slice(0, 3)
-      .map(item => item.emotion);
+  // Most frequent first. A tie goes to the word further from what was shown, then to the one picked first.
+  function rank(list, key) {
+    const found = new Map();
+    list.forEach((pick, index) => {
+      const item = found.get(pick[key]) || { emotion: pick[key], count: 0, gap: 0, first: index };
+      item.count += 1;
+      item.gap += pick.gap;
+      found.set(pick[key], item);
+    });
+    return [...found.values()].sort((a, b) => b.count - a.count || b.gap - a.gap || a.first - b.first);
   }
 
-  function calculateResult() {
-    const topSurface = rank(answers.surface, SURFACE_ORDER);
-    const topDeep = rank(answers.deep, DEEP_ORDER);
-    const primaryDeep = topDeep[0] || 'calm';
-    return { type: TYPE_BY_DEEP[primaryDeep] || 'crystal', topSurface, topDeep };
+  // First pick with the highest score.
+  function best(list, score) {
+    return list.reduce((top, pick) => (!top || score(pick) > score(top) ? pick : top), null);
+  }
+
+  // Pure: the same answers always give the same reading.
+  function readAnswers(list) {
+    const all = list.map(pick => ({ ...pick, gap: GAP[pick.surface][DEEP_ORDER.indexOf(pick.deep)] }));
+    const deep = rank(all, 'deep');
+    const surface = rank(all, 'surface');
+    const [first, second] = deep;
+    const tied = deep.filter(item => item.count === first.count).length;
+    // One feeling repeats and every other came up once: there is no second feeling to pair it with.
+    const solo = first.count > 1 && second.count === 1;
+    const lead = tied > 2 ? 'many' : tied === 2 ? 'tie' : first.count - second.count === 1 ? 'close' : 'clear';
+    const differs = pick => pick.gap >= DIFFERENT;
+    const diff = all.filter(differs).length;
+    const level = diff <= 3 ? 'low' : diff <= 6 ? 'some' : diff <= 8 ? 'often' : 'nearly';
+
+    const far = best(all, pick => pick.gap * 10 + (pick.deep === first.emotion ? 2 : pick.deep === second.emotion ? 1 : 0));
+    const near = best(all.filter(pick => !differs(pick)), pick => -pick.gap * 10 + (pick.surface === surface[0].emotion ? 1 : 0));
+    const single = all.filter(pick => deep.find(item => item.emotion === pick.deep).count === 1);
+    const odd = best(single.filter(pick => pick !== far && pick !== near), pick => pick.gap);
+
+    const count = group => all.filter(pick => group.includes(pick.question) && differs(pick)).length;
+    const close = count(CLOSE_PEOPLE);
+    const task = count(ABILITY);
+    const place = close > task ? 'close' : task > close ? 'task' : close >= 2 ? 'both' : 'neither';
+
+    return {
+      type: TYPE_BY_DEEP[first.emotion],
+      topSurface: surface.slice(0, 3).map(item => item.emotion),
+      topDeep: deep.slice(0, 3).map(item => item.emotion),
+      lead, diff, level, far, near, odd, hasSingle: single.length > 0,
+      solo,
+      mix: solo ? 'solo' : [first.emotion, second.emotion].sort((a, b) => DEEP_ORDER.indexOf(a) - DEEP_ORDER.indexOf(b)).join('_'),
+      deepCounts: deep.filter((item, index) => index < (solo ? 1 : 2) || item.count === first.count),
+      surfaceCounts: surface.filter(item => item.count === surface[0].count),
+      covered: rank(all.filter(pick => pick.surface === surface[0].emotion && differs(pick)), 'deep'),
+      place, close, task, all
+    };
   }
 
   function showResult() {
-    lastResult = calculateResult();
+    lastResult = readAnswers(picks);
     hasCompleted = true;
     showScreen('result-screen');
     renderResult(lastResult);
     trackOnce('emotion_reflection_complete');
   }
 
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  const word = emotion => t(`emotions.${emotion}`, emotion);
+
+  function renderChips(id, items) {
+    const list = $(id);
+    list.replaceChildren(...items.map(item => {
+      const chip = el('li', 'reading-chip', word(item.emotion));
+      chip.append(' ', el('strong', '', String(item.count)));
+      return chip;
+    }));
+    list.hidden = items.length === 0;
+  }
+
+  function answerRow(labelKey, emotion, text) {
+    const row = el('div', 'reading-answer');
+    row.append(el('dt', '', `${t(`reading.ui.${labelKey}`)} · ${word(emotion)}`), el('dd', '', text));
+    return row;
+  }
+
+  // One scenario: what happened, what was shown, what was felt, and the authored reading of that pair.
+  function renderMoment(id, pick, fallbackKey) {
+    const box = $(id);
+    if (!pick) {
+      box.replaceChildren(el('p', 'reading-text', t(`reading.ui.${fallbackKey}`)));
+      return;
+    }
+    const base = `questions.q${pick.question}`;
+    const answers = el('dl', 'reading-answers');
+    answers.append(
+      answerRow('shown', pick.surface, t(`${base}.surface${pick.surfaceOption}.text`)),
+      answerRow('felt', pick.deep, t(`${base}.deep${pick.deepOption}.text`))
+    );
+    box.replaceChildren(
+      el('p', 'reading-scenario', t(`${base}.scenario`)),
+      answers,
+      el('p', 'reading-text', t(`reading.pair.${pick.surface}_${pick.deep}`))
+    );
+  }
+
   function renderResult(result) {
     $('result-type-name').textContent = t(`results.${result.type}.name`, result.type);
-    $('result-type-desc').textContent = t(`results.${result.type}.desc`, 'An authored reflection label.');
-    const surface = t(`emotions.${result.topSurface[0]}`, result.topSurface[0] || '—');
-    const deep = t(`emotions.${result.topDeep[0]}`, result.topDeep[0] || '—');
-    $('result-narrative').textContent = t('result.narrative', 'Most selected outward word: {surface}. Most selected inner word: {deep}.')
-      .replace('{surface}', surface).replace('{deep}', deep);
+    $('result-type-desc').textContent = t(`results.${result.type}.desc`);
+    $('result-narrative').textContent = t(`reading.mix.${result.mix}`);
+    renderChips('reading-deep', result.deepCounts);
+    $('reading-lead').hidden = result.solo;
+    $('reading-lead').textContent = t(`reading.lead.${result.lead}`);
+    $('reading-diff').textContent = `${result.diff} / ${TOTAL_QUESTIONS}`;
+    $('reading-level').textContent = t(`reading.level.${result.level}`);
+
+    renderMoment('reading-far', result.far);
+    $('reading-say').textContent = t(`reading.say.q${result.far.question}_${result.far.deepOption}`);
+    renderMoment('reading-near', result.near, 'nearNone');
+
+    renderChips('reading-surface', result.surfaceCounts);
+    $('reading-cover').textContent = result.covered.length
+      ? t(`reading.cover.${result.topSurface[0]}`) : t('reading.ui.coverNone');
+    renderChips('reading-covered', result.covered);
+
+    $('reading-close').textContent = `${result.close} / ${CLOSE_PEOPLE.length}`;
+    $('reading-task').textContent = `${result.task} / ${ABILITY.length}`;
+    $('reading-place').textContent = t(`reading.place.${result.place}`);
+
+    $('reading-odd-block').hidden = !result.odd && result.hasSingle;
+    renderMoment('reading-odd', result.odd, 'oddNone');
+
+    $('reading-all').replaceChildren(...result.all.map(pick => {
+      const item = el('li', 'reading-item');
+      const label = pick.gap < DIFFERENT ? 'g1' : pick.gap === DIFFERENT ? 'g2' : 'g3';
+      item.append(
+        el('p', 'reading-scenario', t(`questions.q${pick.question}.scenario`)),
+        el('p', 'reading-choice', t(`questions.q${pick.question}.surface${pick.surfaceOption}.text`)),
+        el('p', 'reading-choice', t(`questions.q${pick.question}.deep${pick.deepOption}.text`)),
+        el('p', 'reading-pair', `${word(pick.surface)} → ${word(pick.deep)} · ${t(`reading.ui.${label}`)}`)
+      );
+      return item;
+    }));
     placeResultTags(result);
   }
 
   function placeResultTags(result) {
-    const surfacePositions = [{ x: 180, y: 80 }, { x: 180, y: 94 }, { x: 180, y: 107 }];
-    const deepPositions = [{ x: 180, y: 210 }, { x: 130, y: 250 }, { x: 230, y: 250 }];
+    const surfacePositions = [{ x: 180, y: 103 }];
+    const deepPositions = [{ x: 180, y: 220 }, { x: 180, y: 255 }, { x: 180, y: 290 }];
     const draw = (container, values, positions, className) => {
       container.innerHTML = '';
       values.forEach((emotion, index) => {
@@ -192,7 +328,7 @@
         container.appendChild(text);
       });
     };
-    draw($('result-surface-tags'), result.topSurface, surfacePositions, 'surface');
+    draw($('result-surface-tags'), result.topSurface.slice(0, 1), surfacePositions, 'surface');
     draw($('result-deep-tags'), result.topDeep, deepPositions, 'deep');
   }
 
@@ -262,7 +398,8 @@
     $('retry-btn')?.addEventListener('click', () => {
       if (!hasCompleted) return;
       trackOnce('emotion_reflection_retry');
-      hasCompleted = false;
+      resetAnswers();
+      $('reading-more').open = false;
       showScreen('start-screen');
     });
 

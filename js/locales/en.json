@@ -14,8 +14,8 @@
     "title": "Emotion Iceberg Reflection",
     "subtitle": "Compare the outward and inner feeling words you choose in ten everyday scenarios.",
     "startBtnEnhanced": "Start the reflection",
-    "method": "Method: each scenario asks for one outward response and one inner feeling word. The page counts each list separately; ties follow the published word order.",
-    "rule": "The metaphor label is chosen only from the most frequent inner word: anger/passion, loneliness/sadness, tenderness/anxiety, fear, confusion, or calm.",
+    "method": "Method: each scenario asks for one outward response and one inner feeling word. The result reads how far apart the two were, using a table this page set in advance.",
+    "rule": "The iceberg name follows your most frequent inner word: anger/passion, loneliness/sadness, tenderness/anxiety, fear, confusion, or calm. A tie goes to the word furthest from what you showed, then to the one you chose first.",
     "boundary": "This authored reflection cannot reveal hidden emotions and is not a diagnosis or validated psychological assessment.",
     "source": "Background: an affect-labeling study; it does not validate this reflection"
   },
@@ -475,27 +475,27 @@
   "results": {
     "volcano": {
       "name": "Volcano Iceberg",
-      "desc": "This metaphor is mapped from your most frequently selected inner word."
+      "desc": "The name used when a hot inner word, anger or passion, came up most."
     },
     "aurora": {
       "name": "Aurora Iceberg",
-      "desc": "This metaphor is mapped from your most frequently selected inner word."
+      "desc": "The name used when loneliness or sadness came up most."
     },
     "coral": {
       "name": "Coral Iceberg",
-      "desc": "This metaphor is mapped from your most frequently selected inner word."
+      "desc": "The name used when tenderness or anxiety, both ways of caring how things turn out, came up most."
     },
     "abyss": {
       "name": "Deep Sea Iceberg",
-      "desc": "This metaphor is mapped from your most frequently selected inner word."
+      "desc": "The name used when fear came up most."
     },
     "crystal": {
       "name": "Crystal Iceberg",
-      "desc": "This metaphor is mapped from your most frequently selected inner word."
+      "desc": "The name used when calm came up most on the inside too."
     },
     "fog": {
       "name": "Fog Iceberg",
-      "desc": "This metaphor is mapped from your most frequently selected inner word."
+      "desc": "The name used when confusion, a feeling not yet sorted out, came up most."
     }
   },
   "result": {
@@ -507,7 +507,6 @@
     "nextTitle": "Choose one practical next step",
     "plannerAction": "Build a now-next-later action card",
     "stressAction": "Check current stress signals",
-    "narrative": "Most selected outward word: {surface}. Most selected inner word: {deep}.",
     "attachmentAction": "Explore attachment style",
     "hspAction": "Check sensory sensitivity"
   },
@@ -517,5 +516,168 @@
     "text": "Try this ten-scenario emotion-word reflection.",
     "success": "Link copied.",
     "unavailable": "Sharing is unavailable."
+  },
+  "reading": {
+    "ui": {
+      "diff": "Scenarios where outside and inside differed",
+      "far": "Where outside and inside were furthest apart",
+      "shown": "You showed",
+      "felt": "You felt",
+      "say": "Something you could say in that moment",
+      "more": "Read more of your answers",
+      "near": "Where outside and inside were closest",
+      "nearNone": "There was no scenario where the two were close. All ten times, you picked a feeling different from what you showed.",
+      "cover": "Your most common outside, and what was under it",
+      "coverNone": "When you showed this side, the feeling underneath was not very different.",
+      "place": "With people close to you, and when your ability is on the line",
+      "placeClose": "Differed with people close to you",
+      "placeTask": "Differed when your ability was on the line",
+      "odd": "A feeling you picked only once",
+      "oddNone": "No feeling came up just once. Each one you picked came back at least one more time.",
+      "all": "All ten of your answers",
+      "g1": "Close",
+      "g2": "Different",
+      "g3": "Very different",
+      "how": "The distance comes from a table this page set in advance for its 4 outward responses and 9 inner words. It is not a psychological test score."
+    },
+    "lead": {
+      "clear": "One inner feeling came up at least two more times than any other.",
+      "close": "Your first and second inner feelings were only one pick apart, so they are read together.",
+      "tie": "Two inner feelings came up equally often. The iceberg name comes from the one that was further from what you showed, or that appeared first.",
+      "many": "Three or more inner feelings came up equally often, so one label does not fit well. This reads the two that were further from what you showed, or that appeared first."
+    },
+    "level": {
+      "low": "For the most part, you showed about what you felt.",
+      "some": "Sometimes you showed what you felt, and sometimes something else.",
+      "often": "In many scenarios, you picked a feeling that did not match what you showed.",
+      "nearly": "In nearly every scenario, your outside alone would not have told anyone what you felt."
+    },
+    "pair": {
+      "calm_angry": "You let it go calmly, but there was an edge underneath. When you are that quiet, it is hard to tell you are angry.",
+      "calm_passionate": "You looked composed while something inside was already fired up. How much you wanted it may not have come across.",
+      "calm_lonely": "You acted fine but felt left on your own. It is a quiet moment, so it is easy for nobody to come over.",
+      "calm_sad": "You did not show it, but your mood had dropped. You may have been trying to deal with the hurt by yourself.",
+      "calm_tender": "You kept it low-key, but your heart was in it. This is closer to quiet affection than to hiding.",
+      "calm_anxious": "You were still on the outside and busy in your head. Looking that calm, you may not have been asked if you were worried.",
+      "calm_fearful": "You were scared and put a steady face in front of it. That also means you kept going while afraid.",
+      "calm_confused": "You looked like you had it sorted out, but inside you could not find the thread.",
+      "calm_calm": "Outside and inside were both quiet. This looks less like holding back and more like being fine.",
+      "cheerful_angry": "You answered brightly, but there was an edge underneath. Going by the smile, nobody would guess you were angry.",
+      "cheerful_passionate": "The energy inside came straight through in your brightness. You did not hide that you were excited.",
+      "cheerful_lonely": "You looked bright and still felt alone. Few combinations here are further apart.",
+      "cheerful_sad": "You brushed it off brightly, and the hurt stayed afterward. The other person will probably remember only the smile.",
+      "cheerful_tender": "There was real care inside the light words. You kept it breezy, but it pointed the same way.",
+      "cheerful_anxious": "You spoke brightly first, but the worry did not move. You may have been reassuring yourself too.",
+      "cheerful_fearful": "The more afraid you were, the brighter you acted. People next to you probably had no idea.",
+      "cheerful_confused": "You smiled first without quite knowing what you felt. The smile bought you some time.",
+      "cheerful_calm": "You kept it light, and inside you were at ease. This does not look like a put-on smile.",
+      "indifferent_angry": "You acted uninterested, but you were actually angry. Some of it may have leaked out as coldness.",
+      "indifferent_passionate": "You played it cool while you were burning inside. You may not have wanted anyone to see how much you hoped.",
+      "indifferent_lonely": "You looked like you did not care, but you wanted someone to notice. Keeping your distance makes this feeling lonelier.",
+      "indifferent_sad": "You acted as if nothing happened, but you were hurt. It was more than the nothing you made it look like.",
+      "indifferent_tender": "You seemed flat, but you were moved. The other person may not know how much you cared.",
+      "indifferent_anxious": "You acted like it was nothing, but it kept bothering you. The worry got hidden completely behind the shrug.",
+      "indifferent_fearful": "Behind the blank face you were frightened. Calling it no big deal may have made it less scary.",
+      "indifferent_confused": "You did not react, and that was not lack of interest. Your feelings were tangled.",
+      "indifferent_calm": "You looked unbothered, and you mostly were. There was almost nothing hidden here.",
+      "confident_angry": "There was anger mixed into your confidence. You may have made your point and left out that you were angry.",
+      "confident_passionate": "You looked sure, and you were just as fired up inside. Both moved in the same direction.",
+      "confident_lonely": "You looked fine on your own, but there was an empty spot inside. That can make it harder to ask for company.",
+      "confident_sad": "You stepped up bravely while feeling low. You may have been too busy being strong to be sad.",
+      "confident_tender": "Stepping forward came from the feeling itself. You showed care or gratitude by doing something.",
+      "confident_anxious": "You looked certain and were not. The better you pull this off, the less anyone knows you were worried.",
+      "confident_fearful": "You chose your boldest face when you were most afraid. The courage was real, and so was the fear.",
+      "confident_confused": "You stepped up like someone with the answer, but inside you were lost. From that spot it is hard to ask for help.",
+      "confident_calm": "You were confident, and nothing inside was shaking. This does not look like forced confidence."
+    },
+    "mix": {
+      "angry_passionate": "Anger and passion both came up often. Where something felt unfair, you also had the drive to change it.",
+      "angry_lonely": "Anger and loneliness both came up often. This may be anger about being left out, not about wanting distance.",
+      "angry_sad": "Anger and sadness both came up often. After the heat, some hurt tends to remain.",
+      "angry_tender": "Anger and tenderness both came up often. Your anger seems to grow when someone or something you care about is involved.",
+      "angry_anxious": "Anger and anxiety both came up often. Being mad at others and doubting yourself took turns.",
+      "angry_fearful": "Anger and fear both came up often. Part of you wanted to push back and part wanted to step away.",
+      "angry_confused": "Anger and confusion both came up often. You knew you were angry, but not what to do first.",
+      "angry_calm": "What makes you angry and what truly does not bother you were clearly separate. You did not pick anger for just anything.",
+      "passionate_lonely": "Passion and loneliness both came up often. Next to wanting to do well, you missed having someone to share it with.",
+      "passionate_sad": "Passion and sadness both came up often. The higher the hope, the further the drop when things went wrong.",
+      "passionate_tender": "Passion and tenderness both came up often. With tasks and with people, your heart moved first.",
+      "passionate_anxious": "Passion and anxiety both came up often. The more you wanted something, the more you worried it would go wrong.",
+      "passionate_fearful": "Passion and fear both came up often. The same chance made you want to jump in and hold back.",
+      "passionate_confused": "Passion and confusion both came up often. You have plenty of energy and are still choosing the direction.",
+      "passionate_calm": "You sorted what to get fired up about from what to let pass. You did not spend energy everywhere.",
+      "lonely_sad": "Loneliness and sadness both came up often. Feeling left on your own turned into hurt.",
+      "lonely_tender": "Loneliness and tenderness both came up often. Missing someone and feeling the gap sat side by side.",
+      "lonely_anxious": "Loneliness and anxiety both came up often. When no message or invitation came, you tended to look for the reason in yourself.",
+      "lonely_fearful": "Loneliness and fear both came up often. Feeling you had to handle it alone may have made it scarier.",
+      "lonely_confused": "Loneliness and confusion both came up often. You wanted someone near but did not know what you would say.",
+      "lonely_calm": "There were lonely moments, and moments that were truly fine. Being on your own was not always hard.",
+      "sad_tender": "Sadness and tenderness both came up often. When you care, what you could not do for someone stays with you.",
+      "sad_anxious": "Sadness and anxiety both came up often. After something hurt, the worry that you were not enough followed.",
+      "sad_fearful": "Sadness and fear both came up often. The weight of what happened and the fear of what comes next were both there.",
+      "sad_confused": "Sadness and confusion both came up often. You were hurt and stuck on where to begin.",
+      "sad_calm": "Some things hurt you and others did not touch you. Not every remark got through.",
+      "tender_anxious": "Tenderness and anxiety both came up often. The more someone mattered, the more you worried about losing them.",
+      "tender_fearful": "Tenderness and fear both came up often. It mattered to you, so you were afraid of ruining it.",
+      "tender_confused": "Tenderness and confusion both came up often. You wanted to help and kept wondering what the right way was.",
+      "tender_calm": "You gave your heart where it mattered and stayed easy about the rest. It is clear what you care about.",
+      "anxious_fearful": "Anxiety and fear both came up often. When you could not know the outcome, you pictured the bad one first.",
+      "anxious_confused": "Anxiety and confusion both came up often. The worries went in several directions and would not settle into one.",
+      "anxious_calm": "What makes you anxious and what leaves you at ease split clearly. You were not always anxious; certain situations set it off.",
+      "fearful_confused": "Fear and confusion both came up often. Not knowing what comes next is where you froze most.",
+      "fearful_calm": "You were steady with everyday things and scared before the big ones. The two feelings live in different places.",
+      "confused_calm": "Settled moments and tangled ones alternated. Even when you could not sort things out, not everything shook.",
+      "solo": "Only the feeling below kept coming back. Every other feeling passed through just once."
+    },
+    "say": {
+      "q0_0": "I wanted to come too. Will you ask me next time?",
+      "q0_1": "Seeing you all go made me feel a bit lonely. Can we do something when you're back?",
+      "q0_2": "It hurt and made me angry that you didn't tell me. I'd like to hear why.",
+      "q1_0": "I'd like to know how my idea came across. Could you name one thing that's missing?",
+      "q1_1": "I didn't like being cut off. Please hear the whole idea before deciding.",
+      "q1_2": "I was a little hurt that we just moved on. Could we go back to it for five minutes?",
+      "q1_3": "I really want to show you this idea. Can I bring back a small version?",
+      "q2_0": "We've talked less lately and I've been worrying on my own. Is something going on?",
+      "q2_1": "I've missed your voice. Can we talk for ten minutes today?",
+      "q2_2": "I got angry because your replies kept coming late. If you're busy, just tell me.",
+      "q2_3": "I'm worried about you and I miss you. Tell me if you need anything.",
+      "q3_0": "What I just saw is the best moment of someone else's day. That's enough scrolling for today.",
+      "q3_1": "I'm envious, and it stings. Which part of it do I really want?",
+      "q3_2": "Looking at this is making me bitter. I'm closing the app for today.",
+      "q4_0": "I'm scared I'll fail. However it goes, will you have dinner with me after?",
+      "q4_1": "I'm so nervous I feel sick. Will you listen to just my first line?",
+      "q4_2": "Honestly, I'm really excited about this. Want to see what I've prepared?",
+      "q4_3": "I don't know what they'll ask and I feel lost. Can you help me guess three questions?",
+      "q5_0": "Maybe it was a joke, but it hurt me. Please don't bring that up.",
+      "q5_1": "I didn't like what you just said. Don't talk to me that way.",
+      "q5_2": "I can't stop thinking about what they said. What do you think? Be honest.",
+      "q6_0": "It hurts to see you hurting. I'll just stay with you today.",
+      "q6_1": "I'm sorry I can't fix this. I'll listen any time you want to talk.",
+      "q6_2": "I'm angry that this happened to you. It isn't your fault.",
+      "q6_3": "I'm not sure how to help. Do you want me to listen, or look for a solution with you?",
+      "q7_0": "My weekend feels a bit empty. Want to go for a short walk?",
+      "q7_2": "Nothing has to get done today. I'll do one thing I like and rest after that.",
+      "q7_3": "I can't tell if I'm enjoying this or feeling empty. I'll eat first and think later.",
+      "q8_0": "I'm truly sorry. It has been on my mind. What should I do first?",
+      "q8_1": "I was afraid of what you'd think, so I spoke up late. It was my mistake.",
+      "q8_2": "I'm really angry at myself. Still, today I'll start with one thing I can fix.",
+      "q8_3": "I don't know where to start fixing this. Can we decide the order together?",
+      "q9_0": "I keep wondering if I'm good enough for this. What do you think I do well?",
+      "q9_1": "Honestly, I've wanted this for a long time. I'd love to do it.",
+      "q9_2": "I want to take it, but I'm scared of failing. Can we look at my biggest worry together?",
+      "q9_3": "This means a lot to me. Thank you for thinking of me."
+    },
+    "cover": {
+      "calm": "This is what was there when you stayed calm. Because you look composed, people can miss that you need a hand.",
+      "cheerful": "This is what was there when you were bright. Looking after the mood, you may have put your own story second.",
+      "indifferent": "This is what was there when you acted uninterested. You may have played it cool exactly because it mattered.",
+      "confident": "This is what was there when you stepped up. Looking solid can make it hard to say you are struggling."
+    },
+    "place": {
+      "close": "Outside and inside differed more often with people close to you. When a relationship is at stake, you may think twice before saying the honest thing.",
+      "task": "Outside and inside differed more often when your ability was on the line. Where you are being judged, you may put your feelings away.",
+      "both": "They differed just as often in both places. Whoever is in front of you, you tend to put your feelings away first.",
+      "neither": "They rarely differed in either place. With people and with work, what you showed was close to what you felt."
+    }
   }
 }

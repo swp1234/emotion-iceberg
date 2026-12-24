@@ -15,7 +15,7 @@
 
   <link rel="canonical" href="https://dopabrain.com/emotion-iceberg/">
   <meta name="theme-color" content="#DFEAF6">
-  <link rel="manifest" href="manifest.json?v=20261224-3">
+  <link rel="manifest" href="manifest.json?v=20261225-1">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-192.svg">
 
@@ -64,7 +64,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=20261224-3">
+  <link rel="stylesheet" href="css/style.css?v=20261225-1">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
@@ -92,8 +92,8 @@
         </div>
         <div class="card start-card">
           <div class="trust-panel">
-            <p data-i18n="app.method">Method: each scenario asks for one outward response and one inner feeling word. The page counts each list separately; ties follow the published word order.</p>
-            <p data-i18n="app.rule">The metaphor label is chosen only from the most frequent inner word: anger/passion, loneliness/sadness, tenderness/anxiety, fear, confusion, or calm.</p>
+            <p data-i18n="app.method">Method: each scenario asks for one outward response and one inner feeling word. The result reads how far apart the two were, using a table this page set in advance.</p>
+            <p data-i18n="app.rule">The iceberg name follows your most frequent inner word: anger/passion, loneliness/sadness, tenderness/anxiety, fear, confusion, or calm. A tie goes to the word furthest from what you showed, then to the one you chose first.</p>
             <p data-i18n="app.boundary">This authored reflection cannot reveal hidden emotions and is not a diagnosis or validated psychological assessment.</p>
             <a href="https://pubmed.ncbi.nlm.nih.gov/17576282/" target="_blank" rel="noopener noreferrer" data-i18n="app.source">Background: an affect-labeling study; it does not validate this reflection</a>
           </div>
@@ -143,20 +143,66 @@
           <p class="result-kicker" data-i18n="result.kicker">Your selected-word pattern</p>
           <h2 id="result-type-name" class="result-type-name"></h2>
           <p id="result-type-desc" class="result-type-desc"></p>
-          <p class="result-boundary" data-i18n="result.boundary">This metaphor summarizes your selections. It does not reveal hidden feelings, measure emotional health, or compare you with other people.</p>
         </div>
+
+        <!-- Everything inside data-answer-reading is written from the answers -->
+        <div class="reading-core" data-answer-reading>
+          <p class="result-narrative" id="result-narrative"></p>
+          <ul class="reading-chips" id="reading-deep"></ul>
+          <p class="reading-text" id="reading-lead"></p>
+          <p class="reading-stat"><span data-i18n="reading.ui.diff">Scenarios where outside and inside differed</span> <strong id="reading-diff"></strong></p>
+          <p class="reading-text" id="reading-level"></p>
+        </div>
+        <p class="result-boundary" data-i18n="result.boundary">This metaphor summarizes your selections. It does not reveal hidden feelings, measure emotional health, or compare you with other people.</p>
+
+        <div class="card reading-block" data-answer-reading>
+          <h3 class="reading-title" data-i18n="reading.ui.far">Where outside and inside were furthest apart</h3>
+          <div id="reading-far"></div>
+          <h4 class="reading-subtitle" data-i18n="reading.ui.say">Something you could say in that moment</h4>
+          <p class="reading-say" id="reading-say"></p>
+        </div>
+
         <div class="result-iceberg-wrap" id="result-iceberg-wrap">
           <svg viewBox="0 0 360 420" class="result-iceberg-svg" id="result-iceberg-svg" aria-hidden="true">
             <rect x="0" y="145" width="360" height="2" rx="1" fill="#2E86AB" opacity="0.4"/>
             <polygon points="180,30 240,140 120,140" fill="#7ED6F5" opacity="0.8" class="result-ice-top"/>
             <polygon points="80,155 280,155 310,240 270,380 90,380 50,240" fill="#2E86AB" opacity="0.5" class="result-ice-bottom"/>
-            <text x="180" y="120" text-anchor="middle" fill="#12343B" font-size="12" font-weight="700" data-i18n="result.aboveLabel">Outward choices</text>
-            <text x="180" y="175" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700" data-i18n="result.belowLabel">Inner-word choices</text>
+            <text x="180" y="125" text-anchor="middle" fill="#12343B" font-size="12" font-weight="700" data-i18n="result.aboveLabel">Outward choices</text>
+            <text x="180" y="175" text-anchor="middle" class="emotion-tag deep" font-size="12" font-weight="700" data-i18n="result.belowLabel">Inner-word choices</text>
             <g id="result-surface-tags"></g>
             <g id="result-deep-tags"></g>
           </svg>
         </div>
-        <p class="result-narrative" id="result-narrative"></p>
+        <div data-answer-reading>
+          <details class="card reading-more" id="reading-more">
+            <summary data-i18n="reading.ui.more">Read more of your answers</summary>
+            <div class="reading-section">
+              <h3 class="reading-title" data-i18n="reading.ui.near">Where outside and inside were closest</h3>
+              <div id="reading-near"></div>
+            </div>
+            <div class="reading-section">
+              <h3 class="reading-title" data-i18n="reading.ui.cover">Your most common outside, and what was under it</h3>
+              <ul class="reading-chips" id="reading-surface"></ul>
+              <p class="reading-text" id="reading-cover"></p>
+              <ul class="reading-chips" id="reading-covered"></ul>
+            </div>
+            <div class="reading-section">
+              <h3 class="reading-title" data-i18n="reading.ui.place">With people close to you, and when your ability is on the line</h3>
+              <p class="reading-stat"><span data-i18n="reading.ui.placeClose">Differed with people close to you</span> <strong id="reading-close"></strong></p>
+              <p class="reading-stat"><span data-i18n="reading.ui.placeTask">Differed when your ability was on the line</span> <strong id="reading-task"></strong></p>
+              <p class="reading-text" id="reading-place"></p>
+            </div>
+            <div class="reading-section" id="reading-odd-block">
+              <h3 class="reading-title" data-i18n="reading.ui.odd">A feeling you picked only once</h3>
+              <div id="reading-odd"></div>
+            </div>
+            <div class="reading-section">
+              <h3 class="reading-title" data-i18n="reading.ui.all">All ten of your answers</h3>
+              <ol class="reading-list" id="reading-all"></ol>
+            </div>
+          </details>
+        </div>
+        <p class="reading-note" data-i18n="reading.ui.how">The distance comes from a table this page set in advance for its 4 outward responses and 9 inner words. It is not a psychological test score.</p>
         <div class="related-tests">
           <h3 data-i18n="result.nextTitle">Choose one practical next step</h3>
           <div class="related-grid">
@@ -177,11 +223,11 @@
   </main>
 
 
-  <script src="js/i18n.js?v=20261224-3"></script>
-  <script src="js/app.js?v=20261224-3"></script>
+  <script src="js/i18n.js?v=20261225-1"></script>
+  <script src="js/app.js?v=20261225-1"></script>
   <script>
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js?v=20261224-3').catch(() => {});
+      navigator.serviceWorker.register('sw.js?v=20261225-1').catch(() => {});
     }
   </script>
     <script src="/portal/js/viral-challenge-bar.js" defer></script>

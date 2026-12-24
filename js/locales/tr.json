@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Duygu Buzdağı Yansıtması",
-    "description": "On günlük durumda seçtiğiniz dış tepki ve iç duygu sözcüklerini karşılaştırın.",
+    "description": "On günlük durumda seçtiğin dış tepki ve iç duygu sözcüklerini karşılaştır.",
     "timeEstimate": "~3 dk • 10 durum • 20 seçim"
   },
   "a11y": {
@@ -12,10 +12,10 @@
   },
   "app": {
     "title": "Duygu Buzdağı Yansıtması",
-    "subtitle": "Görünür tepkilerinizle seçtiğiniz iç duygu sözcüklerini karşılaştırın.",
+    "subtitle": "Görünür tepkilerinle seçtiğin iç duygu sözcüklerini karşılaştır.",
     "startBtnEnhanced": "Yansıtmayı başlat",
-    "method": "Yöntem: her durumda bir dış tepki ve bir iç duygu sözcüğü seçilir. İki liste ayrı sayılır; eşitlikte yayımlanan sözcük sırası kullanılır.",
-    "rule": "Metafor yalnızca en sık seçilen iç sözcüğe göre belirlenir: öfke/tutku, yalnızlık/üzüntü, şefkat/kaygı, korku, kafa karışıklığı veya sakinlik.",
+    "method": "Yöntem: her durumda bir dış tepki ve bir iç duygu sözcüğü seçersin. Sonuç, ikisinin ne kadar uzak olduğunu bu sayfanın önceden belirlediği bir tabloyla okur.",
+    "rule": "Buzdağının adı en sık seçtiğin iç sözcüğe göre belirlenir: öfke/tutku, yalnızlık/hüzün, şefkat/kaygı, korku, kafa karışıklığı veya sakinlik. Eşitlikte gösterdiğine daha uzak olan, o da eşitse önce seçilen alınır.",
     "boundary": "Bu kurgusal yansıtma gizli duyguları ortaya çıkarmaz; tanı veya doğrulanmış psikolojik değerlendirme değildir.",
     "source": "Arka plan: duyguyu adlandırma çalışması; bu yansıtmayı doğrulamaz"
   },
@@ -23,8 +23,8 @@
     "scenario": "Senaryo",
     "surfaceStep": "Dış tepki",
     "deepStep": "İç sözcük",
-    "surfaceQ": "En çok hangi tepkiyi gösterirdiniz?",
-    "deepQ": "Kendiniz için hangi duygu sözcüğünü seçerdiniz?"
+    "surfaceQ": "En çok hangi tepkiyi gösterirdin?",
+    "deepQ": "Kendin için hangi duygu sözcüğünü seçerdin?"
   },
   "questions": {
     "q0": {
@@ -469,45 +469,44 @@
     "sad": "Hüzün",
     "passionate": "Tutku",
     "tender": "Şefkat",
-    "confused": "Kargaşa",
+    "confused": "Kafa karışıklığı",
     "fearful": "Korku"
   },
   "results": {
     "volcano": {
-      "name": "Yanardağı Buzdağı",
-      "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
+      "name": "Yanardağ Buzdağı",
+      "desc": "Öfke ya da tutku en çok çıktığında verilen ad."
     },
     "aurora": {
       "name": "Kutup Işığı Buzdağı",
-      "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
+      "desc": "Yalnızlık ya da hüzün en çok çıktığında verilen ad."
     },
     "coral": {
       "name": "Mercan Buzdağı",
-      "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
+      "desc": "Şefkat ya da kaygı, yani bir şeyi önemseme hâli en çok çıktığında verilen ad."
     },
     "abyss": {
       "name": "Derin Deniz Buzdağı",
-      "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
+      "desc": "Korku en çok çıktığında verilen ad."
     },
     "crystal": {
       "name": "Kristal Buzdağı",
-      "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
+      "desc": "İçeride de en çok sakinlik çıktığında verilen ad."
     },
     "fog": {
       "name": "Sis Buzdağı",
-      "desc": "Bu metafor en sık seçtiğiniz iç sözcükten eşlenir."
+      "desc": "Henüz toparlanmamış bir duygu olan kafa karışıklığı en çok çıktığında verilen ad."
     }
   },
   "result": {
-    "kicker": "Seçtiğiniz sözcük düzeni",
-    "boundary": "Bu metafor yalnızca seçimlerinizi özetler; gizli duyguları açığa çıkarmaz, sağlığı ölçmez veya sizi başkalarıyla karşılaştırmaz.",
+    "kicker": "Seçtiğin sözcük düzeni",
+    "boundary": "Bu metafor yalnızca seçimlerini özetler; gizli duyguları açığa çıkarmaz, sağlığı ölçmez ve seni başkalarıyla karşılaştırmaz.",
     "aboveLabel": "Dış seçimler",
     "belowLabel": "İç sözcükler",
     "retry": "Yeniden yansıt",
-    "nextTitle": "Pratik bir sonraki adım seçin",
+    "nextTitle": "Pratik bir sonraki adım seç",
     "plannerAction": "Şimdi-sonra-daha sonra kartı oluştur",
     "stressAction": "Mevcut stres sinyallerini kontrol et",
-    "narrative": "En sık dış sözcük: {surface}. En sık iç sözcük: {deep}.",
     "attachmentAction": "Bağlanma Stili Testi",
     "hspAction": "HSP Duyarlılık Testi"
   },
@@ -517,5 +516,168 @@
     "text": "Bu on durumluk duygu sözcüğü yansıtmasını deneyin.",
     "success": "Bağlantı kopyalandı.",
     "unavailable": "Paylaşım kullanılamıyor."
+  },
+  "reading": {
+    "ui": {
+      "diff": "Dışarısı ile içerinin farklı olduğu durumlar",
+      "far": "Dışarısı ile içerinin en uzak olduğu an",
+      "shown": "Gösterdiğin",
+      "felt": "Hissettiğin",
+      "say": "O anda söyleyebileceğin bir cümle",
+      "more": "Yanıtlarını okumaya devam et",
+      "near": "Dışarısı ile içerinin en yakın olduğu an",
+      "nearNone": "İkisinin yakın olduğu bir durum çıkmadı. On seferin hepsinde gösterdiğinden farklı bir duygu seçtin.",
+      "cover": "En sık gösterdiğin yüz ve altındaki duygular",
+      "coverNone": "Bu yüzü gösterdiğinde için de pek farklı değildi.",
+      "place": "Yakınlarınla ve becerin sınanırken",
+      "placeClose": "Yakınlarınla farklı olduğu durumlar",
+      "placeTask": "Becerin sınanırken farklı olduğu durumlar",
+      "odd": "Yalnızca bir kez seçtiğin duygu",
+      "oddNone": "Yalnızca bir kez çıkan duygu olmadı. Seçtiğin her duygu en az iki kez geldi.",
+      "all": "On yanıtının hepsi",
+      "g1": "Yakın",
+      "g2": "Farklı",
+      "g3": "Çok farklı",
+      "how": "Uzaklık, bu sayfanın 4 dış tepki ve 9 iç sözcük için önceden belirlediği bir tablodan gelir. Psikolojik test puanı değildir."
+    },
+    "lead": {
+      "clear": "Bir duygu, diğerlerinden en az iki kez daha fazla çıktı.",
+      "close": "İlk iki duygunun arasında yalnızca bir seçim fark var, bu yüzden birlikte okundular.",
+      "tie": "İki duygu aynı sayıda çıktı. Buzdağının adı, gösterdiğine daha uzak olandan ya da önce çıkandan geliyor.",
+      "many": "Üç veya daha fazla duygu aynı sayıda çıktı, tek bir ad yetmiyor. Burada gösterdiğine daha uzak olan ya da önce çıkan ikisi okundu."
+    },
+    "level": {
+      "low": "Çoğunlukla ne hissettiysen aşağı yukarı onu gösterdin.",
+      "some": "Bazen hissettiğini, bazen başka bir şeyi gösterdin.",
+      "often": "Birçok durumda hissettiğin şey gösterdiğinle uyuşmuyordu.",
+      "nearly": "Neredeyse her durumda, dışarıdan bakan biri ne hissettiğini zor anlardı."
+    },
+    "pair": {
+      "calm_angry": "Sakince geçiştirdin ama içinde keskin bir şey vardı. Bu kadar sessizken öfkeni fark etmek zor.",
+      "calm_passionate": "Sakin görünüyordun, içinse çoktan alev almıştı. Ne kadar istediğin anlaşılmamış olabilir.",
+      "calm_lonely": "İyiymiş gibi durdun ama kenarda kalmış hissettin. O kadar sessiz bir an ki kimsenin yanına gelmemesi kolay.",
+      "calm_sad": "Belli etmedin ama moralin düşmüştü. Kırgınlığını kendi başına toparlamak istemiş olabilirsin.",
+      "calm_tender": "Çok göstermedin ama kalbin oradaydı. Bu, saklamaktan çok sessiz bir sevgi gibi.",
+      "calm_anxious": "Dışın sessizdi, kafanın içi kalabalıktı. Bu kadar sakin görününce kimse kaygını sormamış olabilir.",
+      "calm_fearful": "Korkuyordun ve öne sakinliği koydun. Bu aynı zamanda korkarak da olsa devam ettiğin anlamına geliyor.",
+      "calm_confused": "Her şeyi çözmüş gibi görünüyordun ama içinde hâlâ ipin ucunu arıyordun.",
+      "calm_calm": "Dışın da için de sakindi. Kendini tutmaktan çok, gerçekten iyi olmaya benziyor.",
+      "cheerful_angry": "Gülümseyerek karşılık verdin ama içinde keskin bir şey vardı. Yalnızca gülümsemene bakan biri öfkeni aklına getirmez.",
+      "cheerful_passionate": "İçindeki enerji neşene olduğu gibi yansıdı. Heyecanını saklamadın.",
+      "cheerful_lonely": "Neşeli görünüyordun ama kendini yalnız hissettin. Buradaki eşleşmelerin çok azı bu kadar uzak.",
+      "cheerful_sad": "Neşeyle geçiştirdin, kırgınlık kaldı. Karşındaki büyük ihtimalle yalnızca gülümsemeni hatırlar.",
+      "cheerful_tender": "Hafif sözlerin içinde gerçek bir sevgi vardı. Rahat söyledin ama yönü aynıydı.",
+      "cheerful_anxious": "Önce neşeli sözler geldi ama kaygın yerinde duruyordu. Belki kendini de yatıştırıyordun.",
+      "cheerful_fearful": "Ne kadar korktuysan o kadar neşeli davrandın. Yanındakiler muhtemelen fark etmedi.",
+      "cheerful_confused": "Ne hissettiğini tam bilmeden önce gülümsedin. O gülümseme sana biraz zaman kazandırdı.",
+      "cheerful_calm": "Hafife aldın, için de rahattı. Zorla takınılmış bir gülümsemeye benzemiyor.",
+      "indifferent_angry": "İlgilenmiyormuş gibi yaptın ama aslında öfkeliydin. Birazı soğukluk olarak dışarı sızmış olabilir.",
+      "indifferent_passionate": "İçin yanarken umursamaz davrandın. Ne kadar umutlandığının görülmesini istememiş olabilirsin.",
+      "indifferent_lonely": "Aldırmıyor gibiydin ama birinin fark etmesini istiyordun. Mesafe koydukça bu duygu daha da yalnızlaşır.",
+      "indifferent_sad": "Bir şey olmamış gibi yaptın ama kırılmıştın. Gösterdiğinden daha ağırdı.",
+      "indifferent_tender": "Dışarıdan düz görünüyordun ama içine dokunmuştu. Ne kadar önemsediğini karşındaki bilmiyor olabilir.",
+      "indifferent_anxious": "Önemsizmiş gibi davrandın ama aklından çıkmadı. Kaygı, umursamazlığın arkasında tamamen kayboldu.",
+      "indifferent_fearful": "İfadesiz yüzünün arkasında korku vardı. Büyütülecek bir şey değil demek, korkuyu azaltmış olabilir.",
+      "indifferent_confused": "Tepki vermemen ilgisizlikten değildi. Duyguların birbirine dolanmıştı.",
+      "indifferent_calm": "Etkilenmemiş görünüyordun, gerçekten de pek etkilenmemiştin. Burada saklı neredeyse hiçbir şey yok.",
+      "confident_angry": "Kendinden emin hâlinin içinde öfke de vardı. Söyleyeceğini söylemiş, kızdığını atlamış olabilirsin.",
+      "confident_passionate": "Kendinden emin görünüyordun, için de aynı şekilde yanıyordu. İkisi aynı yöne gidiyordu.",
+      "confident_lonely": "Kendi başına gayet iyi görünüyordun ama içinde bir boşluk vardı. Bu, yanımda ol demeyi zorlaştırır.",
+      "confident_sad": "Moralin düşükken cesurca öne çıktın. Güçlü durmaktan üzülmeye vakit kalmamış olabilir.",
+      "confident_tender": "Öne çıkman duygunun kendisinden geliyordu. Sevgini ya da minnetini bir şey yaparak gösterdin.",
+      "confident_anxious": "Emin görünüyordun ama değildin. Bunu ne kadar iyi yaparsan, kaygılandığını o kadar az kişi bilir.",
+      "confident_fearful": "En çok korktuğun anda en cesur yüzünü seçtin. Cesaret gerçekti, korku da.",
+      "confident_confused": "Cevabı biliyormuş gibi öne çıktın ama içinde ne yapacağını bilmiyordun. O noktadan yardım istemek zordur.",
+      "confident_calm": "Kendinden emindin, içinde de sarsılan bir şey yoktu. Zorlama bir özgüvene benzemiyor."
+    },
+    "mix": {
+      "angry_passionate": "Öfke de tutku da sık çıktı. Haksızlık gördüğün yerde onu değiştirme gücü de vardı.",
+      "angry_lonely": "Öfke de yalnızlık da sık çıktı. Uzaklaşma isteğinden çok, dışarıda kalmanın öfkesi olabilir.",
+      "angry_sad": "Öfke de hüzün de sık çıktı. Öfken geçince geriye daha çok kırgınlık kalıyor.",
+      "angry_tender": "Öfke de şefkat de sık çıktı. İşin içinde önemsediğin biri ya da bir şey olunca öfken büyüyor.",
+      "angry_anxious": "Öfke de kaygı da sık çıktı. Başkalarına kızmakla kendinden şüphe etmek sırayla geldi.",
+      "angry_fearful": "Öfke de korku da sık çıktı. Bir yanın karşı koymak, bir yanın geri çekilmek istedi.",
+      "angry_confused": "Öfke de kafa karışıklığı da sık çıktı. Kızdığın belliydi, ilk ne yapacağın değildi.",
+      "angry_calm": "Seni kızdıran şeylerle gerçekten umursamadıkların net biçimde ayrıldı. Öfkeyi her şey için seçmedin.",
+      "passionate_lonely": "Tutku da yalnızlık da sık çıktı. İyi yapma isteğinin yanında, bunu paylaşacak biri eksikti.",
+      "passionate_sad": "Tutku da hüzün de sık çıktı. Umut ne kadar yüksekse, ters gidince düşüş de o kadar derindi.",
+      "passionate_tender": "Tutku da şefkat de sık çıktı. İşlerde de insanlarda da önce kalbin harekete geçti.",
+      "passionate_anxious": "Tutku da kaygı da sık çıktı. Bir şeyi ne kadar istediysen, ters gitmesinden o kadar kaygılandın.",
+      "passionate_fearful": "Tutku da korku da sık çıktı. Aynı fırsat seni hem çekti hem ürküttü.",
+      "passionate_confused": "Tutku da kafa karışıklığı da sık çıktı. Enerjin bol, yönünü hâlâ seçiyorsun.",
+      "passionate_calm": "Uğruna yanacağın şeyle bırakıp geçeceğin şeyi ayırdın. Gücünü her yere harcamadın.",
+      "lonely_sad": "Yalnızlık da hüzün de sık çıktı. Kenarda kalma hissi kırgınlığa dönüştü.",
+      "lonely_tender": "Yalnızlık da şefkat de sık çıktı. Özlem ile boşluk hissi yan yanaydı.",
+      "lonely_anxious": "Yalnızlık da kaygı da sık çıktı. Mesaj ya da davet gelmeyince nedenini kendinde arama eğilimindesin.",
+      "lonely_fearful": "Yalnızlık da korku da sık çıktı. Bunu tek başına taşıman gerektiği hissi korkuyu büyütmüş olabilir.",
+      "lonely_confused": "Yalnızlık da kafa karışıklığı da sık çıktı. Yanında biri olsun istedin ama ne diyeceğini bilemedin.",
+      "lonely_calm": "Yalnız hissettiğin anlar da vardı, gerçekten iyi olduğun anlar da. Tek başına olmak her zaman zor gelmedi.",
+      "sad_tender": "Hüzün de şefkat de sık çıktı. Önemsediğin biri için yapamadıkların uzun süre içinde kalıyor.",
+      "sad_anxious": "Hüzün de kaygı da sık çıktı. Kırgınlığın ardından yetersiz miyim kaygısı geldi.",
+      "sad_fearful": "Hüzün de korku da sık çıktı. Olanın ağırlığı ile olacakların korkusu bir aradaydı.",
+      "sad_confused": "Hüzün de kafa karışıklığı da sık çıktı. Canın yanıyordu ve nereden başlayacağını bilmiyordun.",
+      "sad_calm": "Bazı şeyler seni yaraladı, bazıları hiç dokunmadı. Her söz sana işlemedi.",
+      "tender_anxious": "Şefkat de kaygı da sık çıktı. Biri ne kadar değerliyse, onu kaybetme kaygısı da o kadar büyüktü.",
+      "tender_fearful": "Şefkat de korku da sık çıktı. Senin için kıymetliydi, bu yüzden bozmaktan korktun.",
+      "tender_confused": "Şefkat de kafa karışıklığı da sık çıktı. Yardım etmek istedin ve doğru yolun hangisi olduğunu düşünüp durdun.",
+      "tender_calm": "Önemli olana kalbini verdin, gerisini rahat bıraktın. Neye değer verdiğin açıkça görülüyor.",
+      "anxious_fearful": "Kaygı da korku da sık çıktı. Sonu belli olmayan işlerde önce kötüsünü canlandırdın.",
+      "anxious_confused": "Kaygı da kafa karışıklığı da sık çıktı. Kaygılar farklı yönlere dağıldı, tek bir yerde toplanmadı.",
+      "anxious_calm": "Seni kaygılandıranla rahat bırakan net biçimde ayrıldı. Sürekli kaygılı değildin, bunu belirli durumlar tetikledi.",
+      "fearful_confused": "Korku da kafa karışıklığı da sık çıktı. En çok, sonra ne olacağını bilmediğinde donup kaldın.",
+      "fearful_calm": "Gündelik işlerde sakindin, büyük anların önünde korku geldi. İki duygunun yeri farklı.",
+      "confused_calm": "Dingin anlarla karışık anlar sırayla geldi. Toparlayamadığında bile her şey sallanmadı.",
+      "solo": "Yalnızca aşağıdaki duygu tekrar tekrar geldi. Diğer duyguların her biri bir kez uğrayıp geçti."
+    },
+    "say": {
+      "q0_0": "Ben de gelmek isterdim. Bir dahaki sefere bana da sorar mısın?",
+      "q0_1": "Birlikte gittiğinizi görünce biraz yalnız hissettim. Dönünce benimle de bir gün geçirir misin?",
+      "q0_2": "Bana söylememen hem kırdı hem kızdırdı. Nedenini duymak isterim.",
+      "q1_0": "Fikrimin nasıl anlaşıldığını merak ediyorum. Eksik olan bir şeyi söyler misiniz?",
+      "q1_1": "Sözümün kesilmesi hoşuma gitmedi. Lütfen karar vermeden önce sonuna kadar dinleyin.",
+      "q1_2": "Hemen geçilmesine biraz üzüldüm. Beş dakika geri dönebilir miyiz?",
+      "q1_3": "Bu fikri gerçekten göstermek istiyorum. Küçük bir örnekle tekrar gelebilir miyim?",
+      "q2_0": "Daha az konuşuyoruz ve kendi kendime kaygılanıyorum. Bir şey mi oldu?",
+      "q2_1": "Sesini özledim. Bugün on dakika konuşalım mı?",
+      "q2_2": "Yanıtların hep geç gelince kızdım. Yoğunsan bir kelimeyle söylemen yeter.",
+      "q2_3": "Seni merak ediyorum ve özledim. Bir şeye ihtiyacın olursa söyle.",
+      "q3_0": "Az önce gördüğüm, başkasının gününün en iyi anı. Bugünlük bu kadar yeter.",
+      "q3_1": "Evet, imrendim ve bu canımı yaktı. Bunların içinde gerçekten istediğim ne?",
+      "q3_2": "Baktıkça içim daralıyor, huysuzlaşıyorum. Bugünlük uygulamayı kapatıyorum.",
+      "q4_0": "Başarısız olmaktan korkuyorum. Nasıl geçerse geçsin, sonra birlikte yemek yer miyiz?",
+      "q4_1": "Gerginlikten midem bulanıyor. Sadece ilk cümlemi dinler misin?",
+      "q4_2": "Aslında çok heyecanlıyım. Hazırladıklarıma bakmak ister misin?",
+      "q4_3": "Ne soracaklarını bilmiyorum, kafam karışık. Olası üç soruyu birlikte düşünelim mi?",
+      "q5_0": "Belki şakaydı ama beni kırdı. Lütfen bu konuyu açma.",
+      "q5_1": "Az önce söylediğin hoşuma gitmedi. Benimle böyle konuşma.",
+      "q5_2": "O söz aklımdan çıkmıyor. Sence nasıl? Açıkça söyle.",
+      "q6_0": "Seni böyle görmek canımı yakıyor. Bugün sadece yanında olacağım.",
+      "q6_1": "Bunu düzeltemediğim için üzgünüm. Ama ne zaman istersen dinlerim.",
+      "q6_2": "Başına bunun gelmesi beni de kızdırıyor. Bu senin suçun değil.",
+      "q6_3": "Nasıl yardım edeceğimi pek bilmiyorum. Dinleyeyim mi, birlikte çözüm mü arayalım?",
+      "q7_0": "Hafta sonum biraz boş geçiyor. Kısa bir yürüyüşe çıkalım mı?",
+      "q7_2": "Bugün hiçbir şeyi yetiştirmek zorunda değilim. Sevdiğim tek bir şey yapıp sonra dinleneceğim.",
+      "q7_3": "Keyif mi alıyorum, boşluk mu hissediyorum bilmiyorum. Önce yemek yiyeyim, sonra düşünürüm.",
+      "q8_0": "Gerçekten özür dilerim, aklımdan çıkmıyor. Önce ne yapmalıyım?",
+      "q8_1": "Ne düşüneceğinizden korktuğum için geç söyledim. Hata benim.",
+      "q8_2": "Kendime çok kızgınım. Yine de bugün düzeltebileceğim tek bir şeyle başlayacağım.",
+      "q8_3": "Nereden toparlayacağımı bilmiyorum. Sırasını birlikte belirleyebilir miyiz?",
+      "q9_0": "Buna yeter miyim diye düşünüp duruyorum. Sence neyi iyi yapıyorum?",
+      "q9_1": "Açıkçası bunu uzun zamandır istiyorum. Yapmayı çok isterim.",
+      "q9_2": "Bu fırsatı tutmak istiyorum ama başarısızlıktan korkuyorum. En büyük kaygıma birlikte bakalım mı?",
+      "q9_3": "Bu fırsat benim için çok değerli. Beni düşündüğünüz için teşekkür ederim."
+    },
+    "cover": {
+      "calm": "Sakin kaldığında içinde bunlar vardı. Toparlanmış göründüğün için desteğe ihtiyacın olduğu kolayca gözden kaçabilir.",
+      "cheerful": "Neşeli olduğunda içinde bunlar vardı. Ortamı gözetirken kendi derdini sona bırakmış olabilirsin.",
+      "indifferent": "Umursamaz davrandığında içinde bunlar vardı. Belki tam da önemsediğin için mesafeli durdun.",
+      "confident": "Kendinden emin öne çıktığında içinde bunlar vardı. Sağlam görünmek, zorlandığını söylemeyi güçleştirebilir."
+    },
+    "place": {
+      "close": "Dışarısı ile içeri, yakınlarınla daha sık farklıydı. İşin içinde bir ilişki olunca dürüst sözü iki kez tartıyor olabilirsin.",
+      "task": "Dışarısı ile içeri, becerin sınanırken daha sık farklıydı. Değerlendirildiğin yerde duygularını kenara koyuyor olabilirsin.",
+      "both": "İki tarafta da aynı sıklıkta farklıydı. Karşında kim olursa olsun önce duygularını kenara koyma eğilimindesin.",
+      "neither": "İki tarafta da nadiren farklıydı. İnsanlarla da işlerle de hissettiğine yakın olanı gösterdin."
+    }
   }
 }

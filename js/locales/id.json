@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Refleksi Gunung Es Emosi",
-    "description": "Bandingkan respons luar dan kata emosi batin yang Anda pilih dalam sepuluh situasi sehari-hari.",
+    "description": "Bandingkan respons luar dan kata emosi batin yang kamu pilih dalam sepuluh situasi sehari-hari.",
     "timeEstimate": "~3 menit • 10 situasi • 20 pilihan"
   },
   "a11y": {
@@ -12,10 +12,10 @@
   },
   "app": {
     "title": "Refleksi Gunung Es Emosi",
-    "subtitle": "Bandingkan respons yang tampak dan kata emosi batin pilihan Anda.",
+    "subtitle": "Bandingkan respons yang terlihat dan kata emosi batin pilihanmu.",
     "startBtnEnhanced": "Mulai refleksi",
-    "method": "Metode: setiap situasi meminta satu respons luar dan satu kata emosi batin. Kedua daftar dihitung terpisah; hasil seri mengikuti urutan kata yang dipublikasikan.",
-    "rule": "Label metafora hanya ditentukan oleh kata batin yang paling sering dipilih: marah/gairah, sepi/sedih, lembut/cemas, takut, bingung, atau tenang.",
+    "method": "Metode: di setiap situasi kamu memilih satu respons luar dan satu kata emosi batin. Hasilnya membaca seberapa jauh keduanya, memakai tabel yang sudah ditetapkan halaman ini.",
+    "rule": "Nama gunung es mengikuti kata batin yang paling sering kamu pilih: marah/semangat, kesepian/sedih, lembut/cemas, takut, bingung, atau tenang. Kalau seri, yang dipakai adalah yang lebih jauh dari sikap luarmu, lalu yang lebih dulu dipilih.",
     "boundary": "Refleksi buatan ini tidak mengungkap emosi tersembunyi dan bukan diagnosis atau penilaian psikologis tervalidasi.",
     "source": "Latar: studi pelabelan afek; studi tersebut tidak memvalidasi refleksi ini"
   },
@@ -23,8 +23,8 @@
     "scenario": "Skenario",
     "surfaceStep": "Respons luar",
     "deepStep": "Kata batin",
-    "surfaceQ": "Respons mana yang paling mungkin Anda tunjukkan?",
-    "deepQ": "Kata emosi mana yang Anda pilih untuk diri sendiri?"
+    "surfaceQ": "Respons mana yang paling mungkin kamu tunjukkan?",
+    "deepQ": "Kata emosi mana yang kamu pilih untuk dirimu?"
   },
   "questions": {
     "q0": {
@@ -475,31 +475,31 @@
   "results": {
     "volcano": {
       "name": "Gunung Es Vulkanik",
-      "desc": "Metafora ini dipetakan dari kata batin yang paling sering Anda pilih."
+      "desc": "Nama ini muncul kalau marah atau semangat paling sering kamu pilih."
     },
     "aurora": {
       "name": "Gunung Es Aurora",
-      "desc": "Metafora ini dipetakan dari kata batin yang paling sering Anda pilih."
+      "desc": "Nama ini muncul kalau kesepian atau sedih paling sering kamu pilih."
     },
     "coral": {
       "name": "Gunung Es Karang",
-      "desc": "Metafora ini dipetakan dari kata batin yang paling sering Anda pilih."
+      "desc": "Nama ini muncul kalau lembut atau cemas, dua bentuk rasa peduli, paling sering kamu pilih."
     },
     "abyss": {
       "name": "Gunung Es Laut Dalam",
-      "desc": "Metafora ini dipetakan dari kata batin yang paling sering Anda pilih."
+      "desc": "Nama ini muncul kalau takut paling sering kamu pilih."
     },
     "crystal": {
       "name": "Gunung Es Kristal",
-      "desc": "Metafora ini dipetakan dari kata batin yang paling sering Anda pilih."
+      "desc": "Nama ini muncul kalau di dalam hati pun tenang paling sering kamu pilih."
     },
     "fog": {
       "name": "Gunung Es Kabut",
-      "desc": "Metafora ini dipetakan dari kata batin yang paling sering Anda pilih."
+      "desc": "Nama ini muncul kalau bingung, perasaan yang belum terurai, paling sering kamu pilih."
     }
   },
   "result": {
-    "kicker": "Pola kata pilihan Anda",
+    "kicker": "Pola kata pilihanmu",
     "boundary": "Metafora ini hanya merangkum pilihan; tidak mengungkap perasaan tersembunyi, mengukur kesehatan emosi, atau membandingkan orang.",
     "aboveLabel": "Pilihan luar",
     "belowLabel": "Kata batin",
@@ -507,7 +507,6 @@
     "nextTitle": "Pilih satu langkah praktis berikutnya",
     "plannerAction": "Buat kartu sekarang-berikutnya-nanti",
     "stressAction": "Periksa sinyal stres saat ini",
-    "narrative": "Kata luar terbanyak: {surface}. Kata batin terbanyak: {deep}.",
     "attachmentAction": "Tes Gaya Kelekatan",
     "hspAction": "Tes Sensitivitas HSP"
   },
@@ -517,5 +516,168 @@
     "text": "Coba refleksi kata emosi dalam sepuluh situasi ini.",
     "success": "Tautan disalin.",
     "unavailable": "Berbagi tidak tersedia."
+  },
+  "reading": {
+    "ui": {
+      "diff": "Situasi saat luar dan dalam berbeda",
+      "far": "Saat luar dan dalam paling berjauhan",
+      "shown": "Yang terlihat",
+      "felt": "Yang dirasakan",
+      "say": "Kalimat yang bisa kamu ucapkan saat itu",
+      "more": "Baca jawabanmu lebih jauh",
+      "near": "Saat luar dan dalam paling dekat",
+      "nearNone": "Tidak ada situasi yang luar dan dalamnya berdekatan. Sepuluh kali kamu memilih perasaan yang berbeda dari yang terlihat.",
+      "cover": "Sikap yang paling sering terlihat dan isi di baliknya",
+      "coverNone": "Saat kamu menunjukkan sikap ini, isi hatimu juga tidak jauh berbeda.",
+      "place": "Dengan orang dekat dan saat kemampuanmu diuji",
+      "placeClose": "Berbeda saat dengan orang dekat",
+      "placeTask": "Berbeda saat kemampuan diuji",
+      "odd": "Perasaan yang cuma sekali kamu pilih",
+      "oddNone": "Tidak ada perasaan yang cuma muncul sekali. Setiap perasaan pilihanmu muncul paling sedikit dua kali.",
+      "all": "Sepuluh jawabanmu",
+      "g1": "Dekat",
+      "g2": "Berbeda",
+      "g3": "Sangat berbeda",
+      "how": "Jaraknya berasal dari tabel yang sudah ditetapkan halaman ini untuk 4 respons luar dan 9 kata batin. Ini bukan skor tes psikologi."
+    },
+    "lead": {
+      "clear": "Satu perasaan muncul setidaknya dua kali lebih banyak daripada yang lain.",
+      "close": "Perasaan pertama dan kedua hanya selisih satu pilihan, jadi keduanya dibaca bersama.",
+      "tie": "Dua perasaan muncul sama banyak. Nama gunung es diambil dari yang lebih jauh dari sikap luarmu, atau yang muncul lebih dulu.",
+      "many": "Tiga perasaan atau lebih muncul sama banyak, jadi satu nama saja kurang pas. Yang dibaca di sini adalah dua yang lebih jauh dari sikap luarmu, atau yang muncul lebih dulu."
+    },
+    "level": {
+      "low": "Umumnya kamu menunjukkan kira-kira apa yang kamu rasakan.",
+      "some": "Kadang kamu menunjukkan yang kamu rasakan, kadang yang lain.",
+      "often": "Di banyak situasi, perasaanmu tidak sama dengan yang kamu tunjukkan.",
+      "nearly": "Hampir di semua situasi, dari luar saja orang sulit tahu apa yang kamu rasakan."
+    },
+    "pair": {
+      "calm_angry": "Kamu membiarkannya lewat dengan tenang, tapi di dalam ada yang tajam. Karena setenang itu, orang sulit tahu kamu marah.",
+      "calm_passionate": "Kamu terlihat santai, padahal di dalam sudah menyala. Mungkin tidak ada yang tahu seberapa besar kamu menginginkannya.",
+      "calm_lonely": "Kamu bersikap baik-baik saja, tapi merasa tertinggal sendirian. Saat sesunyi ini, gampang sekali tidak ada yang mendekat.",
+      "calm_sad": "Kamu tidak memperlihatkannya, tapi hatimu sedang turun. Mungkin kamu ingin membereskan rasa sakit itu sendiri.",
+      "calm_tender": "Kamu tidak banyak menunjukkannya, tapi hatimu ikut tergerak. Ini lebih mirip sayang yang diam daripada menyembunyikan.",
+      "calm_anxious": "Di luar diam, di kepala ramai. Karena terlihat setenang itu, mungkin tidak ada yang bertanya apa kamu cemas.",
+      "calm_fearful": "Kamu takut, lalu menaruh ketenangan di depan. Itu juga berarti kamu tetap jalan sambil takut.",
+      "calm_confused": "Kamu terlihat sudah paham semuanya, padahal di dalam masih mencari ujung benangnya.",
+      "calm_calm": "Luar dan dalam sama-sama tenang. Ini lebih mirip memang tidak apa-apa daripada menahan diri.",
+      "cheerful_angry": "Kamu menanggapinya sambil tersenyum, tapi di dalam ada yang tajam. Dari senyumnya saja, tidak ada yang mengira kamu marah.",
+      "cheerful_passionate": "Semangat di dalam langsung terlihat dari keceriaanmu. Kamu tidak menyembunyikan rasa antusias.",
+      "cheerful_lonely": "Kamu terlihat ceria, tapi di dalam merasa sendirian. Sedikit kombinasi di sini yang sejauh ini.",
+      "cheerful_sad": "Kamu melewatinya dengan ceria, lalu rasa sakitnya tertinggal. Yang dia ingat kemungkinan besar cuma senyummu.",
+      "cheerful_tender": "Di balik kata-kata ringan itu ada rasa sayang. Nadanya santai, tapi arahnya sama.",
+      "cheerful_anxious": "Kata-kata ceria keluar duluan, tapi rasa cemasnya tetap di situ. Mungkin itu juga untuk menenangkan dirimu.",
+      "cheerful_fearful": "Makin takut, makin ceria kamu bersikap. Orang di sebelahmu mungkin tidak sadar.",
+      "cheerful_confused": "Kamu tersenyum dulu tanpa benar-benar tahu apa yang kamu rasakan. Senyum itu memberimu sedikit waktu.",
+      "cheerful_calm": "Kamu menanggapinya dengan ringan, dan di dalam juga ringan. Ini tidak seperti senyum yang dipaksakan.",
+      "indifferent_angry": "Kamu pura-pura tidak tertarik, padahal sebenarnya marah. Sebagian mungkin bocor jadi sikap dingin.",
+      "indifferent_passionate": "Kamu bersikap cuek, padahal di dalam menyala. Mungkin kamu tidak mau orang tahu sebesar apa harapanmu.",
+      "indifferent_lonely": "Kamu terlihat tidak peduli, tapi ingin ada yang menyadarinya. Kalau menjaga jarak, perasaan ini jadi makin sepi.",
+      "indifferent_sad": "Kamu bersikap seolah tidak terjadi apa-apa, padahal terluka. Rasanya lebih berat daripada yang kamu tunjukkan.",
+      "indifferent_tender": "Kamu terlihat datar, padahal hatimu tersentuh. Dia mungkin tidak tahu seberapa besar kamu peduli.",
+      "indifferent_anxious": "Kamu bersikap seolah itu sepele, tapi terus kepikiran. Rasa cemasnya tertutup rapat oleh sikap cuek.",
+      "indifferent_fearful": "Di balik wajah datar itu kamu takut. Menyebutnya bukan apa-apa mungkin membuatnya terasa lebih ringan.",
+      "indifferent_confused": "Kamu diam bukan karena tidak tertarik. Perasaanmu sedang kusut.",
+      "indifferent_calm": "Kamu terlihat tidak terpengaruh, dan memang hampir tidak. Hampir tidak ada yang disembunyikan di sini.",
+      "confident_angry": "Di balik sikap percaya dirimu ada rasa marah. Mungkin kamu sudah bicara, tapi bagian kamu marah tidak ikut terucap.",
+      "confident_passionate": "Kamu terlihat yakin, dan di dalam pun sama menyalanya. Keduanya bergerak ke arah yang sama.",
+      "confident_lonely": "Kamu terlihat baik-baik saja sendiri, tapi ada ruang kosong di dalam. Itu membuatmu lebih sulit minta ditemani.",
+      "confident_sad": "Kamu maju dengan berani walau hati sedang turun. Karena sibuk kuat, mungkin tidak ada waktu untuk sedih.",
+      "confident_tender": "Kamu bergerak lebih dulu karena perasaan itu sendiri. Sayang atau terima kasihmu terlihat lewat tindakan.",
+      "confident_anxious": "Kamu terlihat yakin, padahal tidak. Makin lancar kamu melakukannya, makin sedikit orang yang tahu kamu cemas.",
+      "confident_fearful": "Saat paling takut, kamu memilih wajah paling berani. Beraninya nyata, takutnya juga.",
+      "confident_confused": "Kamu maju seperti orang yang tahu jawabannya, padahal di dalam buntu. Dari posisi itu, minta tolong jadi sulit.",
+      "confident_calm": "Kamu percaya diri, dan di dalam pun tidak goyah. Ini tidak seperti percaya diri yang dipaksakan."
+    },
+    "mix": {
+      "angry_passionate": "Marah dan semangat sama-sama sering muncul. Saat ada yang terasa tidak adil, ada juga tenaga untuk mengubahnya.",
+      "angry_lonely": "Marah dan kesepian sama-sama sering muncul. Mungkin ini marah karena tidak diajak, bukan karena ingin menjauh.",
+      "angry_sad": "Marah dan sedih sama-sama sering muncul. Setelah marahnya reda, yang tersisa biasanya rasa sakit hati.",
+      "angry_tender": "Marah dan lembut sama-sama sering muncul. Marahmu membesar kalau menyangkut orang atau hal yang kamu sayangi.",
+      "angry_anxious": "Marah dan cemas sama-sama sering muncul. Kesal pada orang lain dan ragu pada diri sendiri datang bergantian.",
+      "angry_fearful": "Marah dan takut sama-sama sering muncul. Sebagian dirimu ingin melawan, sebagian lagi ingin mundur.",
+      "angry_confused": "Marah dan bingung sama-sama sering muncul. Kamu tahu kamu marah, tapi belum tahu harus mulai dari mana.",
+      "angry_calm": "Yang membuatmu marah dan yang memang tidak masalah terpisah jelas. Kamu tidak memilih marah untuk semua hal.",
+      "passionate_lonely": "Semangat dan kesepian sama-sama sering muncul. Di samping keinginan untuk berhasil, ada rasa kurang karena tidak ada teman berbagi.",
+      "passionate_sad": "Semangat dan sedih sama-sama sering muncul. Makin tinggi harapannya, makin dalam jatuhnya saat meleset.",
+      "passionate_tender": "Semangat dan lembut sama-sama sering muncul. Pada pekerjaan maupun orang, hatimu bergerak lebih dulu.",
+      "passionate_anxious": "Semangat dan cemas sama-sama sering muncul. Makin kamu menginginkan sesuatu, makin besar khawatirnya akan gagal.",
+      "passionate_fearful": "Semangat dan takut sama-sama sering muncul. Kesempatan yang sama membuatmu ingin maju sekaligus gentar.",
+      "passionate_confused": "Semangat dan bingung sama-sama sering muncul. Tenaganya banyak, arahnya masih kamu pilih.",
+      "passionate_calm": "Kamu memisahkan mana yang layak diperjuangkan dan mana yang cukup dilewatkan. Tenagamu tidak kamu habiskan di mana-mana.",
+      "lonely_sad": "Kesepian dan sedih sama-sama sering muncul. Rasa tertinggal sendirian berubah jadi sakit hati.",
+      "lonely_tender": "Kesepian dan lembut sama-sama sering muncul. Rasa kangen dan rasa kosong berjalan berdampingan.",
+      "lonely_anxious": "Kesepian dan cemas sama-sama sering muncul. Saat tidak ada pesan atau ajakan, kamu cenderung mencari sebabnya pada dirimu.",
+      "lonely_fearful": "Kesepian dan takut sama-sama sering muncul. Merasa harus menanggungnya sendirian mungkin membuat takutnya membesar.",
+      "lonely_confused": "Kesepian dan bingung sama-sama sering muncul. Kamu ingin ada yang menemani, tapi tidak tahu mau bilang apa.",
+      "lonely_calm": "Ada saat kesepian, ada juga saat yang memang baik-baik saja. Sendirian tidak selalu berat bagimu.",
+      "sad_tender": "Sedih dan lembut sama-sama sering muncul. Karena peduli, hal yang tidak sempat kamu lakukan tinggal lama di hati.",
+      "sad_anxious": "Sedih dan cemas sama-sama sering muncul. Setelah sakit hati, datang rasa khawatir bahwa kamu kurang baik.",
+      "sad_fearful": "Sedih dan takut sama-sama sering muncul. Beratnya yang sudah terjadi dan takut pada yang berikutnya hadir bersamaan.",
+      "sad_confused": "Sedih dan bingung sama-sama sering muncul. Rasanya sakit, dan kamu tidak tahu harus mulai mengurai dari mana.",
+      "sad_calm": "Ada hal yang melukaimu, ada yang tidak menyentuhmu sama sekali. Tidak semua ucapan menggoyahkanmu.",
+      "tender_anxious": "Lembut dan cemas sama-sama sering muncul. Makin berharga seseorang, makin kamu khawatir kehilangannya.",
+      "tender_fearful": "Lembut dan takut sama-sama sering muncul. Itu berharga bagimu, jadi kamu takut merusaknya.",
+      "tender_confused": "Lembut dan bingung sama-sama sering muncul. Kamu ingin membantu dan terus memikirkan cara yang tepat.",
+      "tender_calm": "Kamu memberi hati pada yang penting dan santai pada sisanya. Terlihat jelas apa yang kamu pedulikan.",
+      "anxious_fearful": "Cemas dan takut sama-sama sering muncul. Saat hasilnya belum pasti, kamu lebih dulu membayangkan yang buruk.",
+      "anxious_confused": "Cemas dan bingung sama-sama sering muncul. Kekhawatirannya bercabang ke mana-mana dan tidak terkumpul jadi satu.",
+      "anxious_calm": "Yang membuatmu cemas dan yang membuatmu tenang terpisah jelas. Kamu tidak selalu cemas, ada situasi tertentu yang memicunya.",
+      "fearful_confused": "Takut dan bingung sama-sama sering muncul. Kamu paling membeku saat tidak tahu apa yang akan terjadi.",
+      "fearful_calm": "Untuk urusan sehari-hari kamu tenang, di depan hal besar rasa takut datang. Tempat munculnya dua perasaan ini berbeda.",
+      "confused_calm": "Saat tenang dan saat kusut datang bergantian. Walau belum terurai, tidak semuanya ikut goyah.",
+      "solo": "Hanya perasaan di bawah ini yang muncul berulang. Perasaan lainnya lewat masing-masing sekali saja."
+    },
+    "say": {
+      "q0_0": "Aku juga pengin ikut. Lain kali ajak aku, ya?",
+      "q0_1": "Lihat kalian pergi bareng, aku agak kesepian. Pulang nanti main sama aku, yuk.",
+      "q0_2": "Kamu tidak bilang, itu bikin aku sakit hati dan marah. Aku ingin dengar alasannya.",
+      "q1_0": "Saya ingin tahu bagaimana ide saya terdengar. Boleh sebutkan satu hal yang masih kurang?",
+      "q1_1": "Saya kurang nyaman tadi dipotong. Tolong dengarkan sampai selesai dulu sebelum memutuskan.",
+      "q1_2": "Saya agak sedih tadi langsung dilewati. Bisa kita bahas lagi lima menit?",
+      "q1_3": "Saya ingin sekali menunjukkan ide ini. Boleh saya kembali membawa versi kecilnya?",
+      "q2_0": "Kita jadi jarang ngobrol dan aku khawatir sendiri. Ada apa?",
+      "q2_1": "Aku kangen suaramu. Telepon sepuluh menit hari ini, yuk?",
+      "q2_2": "Aku kesal karena balasanmu selalu lama. Kalau lagi sibuk, bilang saja sebentar.",
+      "q2_3": "Aku khawatir dan kangen. Bilang ya kalau butuh sesuatu.",
+      "q3_0": "Yang barusan kulihat itu momen terbaik di hari orang lain. Hari ini cukup sampai sini.",
+      "q3_1": "Aku iri, dan itu bikin sedih. Dari semua itu, mana yang benar-benar aku mau?",
+      "q3_2": "Makin dilihat, aku makin sinis. Hari ini aplikasinya kututup dulu.",
+      "q4_0": "Aku takut gagal. Apa pun hasilnya, nanti makan bareng aku, ya?",
+      "q4_1": "Aku gugup sampai mual. Mau dengar kalimat pertamaku saja?",
+      "q4_2": "Sebenarnya aku antusias banget. Mau lihat yang sudah kusiapkan?",
+      "q4_3": "Aku tidak tahu bakal ditanya apa dan jadi buntu. Bantu aku menebak tiga pertanyaan, yuk?",
+      "q5_0": "Mungkin itu bercanda, tapi aku terluka. Tolong jangan bahas itu lagi.",
+      "q5_1": "Aku tidak suka ucapanmu barusan. Jangan bicara seperti itu padaku.",
+      "q5_2": "Ucapan tadi terus terngiang. Menurutmu bagaimana? Jujur saja.",
+      "q6_0": "Lihat kamu sakit, aku ikut sakit. Hari ini aku temani kamu saja.",
+      "q6_1": "Maaf aku tidak bisa berbuat banyak. Tapi aku siap dengar kapan pun.",
+      "q6_2": "Aku ikut marah kamu mengalami ini. Ini bukan salahmu.",
+      "q6_3": "Aku bingung cara membantumu. Kamu mau didengarkan, atau cari jalan keluar bareng?",
+      "q7_0": "Akhir pekanku agak kosong. Jalan-jalan sebentar, yuk?",
+      "q7_2": "Hari ini tidak ada yang wajib selesai. Aku lakukan satu hal yang kusuka, sisanya istirahat.",
+      "q7_3": "Aku tidak tahu ini menikmati atau merasa kosong. Makan dulu, nanti dipikirkan lagi.",
+      "q8_0": "Saya benar-benar minta maaf. Ini terus jadi pikiran saya. Apa yang sebaiknya saya lakukan dulu?",
+      "q8_1": "Saya takut dengan penilaian kalian, jadi terlambat bicara. Ini kesalahan saya.",
+      "q8_2": "Aku marah sekali pada diriku. Tapi hari ini mulai dari satu hal yang bisa kuperbaiki.",
+      "q8_3": "Saya tidak tahu harus mulai membereskan dari mana. Bisa kita tentukan urutannya bersama?",
+      "q9_0": "Aku terus mikir apa aku pantas. Menurutmu, aku bagus di bagian apa?",
+      "q9_1": "Sejujurnya, sudah lama saya menginginkan ini. Saya ingin sekali mencobanya.",
+      "q9_2": "Aku mau ambil, tapi takut gagal. Mau lihat bareng satu hal yang paling kukhawatirkan?",
+      "q9_3": "Kesempatan ini berarti sekali bagi saya. Terima kasih sudah mengingat saya."
+    },
+    "cover": {
+      "calm": "Inilah isi hatimu saat kamu bersikap tenang. Karena terlihat stabil, orang gampang tidak sadar kamu butuh bantuan.",
+      "cheerful": "Inilah isi hatimu saat kamu bersikap ceria. Karena menjaga suasana, ceritamu sendiri mungkin kamu taruh belakangan.",
+      "indifferent": "Inilah isi hatimu saat kamu bersikap cuek. Mungkin kamu menjaga jarak justru karena itu penting.",
+      "confident": "Inilah isi hatimu saat kamu tampil percaya diri. Karena terlihat kuat, mungkin lebih sulit bilang kamu sedang berat."
+    },
+    "place": {
+      "close": "Luar dan dalam lebih sering berbeda saat bersama orang dekat. Kalau menyangkut hubungan, mungkin kamu menimbang dua kali sebelum jujur.",
+      "task": "Luar dan dalam lebih sering berbeda saat kemampuanmu diuji. Di tempat kamu dinilai, mungkin perasaanmu kamu simpan dulu.",
+      "both": "Di keduanya sama-sama sering berbeda. Siapa pun yang ada di depanmu, kamu cenderung menyimpan perasaan dulu.",
+      "neither": "Di keduanya jarang berbeda. Dengan orang maupun pekerjaan, yang kamu tunjukkan mirip dengan yang kamu rasakan."
+    }
   }
 }

@@ -14,8 +14,8 @@
     "title": "Emotions-Eisberg-Reflexion",
     "subtitle": "Vergleiche deine sichtbaren Reaktionen mit den gewählten inneren Gefühlswörtern.",
     "startBtnEnhanced": "Reflexion starten",
-    "method": "Methode: Pro Situation wählst du eine äußere Reaktion und ein inneres Gefühlswort. Beide Listen werden getrennt gezählt; bei Gleichstand gilt die veröffentlichte Reihenfolge.",
-    "rule": "Die Metapher folgt nur dem häufigsten inneren Wort: Ärger/Leidenschaft, Einsamkeit/Traurigkeit, Zärtlichkeit/Angst, Furcht, Verwirrung oder Ruhe.",
+    "method": "Methode: Pro Situation wählst du eine äußere Reaktion und ein inneres Gefühlswort. Das Ergebnis liest anhand einer vorab festgelegten Tabelle dieser Seite, wie weit beide auseinanderlagen.",
+    "rule": "Der Name des Eisbergs folgt deinem häufigsten inneren Wort: Wut/Leidenschaft, Einsamkeit/Traurigkeit, Zartheit/Angst, Furcht, Verwirrung oder Ruhe. Bei Gleichstand zählt das Wort, das weiter von der gezeigten Reaktion entfernt war, danach das zuerst gewählte.",
     "boundary": "Diese gestaltete Reflexion deckt keine verborgenen Gefühle auf und ist weder Diagnose noch validierter psychologischer Test.",
     "source": "Hintergrund: Studie zum Benennen von Gefühlen; sie validiert diese Reflexion nicht"
   },
@@ -475,27 +475,27 @@
   "results": {
     "volcano": {
       "name": "Vulkan-Eisberg",
-      "desc": "Diese Metapher ist deinem häufigsten inneren Wort zugeordnet."
+      "desc": "So heißt dein Eisberg, wenn Wut oder Leidenschaft am häufigsten vorkam."
     },
     "aurora": {
       "name": "Aurora-Eisberg",
-      "desc": "Diese Metapher ist deinem häufigsten inneren Wort zugeordnet."
+      "desc": "So heißt dein Eisberg, wenn Einsamkeit oder Traurigkeit am häufigsten vorkam."
     },
     "coral": {
       "name": "Korallen-Eisberg",
-      "desc": "Diese Metapher ist deinem häufigsten inneren Wort zugeordnet."
+      "desc": "So heißt dein Eisberg, wenn Zartheit oder Angst, also Sorge um etwas Wichtiges, am häufigsten vorkam."
     },
     "abyss": {
       "name": "Tiefsee-Eisberg",
-      "desc": "Diese Metapher ist deinem häufigsten inneren Wort zugeordnet."
+      "desc": "So heißt dein Eisberg, wenn Furcht am häufigsten vorkam."
     },
     "crystal": {
       "name": "Kristall-Eisberg",
-      "desc": "Diese Metapher ist deinem häufigsten inneren Wort zugeordnet."
+      "desc": "So heißt dein Eisberg, wenn auch innen Ruhe am häufigsten vorkam."
     },
     "fog": {
       "name": "Nebel-Eisberg",
-      "desc": "Diese Metapher ist deinem häufigsten inneren Wort zugeordnet."
+      "desc": "So heißt dein Eisberg, wenn Verwirrung am häufigsten vorkam, also ein noch ungeordnetes Gefühl."
     }
   },
   "result": {
@@ -507,7 +507,6 @@
     "nextTitle": "Wähle einen praktischen nächsten Schritt",
     "plannerAction": "Jetzt-Nächstes-Später-Karte erstellen",
     "stressAction": "Aktuelle Stresssignale prüfen",
-    "narrative": "Häufigstes äußeres Wort: {surface}. Häufigstes inneres Wort: {deep}.",
     "attachmentAction": "Bindungsstil-Test",
     "hspAction": "HSP-Sensibilitätstest"
   },
@@ -517,5 +516,168 @@
     "text": "Probiere diese Reflexion mit zehn Situationen.",
     "success": "Link kopiert.",
     "unavailable": "Teilen ist nicht verfügbar."
+  },
+  "reading": {
+    "ui": {
+      "diff": "Situationen, in denen außen und innen verschieden waren",
+      "far": "Hier lagen außen und innen am weitesten auseinander",
+      "shown": "Gezeigt",
+      "felt": "Gefühlt",
+      "say": "Ein Satz, der in diesem Moment passen könnte",
+      "more": "Mehr aus deinen Antworten",
+      "near": "Hier lagen außen und innen am nächsten beieinander",
+      "nearNone": "In keiner Situation lagen außen und innen nah beieinander. Zehnmal hast du ein anderes Gefühl gewählt, als du gezeigt hast.",
+      "cover": "Deine häufigste Außenseite und was darunter lag",
+      "coverNone": "Wenn du diese Seite gezeigt hast, sah es innen ähnlich aus.",
+      "place": "Mit nahen Menschen und wenn dein Können gefragt ist",
+      "placeClose": "Verschieden bei nahen Menschen",
+      "placeTask": "Verschieden, wenn dein Können gefragt war",
+      "odd": "Ein Gefühl, das du nur einmal gewählt hast",
+      "oddNone": "Kein Gefühl kam nur einmal vor. Jedes, das du gewählt hast, tauchte mindestens zweimal auf.",
+      "all": "Alle zehn Antworten",
+      "g1": "Nah",
+      "g2": "Verschieden",
+      "g3": "Sehr verschieden",
+      "how": "Der Abstand stammt aus einer Tabelle, die diese Seite vorab für 4 äußere Reaktionen und 9 innere Wörter festgelegt hat. Er ist kein psychologischer Testwert."
+    },
+    "lead": {
+      "clear": "Ein inneres Gefühl kam mindestens zweimal häufiger vor als alle anderen.",
+      "close": "Zwischen deinem ersten und zweiten Gefühl liegt nur eine Wahl. Darum werden beide zusammen gelesen.",
+      "tie": "Zwei innere Gefühle kamen gleich oft vor. Der Name stammt von dem, das weiter von der gezeigten Reaktion entfernt war oder zuerst auftauchte.",
+      "many": "Drei oder mehr Gefühle kamen gleich oft vor, ein einziger Name passt also schlecht. Gelesen werden die zwei, die weiter von der gezeigten Reaktion entfernt waren oder zuerst auftauchten."
+    },
+    "level": {
+      "low": "Meistens hast du ungefähr gezeigt, was du gefühlt hast.",
+      "some": "Mal hast du gezeigt, was du gefühlt hast, mal etwas anderes.",
+      "often": "In vielen Situationen passte das gewählte Gefühl nicht zu dem, was du gezeigt hast.",
+      "nearly": "In fast jeder Situation hätte man dir von außen kaum angesehen, was in dir los war."
+    },
+    "pair": {
+      "calm_angry": "Du hast es ruhig abgehakt, aber innen war etwas Scharfes. Bei so viel Stille ist die Wut kaum zu bemerken.",
+      "calm_passionate": "Du hast gelassen gewirkt und innen schon gebrannt. Wie sehr du es wolltest, kam vielleicht nicht an.",
+      "calm_lonely": "Du hast getan, als wäre alles gut, und dich doch allein gelassen gefühlt. Weil es so still war, kommt in so einem Moment leicht niemand auf dich zu.",
+      "calm_sad": "Du hast dir nichts anmerken lassen, aber deine Stimmung war gesunken. Vielleicht wolltest du den Kummer allein klären.",
+      "calm_tender": "Du hast es nur leise gezeigt, dein Herz war trotzdem dabei. Das ist eher stille Zuneigung als Verstecken.",
+      "calm_anxious": "Außen war es still, im Kopf ging es rund. Weil du so ruhig gewirkt hast, hat vielleicht niemand nach deinen Sorgen gefragt.",
+      "calm_fearful": "Du hattest Furcht und hast Ruhe davorgestellt. Das heißt auch: Du hast trotz der Furcht weitergemacht.",
+      "calm_confused": "Du hast sortiert gewirkt, innen aber den Faden gesucht.",
+      "calm_calm": "Außen und innen war es ruhig. Das sieht weniger nach Zurückhalten aus als danach, dass es wirklich in Ordnung war.",
+      "cheerful_angry": "Du hast mit einem Lächeln reagiert, aber innen war etwas Scharfes. Wer nur das Lächeln sieht, kommt nicht auf Wut.",
+      "cheerful_passionate": "In deiner Fröhlichkeit war das innere Feuer direkt zu sehen. Du hast deine Begeisterung nicht versteckt.",
+      "cheerful_lonely": "Du hast fröhlich gewirkt und dich doch allein gefühlt. Kaum eine Kombination hier liegt weiter auseinander.",
+      "cheerful_sad": "Du bist fröhlich darüber hinweggegangen, und der Schmerz blieb. In Erinnerung bleibt der anderen Person wohl nur dein Lächeln.",
+      "cheerful_tender": "In den leichten Worten steckte echte Zuneigung. Du hast es locker gesagt, gemeint war dasselbe.",
+      "cheerful_anxious": "Zuerst kamen fröhliche Worte, die Sorge blieb. Vielleicht wolltest du damit auch dich selbst beruhigen.",
+      "cheerful_fearful": "Je größer die Furcht, desto fröhlicher hast du dich gezeigt. Neben dir hat das wohl niemand bemerkt.",
+      "cheerful_confused": "Du hast erst einmal gelächelt, ohne genau zu wissen, was du fühlst. Das Lächeln hat dir etwas Zeit verschafft.",
+      "cheerful_calm": "Du hast es leicht genommen, und innen war es auch leicht. Nach aufgesetztem Lächeln sieht das nicht aus.",
+      "indifferent_angry": "Du hast desinteressiert getan, warst aber wütend. Etwas davon ist vielleicht als Kälte durchgekommen.",
+      "indifferent_passionate": "Du hast dich kühl gegeben, während es innen brannte. Vielleicht sollte niemand sehen, wie sehr du hoffst.",
+      "indifferent_lonely": "Es sah aus, als wäre es dir egal, aber du wolltest, dass es jemand merkt. Mit Abstand wird dieses Gefühl noch einsamer.",
+      "indifferent_sad": "Du hast getan, als wäre nichts, und warst verletzt. Es war mehr, als du dir anmerken ließest.",
+      "indifferent_tender": "Du hast nüchtern gewirkt und warst doch berührt. Wie viel es dir bedeutet, weiß die andere Person vielleicht nicht.",
+      "indifferent_anxious": "Du hast getan, als wäre es nichts, aber es ließ dir keine Ruhe. Die Sorge verschwand ganz hinter dem Schulterzucken.",
+      "indifferent_fearful": "Hinter dem unbewegten Gesicht saß Furcht. Vielleicht war es weniger schlimm, solange du es klein genannt hast.",
+      "indifferent_confused": "Dass du nicht reagiert hast, war kein Desinteresse. Deine Gefühle waren verknotet.",
+      "indifferent_calm": "Du hast unberührt gewirkt und warst es größtenteils auch. Hier war fast nichts versteckt.",
+      "confident_angry": "In deiner Sicherheit steckte auch Wut. Du hast wohl gesagt, was zu sagen war, aber nicht, dass du wütend bist.",
+      "confident_passionate": "Du hast sicher gewirkt und innen genauso gebrannt. Beides ging in dieselbe Richtung.",
+      "confident_lonely": "Du hast gewirkt, als kämst du gut allein zurecht, aber innen fehlte etwas. Das macht es schwerer, um Gesellschaft zu bitten.",
+      "confident_sad": "Du bist tapfer vorangegangen, obwohl dir elend war. Vor lauter Starksein blieb vielleicht keine Zeit zum Traurigsein.",
+      "confident_tender": "Dass du aktiv wurdest, kam aus dem Gefühl selbst. Du hast Zuneigung oder Dankbarkeit durch dein Handeln gezeigt.",
+      "confident_anxious": "Du hast sicher gewirkt und warst es nicht. Je besser dir das gelingt, desto weniger ahnen andere von deiner Sorge.",
+      "confident_fearful": "Im Moment der größten Furcht hast du dein mutigstes Gesicht gewählt. Der Mut war echt, die Furcht auch.",
+      "confident_confused": "Du bist aufgetreten, als hättest du die Antwort, und warst innen ratlos. Von dort aus ist es schwer, um Hilfe zu bitten.",
+      "confident_calm": "Du hast sicher gewirkt, und innen hat nichts gewackelt. Nach erzwungener Sicherheit sieht das nicht aus."
+    },
+    "mix": {
+      "angry_passionate": "Wut und Leidenschaft kamen beide oft vor. Wo dir etwas ungerecht erschien, war auch die Kraft da, es zu ändern.",
+      "angry_lonely": "Wut und Einsamkeit kamen beide oft vor. Vielleicht ist es Wut darüber, nicht dabei zu sein, und kein Wunsch nach Abstand.",
+      "angry_sad": "Wut und Traurigkeit kamen beide oft vor. Wenn der Ärger verraucht, bleibt bei dir eher Kummer zurück.",
+      "angry_tender": "Wut und Zartheit kamen beide oft vor. Deine Wut wächst offenbar, wenn dir jemand oder etwas am Herzen liegt.",
+      "angry_anxious": "Wut und Angst kamen beide oft vor. Ärger über andere und Zweifel an dir wechselten sich ab.",
+      "angry_fearful": "Wut und Furcht kamen beide oft vor. Ein Teil wollte dagegenhalten, ein anderer zurückweichen.",
+      "angry_confused": "Wut und Verwirrung kamen beide oft vor. Dass du wütend bist, war klar, der erste Schritt nicht.",
+      "angry_calm": "Was dich wütend macht und was dich wirklich kaltlässt, war klar getrennt. Wut hast du nicht bei allem gewählt.",
+      "passionate_lonely": "Leidenschaft und Einsamkeit kamen beide oft vor. Neben dem Wunsch, es gut zu machen, fehlte jemand, mit dem du es teilen kannst.",
+      "passionate_sad": "Leidenschaft und Traurigkeit kamen beide oft vor. Je größer die Hoffnung, desto tiefer der Fall, wenn es schiefging.",
+      "passionate_tender": "Leidenschaft und Zartheit kamen beide oft vor. Bei Aufgaben wie bei Menschen war dein Herz zuerst da.",
+      "passionate_anxious": "Leidenschaft und Angst kamen beide oft vor. Je mehr du etwas wolltest, desto größer wurde die Sorge, dass es schiefgeht.",
+      "passionate_fearful": "Leidenschaft und Furcht kamen beide oft vor. Dieselbe Chance hat dich gelockt und erschreckt.",
+      "passionate_confused": "Leidenschaft und Verwirrung kamen beide oft vor. Energie ist reichlich da, die Richtung suchst du noch.",
+      "passionate_calm": "Du hast getrennt, wofür du brennst und was du ziehen lässt. Deine Kraft ging nicht überallhin.",
+      "lonely_sad": "Einsamkeit und Traurigkeit kamen beide oft vor. Aus dem Gefühl, allein dazustehen, wurde Kummer.",
+      "lonely_tender": "Einsamkeit und Zartheit kamen beide oft vor. Sehnsucht und Leere lagen dicht nebeneinander.",
+      "lonely_anxious": "Einsamkeit und Angst kamen beide oft vor. Bleibt eine Nachricht oder Einladung aus, suchst du den Grund eher bei dir.",
+      "lonely_fearful": "Einsamkeit und Furcht kamen beide oft vor. Das Gefühl, allein damit zu sein, hat die Furcht vielleicht vergrößert.",
+      "lonely_confused": "Einsamkeit und Verwirrung kamen beide oft vor. Du hättest gern jemanden bei dir gehabt, aber nicht gewusst, was du sagen sollst.",
+      "lonely_calm": "Es gab einsame Momente und solche, die wirklich in Ordnung waren. Alleinsein war nicht immer schwer.",
+      "sad_tender": "Traurigkeit und Zartheit kamen beide oft vor. Wenn dir jemand wichtig ist, bleibt lange hängen, was du nicht tun konntest.",
+      "sad_anxious": "Traurigkeit und Angst kamen beide oft vor. Auf den Kummer folgte die Sorge, nicht zu genügen.",
+      "sad_fearful": "Traurigkeit und Furcht kamen beide oft vor. Das Gewicht des Geschehenen und die Furcht vor dem Nächsten waren zugleich da.",
+      "sad_confused": "Traurigkeit und Verwirrung kamen beide oft vor. Es tat weh, und du wusstest nicht, wo du anfangen sollst.",
+      "sad_calm": "Manches hat dich verletzt, anderes gar nicht berührt. Nicht jede Bemerkung kam bei dir an.",
+      "tender_anxious": "Zartheit und Angst kamen beide oft vor. Je wichtiger jemand war, desto größer die Sorge, ihn zu verlieren.",
+      "tender_fearful": "Zartheit und Furcht kamen beide oft vor. Es war dir kostbar, darum wolltest du es auf keinen Fall verderben.",
+      "tender_confused": "Zartheit und Verwirrung kamen beide oft vor. Du wolltest helfen und hast gegrübelt, wie es richtig geht.",
+      "tender_calm": "Dein Herz war da, wo es dir wichtig war, den Rest hast du locker gesehen. Man erkennt gut, woran dir liegt.",
+      "anxious_fearful": "Angst und Furcht kamen beide oft vor. Wenn der Ausgang offen war, hast du dir zuerst den schlechten ausgemalt.",
+      "anxious_confused": "Angst und Verwirrung kamen beide oft vor. Die Sorgen liefen in mehrere Richtungen und ließen sich nicht bündeln.",
+      "anxious_calm": "Was dir Angst macht und was dich ruhig lässt, war klar getrennt. Du hattest nicht ständig Angst, es sind bestimmte Situationen.",
+      "fearful_confused": "Furcht und Verwirrung kamen beide oft vor. Wenn unklar war, was als Nächstes kommt, bist du am ehesten erstarrt.",
+      "fearful_calm": "Im Alltag warst du ruhig, vor großen Dingen kam die Furcht. Die beiden Gefühle haben verschiedene Orte.",
+      "confused_calm": "Ruhige und verworrene Momente wechselten sich ab. Auch wenn du etwas nicht ordnen konntest, geriet nicht alles ins Wanken.",
+      "solo": "Nur das Gefühl unten kam immer wieder. Alle anderen tauchten jeweils ein einziges Mal auf."
+    },
+    "say": {
+      "q0_0": "Ich wäre auch gern mitgekommen. Fragst du mich nächstes Mal?",
+      "q0_1": "Als ich euch zusammen gesehen habe, war ich etwas einsam. Machen wir was, wenn du zurück bist?",
+      "q0_2": "Dass du mir nichts gesagt hast, hat mich verletzt und wütend gemacht. Ich möchte gern wissen, warum.",
+      "q1_0": "Mich interessiert, wie meine Idee ankam. Können Sie mir einen Punkt nennen, der noch fehlt?",
+      "q1_1": "Dass ich unterbrochen wurde, hat mich gestört. Bitte erst zu Ende hören, dann entscheiden.",
+      "q1_2": "Dass wir einfach weitergegangen sind, hat mich getroffen. Können wir noch fünf Minuten darüber reden?",
+      "q1_3": "Ich möchte diese Idee unbedingt zeigen. Darf ich mit einer kleinen Version wiederkommen?",
+      "q2_0": "Wir schreiben weniger, und ich mache mir allein Sorgen. Ist etwas los?",
+      "q2_1": "Deine Stimme hat mir gefehlt. Telefonieren wir heute zehn Minuten?",
+      "q2_2": "Deine späten Antworten haben mich geärgert. Wenn du viel zu tun hast, sag es mir einfach kurz.",
+      "q2_3": "Ich mache mir Sorgen und vermisse dich. Sag mir, wenn du etwas brauchst.",
+      "q3_0": "Das war gerade der beste Moment aus dem Tag eines anderen. Für heute reicht es.",
+      "q3_1": "Ich bin neidisch, und das tut weh. Was davon will ich eigentlich wirklich?",
+      "q3_2": "Beim Zuschauen werde ich bitter. Ich mache die App für heute zu.",
+      "q4_0": "Ich fürchte mich davor zu scheitern. Gehst du danach mit mir essen, egal wie es ausgeht?",
+      "q4_1": "Mir ist vor Nervosität schlecht. Hörst du dir nur meinen ersten Satz an?",
+      "q4_2": "Ehrlich gesagt freue ich mich riesig darauf. Willst du sehen, was ich vorbereitet habe?",
+      "q4_3": "Ich weiß nicht, was drankommt, und fühle mich verloren. Überlegen wir zusammen drei mögliche Fragen?",
+      "q5_0": "Vielleicht war es ein Witz, aber mich hat es verletzt. Bitte lass das Thema.",
+      "q5_1": "Was du gerade gesagt hast, war nicht in Ordnung. Rede nicht so mit mir.",
+      "q5_2": "Der Satz von vorhin geht mir nicht aus dem Kopf. Wie siehst du das? Sei ehrlich.",
+      "q6_0": "Es tut mir weh, dich so zu sehen. Heute bleibe ich einfach bei dir.",
+      "q6_1": "Es tut mir leid, dass ich nichts tun kann. Zuhören kann ich aber jederzeit.",
+      "q6_2": "Es macht mich wütend, dass dir das passiert ist. Du kannst nichts dafür.",
+      "q6_3": "Ich weiß nicht recht, wie ich helfen kann. Soll ich zuhören oder mit dir nach einer Lösung suchen?",
+      "q7_0": "Mein Wochenende fühlt sich etwas leer an. Gehen wir kurz spazieren?",
+      "q7_2": "Heute muss nichts fertig werden. Ich mache eine Sache, die ich mag, und ruhe mich dann aus.",
+      "q7_3": "Ich weiß nicht, ob ich es genieße oder mich leer fühle. Erst essen, dann weiter überlegen.",
+      "q8_0": "Es tut mir wirklich leid, es lässt mich nicht los. Was soll ich zuerst tun?",
+      "q8_1": "Ich hatte Angst, was ihr von mir denkt, und habe es zu spät gesagt. Es war mein Fehler.",
+      "q8_2": "Ich bin richtig wütend auf mich. Trotzdem fange ich heute mit einer Sache an, die ich retten kann.",
+      "q8_3": "Ich weiß nicht, wo ich anfangen soll. Können wir die Reihenfolge zusammen festlegen?",
+      "q9_0": "Ich frage mich ständig, ob ich dafür gut genug bin. Was kann ich deiner Meinung nach gut?",
+      "q9_1": "Ehrlich gesagt wollte ich das schon lange machen. Ich bin sehr gern dabei.",
+      "q9_2": "Ich will zugreifen, habe aber Angst zu scheitern. Schauen wir uns meine größte Sorge zusammen an?",
+      "q9_3": "Diese Chance bedeutet mir viel. Danke, dass du an mich gedacht hast."
+    },
+    "cover": {
+      "calm": "Das war da, wenn du ruhig geblieben bist. Weil du gefasst wirkst, übersehen andere leicht, dass du Unterstützung brauchst.",
+      "cheerful": "Das war da, wenn du fröhlich warst. Vielleicht hast du auf die Stimmung geachtet und dich selbst hintangestellt.",
+      "indifferent": "Das war da, wenn du desinteressiert getan hast. Vielleicht warst du gerade deshalb so kühl, weil es dir wichtig war.",
+      "confident": "Das war da, wenn du selbstsicher aufgetreten bist. Wer so stabil wirkt, sagt schwerer, dass es gerade nicht geht."
+    },
+    "place": {
+      "close": "Bei nahen Menschen waren außen und innen häufiger verschieden. Wenn es um eine Beziehung geht, überlegst du dir ehrliche Worte vielleicht zweimal.",
+      "task": "Wenn dein Können gefragt war, waren außen und innen häufiger verschieden. Wo du bewertet wirst, legst du Gefühle vielleicht erst einmal beiseite.",
+      "both": "An beiden Stellen waren sie gleich oft verschieden. Egal, wer vor dir steht, du legst deine Gefühle eher erst einmal beiseite.",
+      "neither": "An beiden Stellen waren sie selten verschieden. Bei Menschen wie bei Aufgaben hast du ungefähr gezeigt, was du gefühlt hast."
+    }
   }
 }
