@@ -13,11 +13,12 @@
   "app": {
     "title": "Tes Gunung Es Emosi",
     "subtitle": "Bandingkan respons yang terlihat dan kata emosi batin pilihanmu.",
-    "startBtnEnhanced": "Mulai refleksi",
+    "startBtnEnhanced": "Mulai tes",
     "method": "Metode: di setiap situasi kamu memilih satu respons luar dan satu kata emosi batin. Hasilnya membaca seberapa jauh keduanya, memakai tabel yang sudah ditetapkan halaman ini.",
     "rule": "Nama gunung es mengikuti kata batin yang paling sering kamu pilih: marah/semangat, kesepian/sedih, lembut/cemas, takut, bingung, atau tenang. Kalau seri, yang dipakai adalah yang lebih jauh dari sikap luarmu, lalu yang lebih dulu dipilih.",
     "boundary": "Refleksi buatan ini tidak mengungkap emosi tersembunyi dan bukan diagnosis atau penilaian psikologis tervalidasi.",
-    "source": "Latar: studi tentang memberi nama pada perasaan (affect labeling); studi itu tidak memvalidasi refleksi ini"
+    "source": "Latar: studi tentang memberi nama pada perasaan (affect labeling); studi itu tidak memvalidasi refleksi ini",
+    "how": "Cara kerjanya"
   },
   "question": {
     "scenario": "Skenario",

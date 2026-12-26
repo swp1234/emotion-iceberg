@@ -13,11 +13,12 @@
   "app": {
     "title": "Emotion Iceberg Test",
     "subtitle": "Compare the outward and inner feeling words you choose in ten everyday scenarios.",
-    "startBtnEnhanced": "Start the reflection",
+    "startBtnEnhanced": "Start the test",
     "method": "Method: each scenario asks for one outward response and one inner feeling word. The result reads how far apart the two were, using a table this page set in advance.",
     "rule": "The iceberg name follows your most frequent inner word: anger/passion, loneliness/sadness, tenderness/anxiety, fear, confusion, or calm. A tie goes to the word furthest from what you showed, then to the one you chose first.",
     "boundary": "This authored reflection cannot reveal hidden emotions and is not a diagnosis or validated psychological assessment.",
-    "source": "Background: an affect-labeling study; it does not validate this reflection"
+    "source": "Background: an affect-labeling study; it does not validate this reflection",
+    "how": "How this works"
   },
   "question": {
     "scenario": "Scenario",

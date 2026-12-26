@@ -13,11 +13,12 @@
   "app": {
     "title": "Duygu Buzdağı Testi",
     "subtitle": "Görünür tepkilerinle seçtiğin iç duygu sözcüklerini karşılaştır.",
-    "startBtnEnhanced": "Düşünmeye başla",
+    "startBtnEnhanced": "Teste başla",
     "method": "Yöntem: her durumda bir dış tepki ve bir iç duygu sözcüğü seçersin. Sonuç, ikisinin ne kadar uzak olduğunu bu sayfanın önceden belirlediği bir tabloyla okur.",
     "rule": "Buzdağının adı en sık seçtiğin iç sözcüğe göre belirlenir: öfke/tutku, yalnızlık/hüzün, şefkat/kaygı, korku, kafa karışıklığı veya sakinlik. Eşitlikte gösterdiğine daha uzak olan, o da eşitse önce seçilen alınır.",
     "boundary": "Bu kurgusal düşünme etkinliği gizli duyguları ortaya çıkarmaz; tanı veya doğrulanmış psikolojik değerlendirme değildir.",
-    "source": "Arka plan: duyguyu adlandırma çalışması; bu etkinliği doğrulamaz"
+    "source": "Arka plan: duyguyu adlandırma çalışması; bu etkinliği doğrulamaz",
+    "how": "Nasıl çalışır?"
   },
   "question": {
     "scenario": "Senaryo",

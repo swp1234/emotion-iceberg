@@ -13,11 +13,12 @@
   "app": {
     "title": "Test de l’iceberg émotionnel",
     "subtitle": "Comparez les réactions visibles et les mots émotionnels intérieurs que vous choisissez.",
-    "startBtnEnhanced": "Commencer la réflexion",
+    "startBtnEnhanced": "Commencer le test",
     "method": "Méthode : chaque situation demande une réaction extérieure et un mot émotionnel intérieur. Le résultat lit l’écart entre les deux, à l’aide d’un tableau fixé à l’avance par cette page.",
     "rule": "Le nom de l’iceberg suit votre mot intérieur le plus fréquent : colère/passion, solitude/tristesse, tendresse/anxiété, peur, confusion ou calme. En cas d’égalité, on retient le mot le plus éloigné de ce que vous avez montré, puis le premier choisi.",
     "boundary": "Cette réflexion créée ne révèle pas d’émotions cachées et n’est ni un diagnostic ni une évaluation psychologique validée.",
-    "source": "Contexte : étude sur l’étiquetage affectif ; elle ne valide pas cette réflexion"
+    "source": "Contexte : étude sur l’étiquetage affectif ; elle ne valide pas cette réflexion",
+    "how": "Comment ça marche"
   },
   "question": {
     "scenario": "Scénario",

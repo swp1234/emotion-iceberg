@@ -13,11 +13,12 @@
   "app": {
     "title": "Emotions-Eisberg-Test",
     "subtitle": "Vergleiche deine sichtbaren Reaktionen mit den gewählten inneren Gefühlswörtern.",
-    "startBtnEnhanced": "Reflexion starten",
+    "startBtnEnhanced": "Test starten",
     "method": "Methode: Pro Situation wählst du eine äußere Reaktion und ein inneres Gefühlswort. Das Ergebnis liest anhand einer vorab festgelegten Tabelle dieser Seite, wie weit beide auseinanderlagen.",
     "rule": "Der Name des Eisbergs folgt deinem häufigsten inneren Wort: Wut/Leidenschaft, Einsamkeit/Traurigkeit, Zartheit/Angst, Furcht, Verwirrung oder Ruhe. Bei Gleichstand zählt das Wort, das weiter von der gezeigten Reaktion entfernt war, danach das zuerst gewählte.",
     "boundary": "Diese gestaltete Reflexion deckt keine verborgenen Gefühle auf und ist weder Diagnose noch validierter psychologischer Test.",
-    "source": "Hintergrund: Studie zum Benennen von Gefühlen; sie validiert diese Reflexion nicht"
+    "source": "Hintergrund: Studie zum Benennen von Gefühlen; sie validiert diese Reflexion nicht",
+    "how": "So funktioniert es"
   },
   "question": {
     "scenario": "Szenario",

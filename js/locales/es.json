@@ -13,11 +13,12 @@
   "app": {
     "title": "Test del iceberg emocional",
     "subtitle": "Compara las respuestas visibles y las palabras emocionales internas que eliges.",
-    "startBtnEnhanced": "Iniciar la reflexión",
+    "startBtnEnhanced": "Empezar el test",
     "method": "Método: en cada situación eliges una respuesta externa y una palabra emocional interna. El resultado lee la distancia entre ambas con una tabla que esta página fijó de antemano.",
     "rule": "El nombre del iceberg sigue tu palabra interna más frecuente: ira/pasión, soledad/tristeza, ternura/ansiedad, miedo, confusión o calma. Si hay empate, cuenta la más alejada de lo que mostraste y, después, la que elegiste primero.",
     "boundary": "Esta reflexión creada no revela emociones ocultas ni es un diagnóstico o evaluación psicológica validada.",
-    "source": "Contexto: estudio sobre etiquetado afectivo; no valida esta reflexión"
+    "source": "Contexto: estudio sobre etiquetado afectivo; no valida esta reflexión",
+    "how": "Cómo funciona"
   },
   "question": {
     "scenario": "Escenario",
