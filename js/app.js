@@ -341,8 +341,8 @@
     const status = $('share-status');
     try {
       if (navigator.share) await navigator.share(data);
-      else await navigator.clipboard.writeText(`${data.text} ${data.url}`);
-      if (status) status.textContent = t('share.success', 'Link copied.');
+      else if (!await SaveShare.copy(`${data.text} ${data.url}`)) return;
+      else if (status) status.textContent = t('share.success', 'Link copied.');
       trackOnce('emotion_share_success');
     } catch (error) {
       if (error?.name !== 'AbortError' && status) status.textContent = t('share.unavailable', 'Sharing is unavailable.');

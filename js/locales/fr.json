@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Partager la réflexion",
-    "button": "Partager un lien neutre",
-    "text": "Essayez cette réflexion en dix situations.",
+    "button": "Envoyer le test à des amis",
+    "text": "Ce que vous montrez ressemble-t-il à ce que vous ressentez ? Dix situations pour le savoir.",
     "success": "Lien copié.",
     "unavailable": "Partage indisponible."
   },

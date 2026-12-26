@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Compartir la reflexión",
-    "button": "Compartir enlace neutral",
-    "text": "Prueba esta reflexión de diez situaciones.",
+    "button": "Enviar el test a amigos",
+    "text": "¿Cuánto se parece lo que muestras a lo que sientes? Descúbrelo en diez situaciones.",
     "success": "Enlace copiado.",
     "unavailable": "No se puede compartir."
   },

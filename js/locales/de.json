@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Reflexion teilen",
-    "button": "Neutralen Link teilen",
-    "text": "Probiere diese Reflexion mit zehn Situationen.",
+    "button": "Test an Freunde schicken",
+    "text": "Wie weit liegt das, was du zeigst, von dem entfernt, was du fühlst? Finde es in zehn Situationen heraus.",
     "success": "Link kopiert.",
     "unavailable": "Teilen ist nicht verfügbar."
   },

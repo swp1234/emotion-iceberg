@@ -685,3 +685,9 @@ html:lang(ko) #result-screen { word-break: keep-all; overflow-wrap: anywhere; }
 .trust-panel { margin: 16px 0 0; padding: 0 16px; }
 .trust-panel[open] { padding-bottom: 8px; }
 .trust-panel summary { min-height: 48px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; cursor: pointer; }
+
+/* Send and save, right under the result. */
+.send-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 12px}
+.send-row.one{grid-template-columns:1fr}
+.send-row>*{width:100%;min-width:0;min-height:48px;margin:0;padding:12px;font-size:16px;line-height:1.3;text-align:center;justify-content:center;word-break:keep-all;overflow-wrap:anywhere}
+.send-row .send-main{background:var(--t-accent,var(--primary-color,var(--primary)));color:var(--t-on-accent,#fff);border-color:transparent}

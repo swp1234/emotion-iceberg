@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Bagikan refleksi",
-    "button": "Bagikan tautan netral",
-    "text": "Coba refleksi kata emosi dalam sepuluh situasi ini.",
+    "button": "Kirim tes ke teman",
+    "text": "Seberapa beda yang kamu tunjukkan dan yang kamu rasakan? Cari tahu lewat sepuluh situasi.",
     "success": "Tautan sudah disalin.",
     "unavailable": "Belum bisa dibagikan saat ini."
   },

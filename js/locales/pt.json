@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Compartilhar a reflexão",
-    "button": "Compartilhar link neutro",
-    "text": "Experimente esta reflexão de dez situações.",
+    "button": "Enviar o teste a amigos",
+    "text": "O que você mostra é parecido com o que você sente? Descubra em dez situações.",
     "success": "Link copiado.",
     "unavailable": "Não foi possível compartilhar."
   },

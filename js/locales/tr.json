@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Etkinliği paylaş",
-    "button": "Tarafsız bağlantıyı paylaş",
-    "text": "On durumla duygu sözcüklerini düşündüren bu etkinliği dene.",
+    "button": "Testi arkadaşlarına gönder",
+    "text": "Gösterdiğin ile hissettiğin ne kadar farklı? On günlük durumla öğren.",
     "success": "Bağlantı kopyalandı.",
     "unavailable": "Şu an paylaşılamıyor."
   },

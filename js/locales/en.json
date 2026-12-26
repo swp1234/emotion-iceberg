@@ -513,8 +513,8 @@
   },
   "share": {
     "title": "Share the reflection",
-    "button": "Share neutral link",
-    "text": "Try this ten-scenario emotion-word reflection.",
+    "button": "Send the test to friends",
+    "text": "How different is what you show from what you feel? Find out in ten everyday scenes.",
     "success": "Link copied.",
     "unavailable": "Sharing is unavailable."
   },
